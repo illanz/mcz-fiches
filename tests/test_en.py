@@ -33,6 +33,9 @@ PAIRES = [
     # mise en forme différente du texte publié : la correspondance doit tout de même se faire
     {"fr": "Voir <em>Pop Art (Keith Haring)</em>, Street Art. Deuxième ligne",
      "en": "See <strong>Pop Art (Keith Haring)</strong>, Street Art.<br>Second line"},
+    # apostrophe droite alors que la fiche publie une apostrophe courbe
+    {"fr": "Lien vers la page de l'animation sur le site www.madcityzen.fr",
+     "en": "See this activity on www.madcityzen.fr"},
     {"fr": "Durée", "en": "Duration"},
     {"fr": "Jusqu’a 800 pax", "en": "Up to 800 pax"},
     {"fr": "Tarifs spécifiques", "en": "Specific pricing"},
@@ -90,6 +93,8 @@ def main():
     check("accroche traduite", "turn your values into a painting" in html_en)
     check("section traduite", "How it works" in html_en)
     check("correspondance malgré une mise en forme différente", "Second line" in html_en)
+    check("correspondance malgré une apostrophe de forme différente",
+          "See this activity on www.madcityzen.fr" in html_en)
     check("cellule de tableau traduite", "Up to 800 pax" in html_en and "Duration" in html_en)
     check("section libre traduite", "Specific pricing" in html_en)
 

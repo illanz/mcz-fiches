@@ -1,0 +1,178 @@
+{
+ "_doc": "Traduction en de « LEGO MANIA - Défi Lego ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage.",
+ "slug": "lego-mania",
+ "segments": [
+  {
+   "fr": "LEGO MANIA - Défi Lego",
+   "en": "LEGO MANIA - Lego Challenge"
+  },
+  {
+   "fr": "Affrontez-vous en équipe, autour de challenges sur les célèbres briques de Lego !",
+   "en": "Take each other on in teams, through challenges built on the famous Lego bricks!"
+  },
+  {
+   "fr": "Déroulé",
+   "en": "How it works"
+  },
+  {
+   "fr": "Chaque équipe se verra remettre une boite de Lego contenant un certain nombre de pièces qui sera identique pour chaque équipe.",
+   "en": "Each team is handed a box of Lego containing exactly the same set of pieces as every other team."
+  },
+  {
+   "fr": "Une fois l’introduction faite, notre animateur se chargera de présenter les défis aux différents groupes.",
+   "en": "After the introduction, our host presents the challenges to the groups."
+  },
+  {
+   "fr": "Différents défis variés avec des objectifs pédagogiques différents seront proposés aux participants.",
+   "en": "Participants are given a range of challenges, each with its own learning objective."
+  },
+  {
+   "fr": "Plusieurs types de mini jeux sont disponibles :",
+   "en": "Several types of mini-game are available:"
+  },
+  {
+   "fr": "La speed construction : Les participants devront, dans un temps limité se rapprocher le plus possible de la construction qui leur sera demandé.",
+   "en": "Speed build: against the clock, teams get as close as they can to the model they are asked for."
+  },
+  {
+   "fr": "The best desk : Les participants devront élaborer le bureau ou l’open-space de leur rêve, accompagné d’un storytelling.",
+   "en": "The best desk: teams design the desk or open space of their dreams, and tell its story."
+  },
+  {
+   "fr": "Labyrinthe : Les participants devront réaliser un labyrinthe dans un temps limité. Le but de ce dernier est de sortir du labyrinthe le plus rapidement possible à l’aide d’un stylo (ou autre).",
+   "en": "Maze: teams build a maze against the clock. The goal is then to get out of it as fast as possible using a pen (or anything else)."
+  },
+  {
+   "fr": "Memory : Les participants pourront visualiser une image pendant quelques minutes. Une fois ce temps écoulé, les participants devront reproduire le visuel au plus fidèle possible pour remporter la manche.",
+   "en": "Memory: teams study an image for a few minutes. Once the time is up, they rebuild it as faithfully as they can to win the round."
+  },
+  {
+   "fr": "Sans un mot : Après s’être entendu sur un véhicule ou un animal, les participants devront le réaliser mais avec l’interdiction de parler.",
+   "en": "Not a word: having agreed on a vehicle or an animal, the team builds it — with no talking allowed."
+  },
+  {
+   "fr": "Le logo : Les participants devront reproduire le logo de leur entreprise.",
+   "en": "The logo: teams rebuild their company logo."
+  },
+  {
+   "fr": "La tour : l’équipe qui aura construit la tour la plus haute et la plus stable remportera la manche.",
+   "en": "The tower: the team that builds the tallest, steadiest tower wins the round."
+  },
+  {
+   "fr": "Dos à dos : Une personne du groupe sera la seule à voir le visuel à fabriquer. Elle devra décrire le plus précisément possible le visuel, pour s’en rapprocher au maximum.",
+   "en": "Back to back: one person in the team is the only one allowed to see the model. They have to describe it as precisely as possible so the others can get as close as they can."
+  },
+  {
+   "fr": "L’igloo : Les groupes devront réaliser le plus ressemblant et bel igloo dans un temps limité.",
+   "en": "The igloo: against the clock, teams build the finest, most convincing igloo they can."
+  },
+  {
+   "fr": "Après s’être affronté sur 4 ou 5 défis, l’équipe ayant remporté le plus de manches sera élue équipe gagnante du Lego Mania !",
+   "en": "After 4 or 5 challenges, the team that has won the most rounds is crowned the Lego Mania champion!"
+  },
+  {
+   "fr": "Fiche technique",
+   "en": "Technical details"
+  },
+  {
+   "fr": "Préparation de l’animation : 1h00",
+   "en": "Preparation: 1 hour"
+  },
+  {
+   "fr": "Notre matériel :",
+   "en": "What we bring:"
+  },
+  {
+   "fr": "Boites de Lego",
+   "en": "Boxes of Lego"
+  },
+  {
+   "fr": "Décoration Lego",
+   "en": "Lego decoration"
+  },
+  {
+   "fr": "Présentation Powerpoint contenant les différents défis",
+   "en": "A PowerPoint presentation with the challenges"
+  },
+  {
+   "fr": "Temps de montage : minimum 30min",
+   "en": "Set-up time: 30 minutes minimum"
+  },
+  {
+   "fr": "Temps de démontage : minimum 30min",
+   "en": "Take-down time: 30 minutes minimum"
+  },
+  {
+   "fr": "Capacité de l’animation : groupe de 6 personnes maximum conseillé",
+   "en": "Capacity: teams of 6 people maximum recommended"
+  },
+  {
+   "fr": "Staff",
+   "en": "Staff"
+  },
+  {
+   "fr": "1 animateur principal",
+   "en": "1 lead host"
+  },
+  {
+   "fr": "1 co-animateur pour 5 groupes",
+   "en": "1 co-host for every 5 teams"
+  },
+  {
+   "fr": "Le client doit fournir",
+   "en": "The client provides"
+  },
+  {
+   "fr": "Espace de travail muni de tables et chaises pour les participants",
+   "en": "A working area with tables and chairs for the participants"
+  },
+  {
+   "fr": "Prise de courant classique de type PC 16",
+   "en": "A standard 16 A mains socket"
+  },
+  {
+   "fr": "Vidéoprojecteur pour projeter la présentation Lego",
+   "en": "A video projector for the Lego presentation"
+  },
+  {
+   "fr": "Photos",
+   "en": "Photos"
+  },
+  {
+   "fr": "Format",
+   "en": "Format"
+  },
+  {
+   "fr": "Durée",
+   "en": "Duration"
+  },
+  {
+   "fr": "Pax",
+   "en": "Pax"
+  },
+  {
+   "fr": "Surface",
+   "en": "Floor area"
+  },
+  {
+   "fr": "Team Building",
+   "en": "Team building"
+  },
+  {
+   "fr": "2h00",
+   "en": "2h00"
+  },
+  {
+   "fr": "illimité",
+   "en": "unlimited"
+  },
+  {
+   "fr": "2m² / personne",
+   "en": "2 m² per person"
+  },
+  {
+   "fr": "Lien vers la page de l’animation sur le site www.madcityzen.fr",
+   "en": "See this activity on www.madcityzen.fr"
+  }
+ ]
+}

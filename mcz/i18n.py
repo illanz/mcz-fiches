@@ -148,10 +148,19 @@ def date(iso, lang="fr"):
     return d.strftime("%d/%m/%Y")
 
 
+# Notion mélange apostrophes droites et courbes, guillemets français et anglais, tirets de
+# longueurs diverses : ces variantes ne doivent pas faire perdre une traduction.
+EQUIVALENTS = str.maketrans({
+    "’": "'", "‘": "'", "ʼ": "'", "´": "'",
+    "“": '"', "”": '"', "«": '"', "»": '"',
+    "–": "-", "—": "-", "−": "-", "…": "...",
+})
+
+
 def cle(s):
     """Clé de correspondance d'un passage : son texte visible, sans mise en forme."""
     s = re.sub(r"<[^>]+>", " ", s or "")
-    s = html.unescape(s)
+    s = html.unescape(s).translate(EQUIVALENTS)
     return re.sub(r"\s+", " ", s).strip().casefold()
 
 

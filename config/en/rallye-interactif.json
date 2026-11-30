@@ -1,0 +1,198 @@
+{
+ "_doc": "Traduction en de « RALLYE INTERACTIF ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage.",
+ "slug": "rallye-interactif",
+ "segments": [
+  {
+   "fr": "RALLYE INTERACTIF",
+   "en": "INTERACTIVE RALLY"
+  },
+  {
+   "fr": "La tête et les jambes",
+   "en": "Brains and legs"
+  },
+  {
+   "fr": "Déroulé",
+   "en": "How it works"
+  },
+  {
+   "fr": "Organisés en équipes, en s’appuyant sur leurs smartphones ou des tablettes mises à disposition (<strong>en option</strong>), les participants réalisent un véritable Rallye dans la ville en mode “Pekin Express”. Les Team Leader auront à télécharger notre application dédiée, disponible sur App Store et Google Play.",
+   "en": "In teams, using their own smartphones or tablets we provide (<strong>optional</strong>), participants take on a genuine city rally, Amazing Race style. Each team leader downloads our dedicated app, available on the App Store and Google Play."
+  },
+  {
+   "fr": "Après un briefing sur l’activité et le fonctionnement de l’application, les équipes se lancent dans un périple exaltant qui mettra leur énergie et leur intelligence à l’épreuve! Pour gagner, les équipes doivent accumuler un maximum de points en réussissant les 3 types d’étapes proposées:",
+   "en": "After a briefing on the activity and on how the app works, the teams set off on an exhilarating journey that puts their energy and their wits to the test. To win, a team has to collect as many points as possible by completing the 3 types of stage:"
+  },
+  {
+   "fr": "Les étapes de type question : Répondre à une question en rapport avec le défi proposé",
+   "en": "Question stages: answer a question related to the challenge."
+  },
+  {
+   "fr": "Les étapes de type géolocalisation : Les points ne sont gagnés que si l’équipe est effectivement à l’endroit attendu (repéré par GPS)",
+   "en": "Location stages: points are only awarded if the team really is at the expected spot (checked by GPS)."
+  },
+  {
+   "fr": "Les étapes de type photo : L’équipe doit prendre une photo originale qui lui est demandée",
+   "en": "Photo stages: the team has to take a specific, original photo."
+  },
+  {
+   "fr": "L’activité permet au groupe de découvrir ou redécouvrir une ville ou un quartier en le parcourant et en répondant à des défis, challenges et questions sur son histoire, son architecture, ou encore ses personnages célèbres. <br>Nous transformons véritablement la ville en terrain de jeu.",
+   "en": "The activity lets the group discover — or rediscover — a city or a district by walking it and taking on challenges and questions about its history, its architecture and its famous figures. <br>We genuinely turn the city into a playground."
+  },
+  {
+   "fr": "Les équipes parcourent l’itinéraire prévu dans dans un ordre libre ou imposé (au choix) pour gagner des points en réussissant les étapes. Elles sont suivies à distance par notre animateur qui peut accéder à leurs réponses et photos en direct via un notre back office connecté qui permet de suivre la progression des équipes et les réponses données. Le même animateur sera disponible tout au long de l’animation en cas de besoin d'aide.",
+   "en": "Teams follow the planned route, in free or fixed order as you prefer, earning points as they complete the stages. Our host follows them remotely and sees their answers and photos live through our connected back office, which tracks each team's progress. That same host stays available throughout the activity if anyone needs help."
+  },
+  {
+   "fr": "A l’arrivée, l’animateur peut projeter les photos prises par les participants lors du parcours si le lieu d’arrivée le permet et procède à l’annonce des résultats. Dans tous les cas les photos prises par les participants sont ensuite envoyées via un site internet.",
+   "en": "At the finish, the host can project the photos taken along the way if the venue allows it, then announces the results. In every case, the participants' photos are sent afterwards through a website."
+  },
+  {
+   "fr": "Options disponibles",
+   "en": "Available options"
+  },
+  {
+   "fr": "Création d’un parcours sur mesure sur la ville de votre choix, en France ou à l’étranger.",
+   "en": "A custom route in the city of your choice, in France or abroad."
+  },
+  {
+   "fr": "Mise à disposition de tablettes pour les équipes",
+   "en": "Tablets provided for the teams"
+  },
+  {
+   "fr": "Fiche technique",
+   "en": "Technical details"
+  },
+  {
+   "fr": "Nos parcours proposés :",
+   "en": "Our ready-made routes:"
+  },
+  {
+   "fr": "Cimetière du Père Lachaise",
+   "en": "Père Lachaise Cemetery"
+  },
+  {
+   "fr": "Cité U / Montsouris",
+   "en": "Cité U / Montsouris"
+  },
+  {
+   "fr": "Ile de la Cité / Ile Saint Louis",
+   "en": "Île de la Cité / Île Saint-Louis"
+  },
+  {
+   "fr": "La Défense",
+   "en": "La Défense"
+  },
+  {
+   "fr": "Le Marais",
+   "en": "Le Marais"
+  },
+  {
+   "fr": "Midnight in Paris",
+   "en": "Midnight in Paris"
+  },
+  {
+   "fr": "Parc des Buttes-Chaumont",
+   "en": "Buttes-Chaumont Park"
+  },
+  {
+   "fr": "Paris Est",
+   "en": "Eastern Paris"
+  },
+  {
+   "fr": "Les Passages Parisiens",
+   "en": "The Covered Passages of Paris"
+  },
+  {
+   "fr": "Quartier de l’Opéra",
+   "en": "The Opéra District"
+  },
+  {
+   "fr": "Quartier du Louvre",
+   "en": "The Louvre District"
+  },
+  {
+   "fr": "Quartier Latin",
+   "en": "The Latin Quarter"
+  },
+  {
+   "fr": "Saint-Germain des Prés",
+   "en": "Saint-Germain-des-Prés"
+  },
+  {
+   "fr": "<strong>Possibilité de créer un parcours dans n’importe quel lieu / ville</strong>",
+   "en": "<strong>A route can be created for any place or city</strong>"
+  },
+  {
+   "fr": "Temps d’installation : minimum 15min",
+   "en": "Set-up time: 15 minutes minimum"
+  },
+  {
+   "fr": "Temps de démontage : minimum 15min",
+   "en": "Take-down time: 15 minutes minimum"
+  },
+  {
+   "fr": "Capacité de l’animation : groupes de 3 à 5 personnes",
+   "en": "Capacity: teams of 3 to 5 people"
+  },
+  {
+   "fr": "Nombre de participants : Illimité",
+   "en": "Number of participants: unlimited"
+  },
+  {
+   "fr": "Staff",
+   "en": "Staff"
+  },
+  {
+   "fr": "1 animateur",
+   "en": "1 host"
+  },
+  {
+   "fr": "Le client doit fournir",
+   "en": "The client provides"
+  },
+  {
+   "fr": "<strong>[Facultatif]</strong> : 5 questions personnalisées",
+   "en": "<strong>[Optional]</strong>: 5 custom questions"
+  },
+  {
+   "fr": "<strong>[Facultatif]</strong> : Une récompense pour l’équipe gagnante (ou le top 3)",
+   "en": "<strong>[Optional]</strong>: a prize for the winning team (or the top 3)"
+  },
+  {
+   "fr": "Photos & Vidéos",
+   "en": "Photos & Videos"
+  },
+  {
+   "fr": "Format",
+   "en": "Format"
+  },
+  {
+   "fr": "Durée",
+   "en": "Duration"
+  },
+  {
+   "fr": "Pax",
+   "en": "Pax"
+  },
+  {
+   "fr": "Surface",
+   "en": "Floor area"
+  },
+  {
+   "fr": "Team Building",
+   "en": "Team building"
+  },
+  {
+   "fr": "1h30",
+   "en": "1h30"
+  },
+  {
+   "fr": "illimité",
+   "en": "unlimited"
+  },
+  {
+   "fr": "Lien vers la page de l’animation sur le site www.madcityzen.fr",
+   "en": "See this activity on www.madcityzen.fr"
+  }
+ ]
+}
