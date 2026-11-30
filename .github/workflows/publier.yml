@@ -45,8 +45,10 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           python -m playwright install --with-deps chromium
 
-      - name: Vérifier la lecture et le rendu des fiches (test hors ligne)
-        run: python tests/test_offline.py
+      - name: Vérifier la lecture et le rendu des fiches (tests hors ligne)
+        run: |
+          python tests/test_offline.py
+          python tests/test_en.py
 
       - name: Restaurer le cache des médias
         if: ${{ !inputs.reset_cache }}

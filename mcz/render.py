@@ -3,9 +3,9 @@ import html
 import json
 import re
 import unicodedata
-from datetime import datetime
 
 from .style import CSS
+from . import i18n
 
 ROBOTS = "noindex, nofollow, noarchive, nosnippet, noimageindex"
 
@@ -31,6 +31,24 @@ LIGHTBOX_JS = """<script>
   document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
 })();
 </script>"""
+
+
+def lightbox_js(lang="fr"):
+    js = LIGHTBOX_JS
+    if lang != "fr":
+        js = js.replace("'Photo agrandie'", json.dumps(i18n.t(lang, "photo_agrandie")))
+        js = js.replace("'Fermer'", json.dumps(i18n.t(lang, "fermer")))
+    return js
+
+
+def lien_langue(alt, lang):
+    """Petit bouton vers la même fiche dans l'autre langue (rien si elle n'existe pas)."""
+    if not alt:
+        return ""
+    return (f'<a href="{esc(alt)}" hreflang="{i18n.t(lang, "autre")}" aria-label="{esc(i18n.t(lang, "aria_autre"))}"'
+            f' style="margin-top:5px;padding:3px 11px;border:1.5px solid var(--ink);border-radius:999px;'
+            f'font-family:var(--display);font-weight:700;font-size:13px;line-height:1.3;text-decoration:none;'
+            f'color:var(--ink)">{esc(i18n.t(lang, "nom_autre"))}</a>')
 
 
 def esc(s):
@@ -98,13 +116,6 @@ def table_html(t, primary=False):
     return f'<div class="tbl"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
-def fr_date(iso):
-    try:
-        return datetime.fromisoformat(iso.replace("Z", "+00:00")).strftime("%d/%m/%Y")
-    except Exception:
-        return ""
-
-
 def dur(sec):
     return f"{int(sec) // 60}:{int(sec) % 60:02d}" if sec else None
 
@@ -130,8 +141,10 @@ PRINT_JS = """<script>
 </script>"""
 
 
-def page(f, logo, pdf=None, logo_fftb=None):
-    """f : modèle complet d'une fiche (contenu + médias préparés) ; pdf : adresse du résumé A4."""
+def page(f, logo, pdf=None, logo_fftb=None, lang="fr", alt=None):
+    """f : modèle complet d'une fiche (contenu + médias préparés) ; pdf : adresse du résumé A4 ;
+    lang : langue de l'habillage ; alt : adresse de la même fiche dans l'autre langue."""
+    T = lambda k, **kw: i18n.t(lang, k, **kw)  # noqa: E731
     title = f["title"]
     secs = f["sections"]
     by_key = {}
@@ -176,47 +189,47 @@ def page(f, logo, pdf=None, logo_fftb=None):
         label = f'<p class="vlabel">{esc(v["label"])}</p>' if v.get("label") else ""
         if v["kind"] == "vimeo":
             d = dur(v.get("duration"))
-            tag = "Vidéo" + (f" · {d}" if d else "")
+            tag = T("video") + (f" · {d}" if d else "")
             if v.get("thumb"):
-                vids.append(f'<div class="vitem">{label}<a class="vthumb" href="{esc(v["link"])}" target="_blank" rel="noopener" aria-label="Lire la vidéo (nouvel onglet)"><img src="{v["thumb"]}" alt="Miniature de la vidéo" loading="lazy"><span class="play">{PLAY}</span><span class="tag">{tag}</span></a></div>')
+                vids.append(f'<div class="vitem">{label}<a class="vthumb" href="{esc(v["link"])}" target="_blank" rel="noopener" aria-label="{esc(T("video_lire"))}"><img src="{v["thumb"]}" alt="{esc(T("video_miniature"))}" loading="lazy"><span class="play">{PLAY}</span><span class="tag">{tag}</span></a></div>')
             else:
-                vids.append(f'<div class="vitem">{label}<a class="vlink" href="{esc(v["link"])}" target="_blank" rel="noopener">▶ Voir la vidéo</a></div>')
+                vids.append(f'<div class="vitem">{label}<a class="vlink" href="{esc(v["link"])}" target="_blank" rel="noopener">{esc(T("video_lien"))}</a></div>')
         elif v["kind"] == "file":
             poster = f' poster="{v["poster"]}"' if v.get("poster") else ""
             vids.append(f'<div class="vitem">{label}<video controls preload="none" playsinline{poster}><source src="{v["mp4"]}" type="video/mp4"></video></div>')
         elif v["kind"] == "link":
-            vids.append(f'<div class="vitem">{label}<a class="vlink" href="{esc(v["link"])}" target="_blank" rel="noopener">▶ Voir la vidéo</a></div>')
+            vids.append(f'<div class="vitem">{label}<a class="vlink" href="{esc(v["link"])}" target="_blank" rel="noopener">{esc(T("video_lien"))}</a></div>')
     vids_html = f'<div class="videos">{"".join(vids)}</div>' if vids else ""
 
     photos = f["photos"]
     gal = ""
     if photos:
         items = "".join(
-            f'<button type="button" data-full="{p["1600"]}" aria-label="Agrandir la photo {i + 1}"><img src="{p["800"]}" width="{min(800, p["w"])}" height="{round(min(800, p["w"]) * p["h"] / max(p["w"], 1))}" alt="{esc(title)}, photo {i + 1}" loading="lazy"></button>'
+            f'<button type="button" data-full="{p["1600"]}" aria-label="{esc(T("photo_agrandir", n=i + 1))}"><img src="{p["800"]}" width="{min(800, p["w"])}" height="{round(min(800, p["w"]) * p["h"] / max(p["w"], 1))}" alt="{esc(T("photo_alt", titre=title, n=i + 1))}" loading="lazy"></button>'
             for i, p in enumerate(photos))
-        gal = f'<p class="count">{len(photos)} photo{"s" if len(photos) > 1 else ""}</p><div class="gallery">{items}</div>'
+        gal = f'<p class="count">{i18n.nombre(lang, "photo_une", "photo_plusieurs", len(photos))}</p><div class="gallery">{items}</div>'
     media_extra = f'<ul class="dash">{nodes_html(f["media_nodes"])}</ul>' if f.get("media_nodes") else ""
-    media_title = f.get("media_title") or ("Photos & Vidéos" if vids else "Photos")
+    media_title = f.get("media_title") or (T("media_defaut") if vids else T("media_photos"))
     media_html = ""
     if vids or photos or media_extra:
         media_html = f'<section class="media"><div class="wrap"><h2>{esc(media_title)}</h2>{media_extra}{vids_html}{gal}</div></section>'
 
     actions = ""
     if pdf:
-        fname = f"Fiche-technique-MadCityZen-{f['slug']}.pdf"
-        actions = (f'<div class="actions"><a class="btn" href="{pdf}" download="{fname}">{DL_ICON}<span>Télécharger la fiche PDF</span></a>'
-                   f'<button type="button" class="btn ghost" id="print-pdf" data-pdf="{pdf}">{PRINT_ICON}<span>Imprimer</span></button></div>')
+        fname = f"{T('pdf_nom')}-{f['slug']}.pdf"
+        actions = (f'<div class="actions"><a class="btn" href="{pdf}" download="{fname}">{DL_ICON}<span>{esc(T("pdf_telecharger"))}</span></a>'
+                   f'<button type="button" class="btn ghost" id="print-pdf" data-pdf="{pdf}">{PRINT_ICON}<span>{esc(T("pdf_imprimer"))}</span></button></div>')
     short = split_title_parts(title)[0]
     fftb_badge = (f'<div class="fftb">'
-                  f'<img src="/{logo_fftb}" alt="Fédération Française de Team Building" loading="lazy">'
-                  f'<span>Membre de la<br>Fédération Française<br>de Team Building</span></div>') if logo_fftb else ""
+                  f'<img src="/{logo_fftb}" alt="{esc(T("fftb_alt"))}" loading="lazy">'
+                  f'<span>{T("fftb_texte")}</span></div>') if logo_fftb else ""
     return f"""<!doctype html>
-<html lang="fr">
+<html lang="{T("code")}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="{ROBOTS}">
-<title>{esc(short.title())} · Fiche technique MadCityZen</title>
+<title>{esc(short.title())} · {esc(T("titre_suffixe"))}</title>
 <link rel="icon" href="/{logo}">
 {FONTS}
 <style>{CSS}</style>
@@ -224,7 +237,7 @@ def page(f, logo, pdf=None, logo_fftb=None):
 <body>
 <header class="top"><div class="wrap">
 <div class="brand"><img src="/{logo}" alt="MadCityZen">{fftb_badge}</div>
-<div style="display:flex;flex-direction:column;align-items:flex-end;gap:2px"><span class="kicker">Fiche technique</span><span class="meta">Mise à jour le {fr_date(f["updated"])}</span></div>
+<div style="display:flex;flex-direction:column;align-items:flex-end;gap:2px"><span class="kicker">{esc(T("kicker"))}</span><span class="meta">{esc(T("maj"))} {i18n.date(f["updated"], lang)}</span>{lien_langue(alt, lang)}</div>
 </div></header>
 <main>
 <section class="wrap">
@@ -239,7 +252,7 @@ def page(f, logo, pdf=None, logo_fftb=None):
 {media_html}
 </main>
 <footer class="bot"><div class="wrap"><span class="kicker">MadCityZen · {esc(title)}</span><a href="https://www.madcityzen.fr" target="_blank" rel="noopener">www.madcityzen.fr</a></div></footer>
-{LIGHTBOX_JS if photos else ""}
+{lightbox_js(lang) if photos else ""}
 {PRINT_JS if pdf else ""}
 </body>
 </html>
@@ -276,12 +289,18 @@ CAT_CSS = """
 """
 
 
-def index(fiches, logo, base_url):
+def index(fiches, logo, base_url, lang="fr", alt=None):
     """Liste publique (non indexée) de toutes les fiches, par catégorie."""
+    T = lambda k, **kw: i18n.t(lang, k, **kw)  # noqa: E731
+    prefixe = "" if lang == "fr" else f"/{lang}"
     cats = []
     for f in fiches:
         if f["category"] not in cats:
             cats.append(f["category"])
+    # Compteur de résultats de la recherche. Le français garde sa forme d'origine, pour que
+    # la page publiée reste identique au bit près tant qu'on ne touche pas à son contenu.
+    cnt_js = ("n+' fiche'+(n>1?'s':'')" if lang == "fr" else
+              f"n+' '+(n>1?{json.dumps(T('fiche_plusieurs'))}:{json.dumps(T('fiche_une'))})")
     nav, blocks = [], []
     for i, c in enumerate(cats):
         items = [x for x in fiches if x["category"] == c]
@@ -293,30 +312,31 @@ def index(fiches, logo, base_url):
             im = f'<img src="{img}" alt="" loading="lazy" decoding="async">' if img else f'<i class="noimg"><img src="/{logo}" alt=""></i>'
             name, sub = split_title_parts(f["title"])
             sub_html = f"<small>{esc(sub)}</small>" if sub else ""
-            tiles.append(f'<a class="ct" href="/{f["slug"]}" data-q="{esc(strip_accents(f["title"] + " " + c).lower())}">{im}<span>{esc(name)}{sub_html}</span></a>')
-        blocks.append(f'<section class="csec" id="{anchor}"><div class="chead"><h2>{esc(c)}</h2><span>{len(items)} fiche{"s" if len(items) > 1 else ""}</span></div><div class="cgrid">{"".join(tiles)}</div></section>')
+            tiles.append(f'<a class="ct" href="{prefixe}/{f["slug"]}" data-q="{esc(strip_accents(f["title"] + " " + c).lower())}">{im}<span>{esc(name)}{sub_html}</span></a>')
+        n_i = len(items)
+        blocks.append(f'<section class="csec" id="{anchor}"><div class="chead"><h2>{esc(c)}</h2><span>{n_i} {T("fiche_plusieurs") if n_i > 1 else T("fiche_une")}</span></div><div class="cgrid">{"".join(tiles)}</div></section>')
     return f"""<!doctype html>
-<html lang="fr">
+<html lang="{T("code")}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="{ROBOTS}">
-<title>Fiches techniques MadCityZen</title>
+<title>{esc(T("accueil_titre"))}</title>
 <link rel="icon" href="/{logo}">
 {FONTS}
 <style>{CSS}{CAT_CSS}</style>
 </head>
 <body>
-<header class="top"><div class="wrap"><img src="/{logo}" alt="MadCityZen"><span class="kicker">Fiches techniques</span></div></header>
-<div class="wrap intro"><h1>Fiches techniques des animations</h1>
-<p>Nos {len(fiches)} animations classées par univers. Cliquez sur une fiche pour consulter le détail technique, le staff, les besoins sur place, les photos et les vidéos.</p></div>
-<nav class="cnav" aria-label="Catégories"><div class="wrap">{"".join(nav)}<input type="search" placeholder="Rechercher…" aria-label="Rechercher une animation" id="q"></div></nav>
+<header class="top"><div class="wrap"><img src="/{logo}" alt="MadCityZen"><span class="kicker">{esc(T("accueil_kicker"))}</span>{lien_langue(alt, lang)}</div></header>
+<div class="wrap intro"><h1>{esc(T("accueil_h1"))}</h1>
+<p>{esc(T("accueil_intro", n=len(fiches)))}</p></div>
+<nav class="cnav" aria-label="{esc(T("accueil_categories"))}"><div class="wrap">{"".join(nav)}<input type="search" placeholder="{esc(T("accueil_chercher"))}" aria-label="{esc(T("accueil_chercher_aria"))}" id="q"></div></nav>
 <main class="wrap">
 {"".join(blocks)}
-<section class="csec" id="results" hidden><div class="chead"><h2>Résultats</h2><span id="rcount"></span></div><div class="cgrid" id="rgrid"></div></section>
-<p class="empty" id="none">Aucune animation ne correspond à cette recherche.</p>
+<section class="csec" id="results" hidden><div class="chead"><h2>{esc(T("accueil_resultats"))}</h2><span id="rcount"></span></div><div class="cgrid" id="rgrid"></div></section>
+<p class="empty" id="none">{esc(T("accueil_rien"))}</p>
 </main>
-<div class="wrap foot">MadCityZen · Animations et team building · <a href="https://www.madcityzen.fr">www.madcityzen.fr</a></div>
+<div class="wrap foot">{esc(T("pied"))} · <a href="https://www.madcityzen.fr">www.madcityzen.fr</a></div>
 <script>
 (function(){{
   var q=document.getElementById('q'), none=document.getElementById('none');
@@ -339,7 +359,7 @@ def index(fiches, logo, base_url):
     hits.sort(function(a,b){{ return a.getAttribute('data-q').localeCompare(b.getAttribute('data-q')); }});
     hits.forEach(function(t){{ rgrid.appendChild(t.cloneNode(true)); }});
     var n=hits.length;
-    res.hidden=n===0; rcount.textContent=n+' fiche'+(n>1?'s':'');
+    res.hidden=n===0; rcount.textContent={cnt_js};
     none.style.display=n?'none':'block';
   }});
 }})();

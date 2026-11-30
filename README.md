@@ -39,6 +39,29 @@ Cloudflare Pages : **https://fiches.madcityzen.fr**
 
 ⚠ Ne jamais modifier le `slug` d'une fiche existante : c'est l'adresse déjà envoyée aux clients.
 
+## Version anglaise d'une fiche
+
+Une fiche traduite est publiée à `https://fiches.madcityzen.fr/en/<nom-de-la-fiche>`, avec son
+propre résumé PDF, et un bouton **English / Français** relie les deux versions. L'adresse française
+ne change pas. Les fiches sans traduction n'apparaissent qu'en français, et `/en/` ne liste que
+celles qui sont traduites.
+
+Le texte anglais vit dans `config/en/<nom-de-la-fiche>.json` : une liste de passages
+`{"fr": …, "en": …}`, relue et corrigée à la main, qu'aucun automatisme ne réécrit.
+
+1. **Préparer les passages** : `NOTION_TOKEN=… python build.py --only <fiche> --segments en`
+   crée ou complète le fichier avec le texte français à traduire. Les traductions déjà saisies
+   sont conservées, les passages disparus de Notion sont retirés.
+2. **Traduire** : remplir le champ `en` de chaque passage, en gardant les balises HTML présentes
+   dans le français (`<strong>`, `<a href…>`, `<br>`). Un passage laissé vide est publié en français.
+3. **Publier** : rien de particulier, la publication suivante s'en charge.
+
+Le texte français sert de clé de correspondance, mise en forme et espaces ignorés : retoucher un
+gras dans Notion ne fait pas perdre la traduction. En revanche, si le texte français change
+vraiment, le passage repasse en français et le résumé de la publication le signale — plutôt que
+de laisser en ligne une version anglaise périmée. Le détail est dans `rapport-publication.json`
+(nombre de passages, lesquels ne sont pas traduits, lesquels ne correspondent plus).
+
 ## Retirer une fiche du site
 
 Ajouter `"retiree": true` à son entrée dans `config/fiches.json`. Sans cela, une fiche enregistrée

@@ -15,7 +15,7 @@ from pathlib import Path
 from mcz.notion import Notion, plain, file_url
 from mcz.parse import FicheParser
 from mcz.media import Media, key
-from mcz import render, pdf
+from mcz import render, pdf, i18n
 import hashlib
 
 ROOT = Path(__file__).parent
@@ -227,25 +227,26 @@ def build_fiche(notion, media, photos, state, cfg, pid, category):
                      or next((v.get("thumb") or v.get("poster") for v in model.get("videos", []) if v.get("thumb") or v.get("poster")), None)}
 
 
-def make_pdfs(fiches):
-    """Résumé A4 imprimable de chaque fiche (out/pdf/<slug>.pdf), mis en cache selon son contenu."""
+def make_pdfs(fiches, lang="fr", dest=None):
+    """Résumé A4 imprimable de chaque fiche (out/[langue/]pdf/<slug>.pdf), mis en cache selon son contenu."""
+    dest = dest if dest is not None else OUT / "pdf"
     fdir = OUT / "assets"
     fdir.mkdir(exist_ok=True)
     for w in (ROOT / "assets" / "fonts").glob("*.woff2"):
         shutil.copy2(w, fdir / w.name)
-    (OUT / "pdf").mkdir(exist_ok=True)
+    dest.mkdir(parents=True, exist_ok=True)
     pcache = CACHE / "pdf"
     pcache.mkdir(exist_ok=True)
     todo = []
     for f in fiches:
-        doc = pdf.page(f, LOGO, BASE_URL, LOGO_FFTB)
+        doc = pdf.page(f, LOGO, BASE_URL, LOGO_FFTB, lang)
         h = hashlib.sha256(doc.encode()).hexdigest()[:20]
         cached = pcache / f"{h}.pdf"
         if cached.exists():
-            shutil.copy2(cached, OUT / "pdf" / f"{f['slug']}.pdf")
+            shutil.copy2(cached, dest / f"{f['slug']}.pdf")
         else:
             todo.append((f, doc, cached))
-    log(f"PDF : {len(fiches) - len(todo)} en cache, {len(todo)} à générer")
+    log(f"PDF ({lang}) : {len(fiches) - len(todo)} en cache, {len(todo)} à générer")
     if not todo:
         return
     from playwright.sync_api import sync_playwright
@@ -253,7 +254,7 @@ def make_pdfs(fiches):
         browser = p.chromium.launch()
         pg = browser.new_page()
         for f, doc, cached in todo:
-            src = OUT / f"__pdf_{f['slug']}.html"
+            src = OUT / f"__pdf_{lang}_{f['slug']}.html"
             src.write_text(doc, encoding="utf-8")
             try:
                 pg.goto(src.resolve().as_uri())
@@ -262,7 +263,7 @@ def make_pdfs(fiches):
                 if fit.get("over"):
                     warn(f"{f['slug']} : le résumé PDF déborde d'une page")
                 pg.pdf(path=str(cached), format="A4", print_background=True, prefer_css_page_size=True)
-                shutil.copy2(cached, OUT / "pdf" / f"{f['slug']}.pdf")
+                shutil.copy2(cached, dest / f"{f['slug']}.pdf")
             except Exception as e:
                 warn(f"{f['slug']} : PDF non généré ({e})")
             finally:
@@ -292,9 +293,34 @@ export async function onRequest(ctx) {{
 """, encoding="utf-8")
 
 
+def ecrire_segments(fiches, lang):
+    """Crée ou complète config/<langue>/<slug>.json avec les passages à traduire.
+
+    Les traductions déjà saisies sont conservées (correspondance sur le texte français
+    normalisé) ; les passages disparus de la fiche sortent du fichier."""
+    dossier = ROOT / "config" / lang
+    dossier.mkdir(parents=True, exist_ok=True)
+    for f in fiches:
+        chemin = dossier / f"{f['slug']}.json"
+        connus = {}
+        if chemin.exists():
+            for p in json.loads(chemin.read_text(encoding="utf-8")).get("segments", []):
+                if p.get("fr") and p.get(lang):
+                    connus[i18n.cle(p["fr"])] = p[lang]
+        segs = [{"fr": s, lang: connus.get(i18n.cle(s), "")} for s in i18n.segments(f)]
+        chemin.write_text(json.dumps({
+            "_doc": f"Traduction {lang} de « {f['title']} ». Remplir le champ \"{lang}\" de chaque passage"
+                    f" en gardant les balises HTML du français ; un passage laissé vide est publié en"
+                    f" français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage.",
+            "slug": f["slug"], "segments": segs}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        log(f"  config/{lang}/{f['slug']}.json : {sum(1 for s in segs if s[lang])}/{len(segs)} passage(s) traduits")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="slugs séparés par des virgules (test)")
+    ap.add_argument("--segments", metavar="LANGUE",
+                    help="écrit les passages à traduire dans config/LANGUE/ puis s'arrête (ne publie rien)")
     args = ap.parse_args()
 
     cfg_path = ROOT / "config" / "fiches.json"
@@ -381,21 +407,70 @@ def main():
                        *[f"- ⚠ {w}" for w in warnings]])
         sys.exit(1)
 
+    if args.segments:
+        log(f"\nPassages à traduire ({args.segments}) :")
+        ecrire_segments(fiches, args.segments)
+        return
+
     (OUT / "media").mkdir(exist_ok=True)
     shutil.copy2(ROOT / "assets" / "logo-madcityzen.svg", OUT / LOGO)
     shutil.copy2(ROOT / "assets" / "logo-fftb.png", OUT / LOGO_FFTB)
     # photos sources déposées via Claude (référencées en images externes dans Notion)
     if (ROOT / "assets" / "uploads").exists():
         shutil.copytree(ROOT / "assets" / "uploads", OUT / "uploads")
+    # Traductions disponibles : config/<langue>/<slug>.json. Une fiche sans fichier reste
+    # publiée en français uniquement ; un passage sans traduction est publié en français.
+    traductions, etat_trad = {}, []
+    for lang in i18n.LANGS:
+        if lang == "fr" or not (ROOT / "config" / lang).is_dir():
+            continue
+        traduites = []
+        for f in fiches:
+            chemin = ROOT / "config" / lang / f"{f['slug']}.json"
+            if not chemin.exists():
+                continue
+            try:
+                dico = i18n.Dico.charger(chemin, lang)
+            except Exception as e:
+                warn(f"{f['slug']} : traduction {lang} illisible, fiche non publiée dans cette langue ({e})")
+                continue
+            traduites.append(i18n.traduire(f, dico, lang))
+            total = len(i18n.segments(f))
+            if dico.manquants:
+                warn(f"{f['slug']} : {len(dico.manquants)} passage(s) sur {total} sans traduction {lang}, publiés en français")
+            if dico.orphelins:
+                warn(f"{f['slug']} : {len(dico.orphelins)} traduction(s) {lang} ne correspondent plus au texte français")
+            etat_trad.append({"slug": f["slug"], "langue": lang, "passages": total,
+                              "traduits": total - len(dico.manquants),
+                              "sans_traduction": dico.manquants, "orphelins": dico.orphelins})
+        if traduites:
+            traductions[lang] = traduites
+            log(f"{lang} : {len(traduites)} fiche(s) traduite(s)")
+
+    alt_accueil = next((f"/{lang}/" for lang in traductions), None)
+    traduits = {lang: {f["slug"] for f in fs} for lang, fs in traductions.items()}
+
     make_pdfs(fiches)
     for f in fiches:
         has_pdf = (OUT / "pdf" / f"{f['slug']}.pdf").exists()
-        (OUT / f"{f['slug']}.html").write_text(render.page(f, LOGO, f"/pdf/{f['slug']}.pdf" if has_pdf else None, LOGO_FFTB), encoding="utf-8")
+        alt = next((f"/{lang}/{f['slug']}" for lang in traductions if f["slug"] in traduits[lang]), None)
+        (OUT / f"{f['slug']}.html").write_text(
+            render.page(f, LOGO, f"/pdf/{f['slug']}.pdf" if has_pdf else None, LOGO_FFTB, alt=alt), encoding="utf-8")
+    for lang, fs in traductions.items():
+        ldir = OUT / lang
+        ldir.mkdir(exist_ok=True)
+        make_pdfs(fs, lang, ldir / "pdf")
+        for f in fs:
+            has_pdf = (ldir / "pdf" / f"{f['slug']}.pdf").exists()
+            (ldir / f"{f['slug']}.html").write_text(
+                render.page(f, LOGO, f"/{lang}/pdf/{f['slug']}.pdf" if has_pdf else None, LOGO_FFTB,
+                            lang=lang, alt=f"/{f['slug']}"), encoding="utf-8")
+        (ldir / "index.html").write_text(render.index(fs, LOGO, BASE_URL, lang=lang, alt="/"), encoding="utf-8")
     site = json.loads((ROOT / "config" / "site.json").read_text(encoding="utf-8"))
     cat_dir = OUT / site["catalogue_path"]
     cat_dir.mkdir()
     # page d'accueil : liste publique de toutes les fiches (non indexée, comme tout le site)
-    catalogue = render.index(fiches, LOGO, BASE_URL)
+    catalogue = render.index(fiches, LOGO, BASE_URL, alt=alt_accueil)
     (OUT / "index.html").write_text(catalogue, encoding="utf-8")
     # ancienne adresse interne conservée (même contenu) ; elle héberge aussi le rapport
     (cat_dir / "index.html").write_text(catalogue, encoding="utf-8")
@@ -408,6 +483,7 @@ def main():
     (cat_dir / "rapport-publication.json").write_text(json.dumps({
         "fiches": len(fiches), "appels_notion": notion.calls,
         "avertissements": warnings,
+        "traductions": etat_trad,
         "detail": [{"slug": f["slug"], "titre": f["title"], "photos": len(f["photos"]), "videos": len(f["videos"]),
                     "sections": [s["title"] for s in f["sections"]]} for f in fiches],
     }, ensure_ascii=False, indent=1), encoding="utf-8")

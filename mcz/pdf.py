@@ -11,7 +11,8 @@ import re
 import qrcode
 import qrcode.image.svg
 
-from .render import split_title, card_nodes, strip_tags, fr_date
+from .render import split_title, card_nodes, strip_tags
+from . import i18n
 
 ROBOTS = "noindex, nofollow, noarchive, nosnippet, noimageindex"
 
@@ -59,8 +60,9 @@ def deroule_summary(sections, budget=520):
     return out, cut or len(out) < len(flat)
 
 
-def page(f, logo, base_url, logo_fftb=None):
-    url = f"{base_url}/{f['slug']}"
+def page(f, logo, base_url, logo_fftb=None, lang="fr"):
+    T = lambda k, **kw: i18n.t(lang, k, **kw)  # noqa: E731
+    url = f"{base_url}/{f['slug']}" if lang == "fr" else f"{base_url}/{lang}/{f['slug']}"
     by_key = {}
     for s in f["sections"]:
         by_key.setdefault(s["key"], []).append(s)
@@ -91,8 +93,8 @@ def page(f, logo, base_url, logo_fftb=None):
     deroule = ""
     if flat:
         items = "".join(f'<li class="d">{n["html"]}</li>' for n in flat)
-        deroule = (f'<section class="box soft" id="der"><h3>Déroulé (résumé)</h3><ul>{items}</ul>'
-                   f'<p class="more" hidden>Déroulé complet sur la fiche en ligne.</p></section>')
+        deroule = (f'<section class="box soft" id="der"><h3>{html.escape(T("pdf_deroule"))}</h3><ul>{items}</ul>'
+                   f'<p class="more" hidden>{html.escape(T("pdf_deroule_suite"))}</p></section>')
 
     photos = []
     if f.get("cover"):
@@ -111,20 +113,20 @@ def page(f, logo, base_url, logo_fftb=None):
     n_ph, n_v = len(f.get("photos", [])), len(f.get("videos", []))
     media_note = []
     if n_ph:
-        media_note.append(f"{n_ph} photo{'s' if n_ph > 1 else ''}")
+        media_note.append(i18n.nombre(lang, "photo_une", "photo_plusieurs", n_ph))
     if n_v:
-        media_note.append(f"{n_v} vidéo{'s' if n_v > 1 else ''}")
-    media_txt = (" · ".join(media_note) + " à voir en ligne") if media_note else "Fiche complète en ligne"
+        media_note.append(i18n.nombre(lang, "video_une", "video_plusieurs", n_v))
+    media_txt = (" · ".join(media_note) + " " + T("pdf_a_voir")) if media_note else T("pdf_en_ligne")
 
     callout = f'<p class="callout">{f["callout"]}</p>' if f.get("callout") else ""
 
-    fftb = (f'<span class="fb"><img src="{logo_fftb}" alt="Fédération Française de Team Building">'
-            f'Membre de la<br>Fédération Française<br>de Team Building</span>') if logo_fftb else ""
+    fftb = (f'<span class="fb"><img src="{logo_fftb}" alt="{html.escape(T("fftb_alt"))}">'
+            f'{T("fftb_pdf")}</span>') if logo_fftb else ""
 
     return f"""<!doctype html>
-<html lang="fr"><head><meta charset="utf-8">
+<html lang="{T("code")}"><head><meta charset="utf-8">
 <meta name="robots" content="{ROBOTS}">
-<title>{html.escape(f['title'])} · Fiche technique MadCityZen</title>
+<title>{html.escape(f['title'])} · {html.escape(T("titre_suffixe"))}</title>
 <style>
 @font-face{{font-family:Gabarito;src:url(assets/gabarito-latin-wght-normal.woff2) format("woff2");font-weight:400 900}}
 @font-face{{font-family:Figtree;src:url(assets/figtree-latin-wght-normal.woff2) format("woff2");font-weight:300 900}}
@@ -176,14 +178,14 @@ h1 .sub{{display:block;font-weight:700;font-size:.46em;line-height:1.25;margin-t
 footer{{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:2mm;margin-top:3mm;font-size:7.6pt;color:var(--muted)}}
 </style></head>
 <body><div class="sheet" id="sheet">
-<header><div class="brand"><img src="{logo}" alt="MadCityZen">{fftb}</div><div class="k">Fiche technique<small>Mise à jour le {fr_date(f['updated'])}</small></div></header>
+<header><div class="brand"><img src="{logo}" alt="MadCityZen">{fftb}</div><div class="k">{html.escape(T("kicker"))}<small>{html.escape(T("maj"))} {i18n.date(f['updated'], lang)}</small></div></header>
 <div class="title"><h1>{split_title(f['title'])}</h1>{callout}</div>
 {spec}
 <div class="cols" id="cols">
 <div class="col" id="left">{block('technique')}{block('staff')}{block('client', 'alert')}{block('options', 'opt')}{others}</div>
-<div class="col" id="right">{ph_html}{deroule}<div class="online">{qr_svg(url)}<div><b>Fiche complète en ligne</b><span>{media_txt}<br>{html.escape(url.replace('https://', ''))}</span></div></div></div>
+<div class="col" id="right">{ph_html}{deroule}<div class="online">{qr_svg(url)}<div><b>{html.escape(T("pdf_en_ligne"))}</b><span>{media_txt}<br>{html.escape(url.replace('https://', ''))}</span></div></div></div>
 </div>
-<footer><span>MadCityZen · Animations et team building</span><span>www.madcityzen.fr</span></footer>
+<footer><span>{html.escape(T("pied"))}</span><span>www.madcityzen.fr</span></footer>
 </div>
 <script>
 // ajuste la taille du texte pour que tout tienne sur une page A4
