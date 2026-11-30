@@ -41,14 +41,29 @@ def lightbox_js(lang="fr"):
     return js
 
 
-def lien_langue(alt, lang):
-    """Petit bouton vers la même fiche dans l'autre langue (rien si elle n'existe pas)."""
+# Globe : symbole universel de la langue, dessiné dans le style des autres icônes du site
+# (grille 24×24, trait de 2 px aux bouts arrondis). Pas de drapeau : un drapeau désigne un pays,
+# pas une langue, et l'anglais d'un client n'est ni britannique ni américain par défaut.
+GLOBE = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+         'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+         '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/>'
+         '<path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18"/></svg>')
+
+
+def selecteur_langue(alt, lang):
+    """Sélecteur « FR | EN » : la langue courante est pleine, l'autre est un lien vers la fiche
+    jumelle. L'ordre des langues est fixe, pour que le bouton ne change pas de place d'une page à
+    l'autre. Rien n'est affiché tant qu'il n'existe pas de version dans l'autre langue."""
     if not alt:
         return ""
-    return (f'<a href="{esc(alt)}" hreflang="{i18n.t(lang, "autre")}" aria-label="{esc(i18n.t(lang, "aria_autre"))}"'
-            f' style="margin-top:5px;padding:3px 11px;border:1.5px solid var(--ink);border-radius:999px;'
-            f'font-family:var(--display);font-weight:700;font-size:13px;line-height:1.3;text-decoration:none;'
-            f'color:var(--ink)">{esc(i18n.t(lang, "nom_autre"))}</a>')
+    items = []
+    for code in i18n.LANGS:
+        if code == lang:
+            items.append(f'<span class="on" aria-current="true">{code.upper()}</span>')
+        else:
+            items.append(f'<a href="{esc(alt)}" hreflang="{code}" '
+                         f'aria-label="{esc(i18n.t(lang, "aria_autre"))}">{code.upper()}</a>')
+    return f'<span class="lang">{GLOBE}<span class="sw">{"".join(items)}</span></span>'
 
 
 def esc(s):
@@ -237,7 +252,7 @@ def page(f, logo, pdf=None, logo_fftb=None, lang="fr", alt=None):
 <body>
 <header class="top"><div class="wrap">
 <div class="brand"><img src="/{logo}" alt="MadCityZen">{fftb_badge}</div>
-<div style="display:flex;flex-direction:column;align-items:flex-end;gap:2px"><span class="kicker">{esc(T("kicker"))}</span><span class="meta">{esc(T("maj"))} {i18n.date(f["updated"], lang)}</span>{lien_langue(alt, lang)}</div>
+<div style="display:flex;flex-direction:column;align-items:flex-end;gap:2px"><span class="kicker">{esc(T("kicker"))}</span><span class="meta">{esc(T("maj"))} {i18n.date(f["updated"], lang)}</span>{selecteur_langue(alt, lang)}</div>
 </div></header>
 <main>
 <section class="wrap">
@@ -327,7 +342,7 @@ def index(fiches, logo, base_url, lang="fr", alt=None):
 <style>{CSS}{CAT_CSS}</style>
 </head>
 <body>
-<header class="top"><div class="wrap"><img src="/{logo}" alt="MadCityZen"><span class="kicker">{esc(T("accueil_kicker"))}</span>{lien_langue(alt, lang)}</div></header>
+<header class="top"><div class="wrap"><img src="/{logo}" alt="MadCityZen"><span class="kicker">{esc(T("accueil_kicker"))}</span>{selecteur_langue(alt, lang)}</div></header>
 <div class="wrap intro"><h1>{esc(T("accueil_h1"))}</h1>
 <p>{esc(T("accueil_intro", n=len(fiches)))}</p></div>
 <nav class="cnav" aria-label="{esc(T("accueil_categories"))}"><div class="wrap">{"".join(nav)}<input type="search" placeholder="{esc(T("accueil_chercher"))}" aria-label="{esc(T("accueil_chercher_aria"))}" id="q"></div></nav>

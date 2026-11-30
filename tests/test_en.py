@@ -117,11 +117,23 @@ def main():
           '<html lang="fr">' in html_fr and "Fiche technique" in html_fr
           and "Technical details" not in html_fr)
 
-    # --- commutateur de langue
-    check("lien FR -> EN", 'href="/en/atelier-fresque"' in html_fr and ">English<" in html_fr)
-    check("lien EN -> FR", 'href="/atelier-fresque"' in html_en and ">Français<" in html_en)
-    check("aucun lien de langue sans traduction",
-          ">English<" not in render.page(f, "media/logo.svg"))
+    # --- sélecteur de langue
+    check("sélecteur sur la page française",
+          'class="lang"' in html_fr and 'href="/en/atelier-fresque"' in html_fr
+          and 'hreflang="en"' in html_fr)
+    check("sélecteur sur la page anglaise",
+          'class="lang"' in html_en and 'href="/atelier-fresque"' in html_en
+          and 'hreflang="fr"' in html_en)
+    check("la langue courante n'est pas un lien",
+          '<span class="on" aria-current="true">' in html_fr
+          and html_fr.count('class="lang"') == 1)
+    check("le globe est dessiné dans le style du site",
+          '<circle cx="12" cy="12" r="9"/>' in html_fr and 'stroke-width="2"' in html_fr)
+    check("aucun drapeau (ni SVG, ni émoji)",
+          "#002654" not in html_fr and "\U0001f1eb\U0001f1f7" not in html_fr
+          and "\U0001f1ec\U0001f1e7" not in html_fr)
+    check("aucun sélecteur sans traduction",
+          'class="lang"' not in render.page(f, "media/logo.svg"))
 
     # --- accueil anglais
     idx = render.index([fe], "media/logo.svg", build.BASE_URL, lang="en", alt="/")

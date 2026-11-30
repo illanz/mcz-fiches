@@ -20,6 +20,12 @@ header.top .brand{display:flex;flex-wrap:wrap;align-items:center;gap:18px}
 header.top .brand>img{height:46px;width:auto;display:block}
 .kicker{font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.09em;text-transform:uppercase}
 .meta{font-size:14px;color:var(--muted)}
+.lang{display:inline-flex;align-items:center;gap:7px;margin-top:4px;padding:3px 5px 3px 10px;border:1.5px solid var(--ink);border-radius:999px;line-height:1;background:#fff}
+.lang>svg{display:block;flex:none;width:15px;height:15px;opacity:.75}
+.lang .sw{display:inline-flex;align-items:center;gap:2px}
+.lang .sw>*{padding:2px 8px;border-radius:999px;font-family:var(--display);font-weight:700;font-size:13px;line-height:1.3;text-decoration:none;color:var(--ink)}
+.lang .on{background:var(--ink);color:var(--bg)}
+.lang a:hover,.lang a:focus-visible{background:var(--primary)}
 .actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px;padding-top:20px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border:2px solid var(--ink);border-radius:999px;background:var(--ink);color:var(--bg);font-family:var(--display);font-weight:700;font-size:16px;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover,.btn:focus-visible{background:var(--primary);border-color:var(--primary);color:var(--ink)}
