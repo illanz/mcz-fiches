@@ -5,10 +5,12 @@ on:
     branches: [main]
     paths: ["build.py", "mcz/**", "config/**", "assets/**", "requirements.txt", ".github/workflows/**"]
   schedule:
-    # 3 mises à jour par jour (heures UTC) : ~5h, 12h et 17h à Paris
-    - cron: "0 3 * * *"
-    - cron: "0 10 * * *"
-    - cron: "0 15 * * *"
+    # 3 mises à jour par jour (heures UTC) : à Paris ~4h43, 11h43 et 16h43 en hiver,
+    # une heure plus tard en été. La minute 43 évite les heures pleines, où GitHub décale
+    # le plus les exécutions planifiées (elles peuvent tout de même partir en retard).
+    - cron: "43 3 * * *"
+    - cron: "43 10 * * *"
+    - cron: "43 15 * * *"
   workflow_dispatch:        # bouton « Run workflow » pour publier immédiatement
     inputs:
       reset_cache:
@@ -20,14 +22,19 @@ concurrency:
   group: publier-fiches
   cancel-in-progress: false
 
+permissions:
+  contents: write           # pour enregistrer l'adresse des nouvelles fiches (dernière étape)
+
 jobs:
   publier:
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0    # historique complet : la dernière étape peut avoir à se rebaser
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -38,9 +45,12 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           python -m playwright install --with-deps chromium
 
+      - name: Vérifier la lecture et le rendu des fiches (test hors ligne)
+        run: python tests/test_offline.py
+
       - name: Restaurer le cache des médias
         if: ${{ !inputs.reset_cache }}
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: .cache
           key: medias-${{ github.run_id }}
@@ -53,7 +63,7 @@ jobs:
 
       - name: Enregistrer le cache des médias
         if: always()
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: .cache
           key: medias-${{ github.run_id }}
@@ -62,6 +72,37 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        # Le seul échec observé à cette étape est passager (Cloudflare répond « code: 971,
+        # consider throttling your request speed » pendant l'envoi des fichiers) : on réessaie.
         run: |
-          npx --yes wrangler@3.114.0 pages project create mcz-fiches --production-branch main 2>/dev/null || true
-          npx --yes wrangler@3.114.0 pages deploy out --project-name mcz-fiches --branch main --commit-dirty=true
+          for essai in 1 2 3; do
+            if npx --yes wrangler@3.114.0 pages deploy out --project-name mcz-fiches \
+                 --branch main --commit-dirty=true; then
+              exit 0
+            fi
+            echo "Envoi refusé (essai $essai/3), nouvelle tentative dans 60 s."
+            sleep 60
+          done
+          exit 1
+
+      # Une fiche créée dans Notion est publiée à une adresse déduite de son titre. build.py vient de
+      # l'inscrire dans config/fiches.json : on enregistre ce fichier dans le dépôt pour que l'adresse
+      # soit figée et qu'un titre retouché plus tard ne la change plus. [skip ci] : pas de republication.
+      - name: Figer l'adresse des nouvelles fiches
+        run: |
+          if git diff --quiet -- config/fiches.json; then
+            echo "Aucune nouvelle fiche à enregistrer."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/fiches.json
+          git commit -m "Fige l'adresse des nouvelles fiches publiées [skip ci]"
+          for essai in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push refusé (essai $essai), rebase sur main puis nouvelle tentative."
+            git fetch origin main && git rebase origin/main || exit 1
+          done
+          exit 1

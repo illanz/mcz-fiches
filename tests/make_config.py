@@ -1,6 +1,12 @@
-"""Génère config/fiches.json (une fois) : id Notion -> slug figé, étiquette(s) de galerie, catégorie.
-Les slugs sont figés pour que les liens envoyés dans les devis ne changent jamais."""
-import json, re, unicodedata
+"""Trace de la génération initiale de config/fiches.json : id Notion -> slug, étiquette(s), catégorie.
+
+⚠ Ce script a servi UNE SEULE FOIS, à la création du site. Il recalcule les slugs depuis les titres
+ci-dessous : les relancer sur un titre modifié depuis changerait l'adresse d'une fiche déjà envoyée
+à des clients. Il refuse donc d'écraser un config/fiches.json existant.
+
+Pour ajouter une fiche aujourd'hui : rien à faire ici — build.py enregistre la nouvelle fiche et
+fige son adresse tout seul ; il ne reste qu'à compléter son `photo_tags` à la main."""
+import json, re, sys, unicodedata
 from pathlib import Path
 
 ROWS = [
@@ -100,6 +106,12 @@ def slugify(s):
 
 
 def main():
+    p = Path(__file__).resolve().parent.parent / "config" / "fiches.json"
+    if p.exists():
+        sys.exit("config/fiches.json existe déjà : ce script ne doit pas l'écraser.\n"
+                 "Les slugs qu'il contient sont les adresses déjà envoyées aux clients ; les recalculer\n"
+                 "depuis les titres les changerait. Pour ajouter une fiche, laisser build.py l'enregistrer,\n"
+                 "ou modifier config/fiches.json à la main.")
     bases = [slugify(t.split(" - ")[0]) for _, _, t, _ in ROWS]
     out = []
     for (cat, pid, title, tags), base in zip(ROWS, bases):
@@ -107,7 +119,6 @@ def main():
         out.append({"id": pid, "slug": slug, "title": title, "category": cat, "photo_tags": tags})
     slugs = [o["slug"] for o in out]
     assert len(set(slugs)) == len(slugs), [s for s in slugs if slugs.count(s) > 1]
-    p = Path(__file__).resolve().parent.parent / "config" / "fiches.json"
     p.write_text(json.dumps({"_doc": "id Notion -> slug figé (ne pas modifier un slug déjà envoyé à un client), étiquette(s) de la galerie 'Photos Animations', catégorie de repli.",
                              "fiches": out}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(len(out), "fiches")

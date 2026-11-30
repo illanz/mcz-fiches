@@ -5,6 +5,7 @@ Sortie : dossier out/ prêt à publier sur Cloudflare Pages. Cache : dossier .ca
 """
 import argparse
 import json
+import os
 import re
 import shutil
 import sys
@@ -37,6 +38,15 @@ def log(*a):
 def warn(msg):
     warnings.append(msg)
     log("  ⚠ " + msg)
+
+
+def write_summary(lines):
+    """Résumé affiché en haut de l'exécution, dans l'onglet Actions de GitHub."""
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if not path:
+        return
+    with open(path, "a", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
 
 
 def slugify(s):
@@ -287,8 +297,14 @@ def main():
     ap.add_argument("--only", help="slugs séparés par des virgules (test)")
     args = ap.parse_args()
 
-    cfg_list = json.loads((ROOT / "config" / "fiches.json").read_text(encoding="utf-8"))["fiches"]
+    cfg_path = ROOT / "config" / "fiches.json"
+    cfg_doc = json.loads(cfg_path.read_text(encoding="utf-8"))
+    cfg_list = cfg_doc["fiches"]
     cfg_by_id = {c["id"]: c for c in cfg_list}
+    # Adresses déjà enregistrées : elles ont pu être envoyées à des clients, donc elles doivent
+    # toutes être republiées (voir le garde-fou plus bas). Une fiche « retiree » en est exclue.
+    enregistrees = {c["slug"] for c in cfg_list if not c.get("retiree")}
+    nouvelles = []
     CACHE.mkdir(exist_ok=True)
     state_path = CACHE / "state.json"
     state = json.loads(state_path.read_text()) if state_path.exists() else {}
@@ -317,6 +333,9 @@ def main():
     fiches = []
     for pid, cat in order:
         cfg = cfg_by_id.get(pid)
+        if cfg and cfg.get("retiree"):
+            log(f"• {cfg['slug']} : retirée du site (\"retiree\": true), non publiée")
+            continue
         if not cfg:
             try:
                 t = page_title(notion.page(pid))
@@ -326,8 +345,10 @@ def main():
             if slug in used_slugs:
                 slug = slugify(t) or pid
             used_slugs.add(slug)
-            cfg = {"id": pid, "slug": slug, "title": t, "category": cat, "photo_tags": []}
-            warn(f"nouvelle fiche « {t} » publiée à /{slug} : ajoutez son étiquette photo dans config/fiches.json")
+            cfg = {"id": pid, "slug": slug, "title": t, "category": cat or "", "photo_tags": []}
+            nouvelles.append(cfg)
+            warn(f"nouvelle fiche « {t} » publiée à /{slug} : adresse figée dans config/fiches.json, "
+                 f"ajoutez son étiquette de la base « Photos Animations » (photo_tags)")
         if only and cfg["slug"] not in only:
             continue
         log(f"• {cfg['slug']}")
@@ -337,6 +358,28 @@ def main():
             warn(f"{cfg['slug']} : erreur, fiche ignorée ({e})")
             continue
         fiches.append(f)
+
+    # Garde-fou : ne jamais publier un site où manque une fiche déjà enregistrée. Chaque publication
+    # remplace le site entier : une fiche absente deviendrait une adresse morte, alors qu'elle a
+    # peut-être déjà été envoyée à des clients. Mieux vaut garder la version précédente en ligne.
+    manquantes = sorted(enregistrees - {f["slug"] for f in fiches}) if not only else []
+    if manquantes:
+        texte = [f"**Publication annulée** : {len(manquantes)} fiche(s) déjà enregistrée(s) n'ont pas pu être générées.",
+                 "Les publier aurait retiré du site des adresses peut-être déjà envoyées à des clients :",
+                 "",
+                 *[f"- /{s}" for s in manquantes],
+                 "",
+                 "Corriger la cause (voir les avertissements ci-dessous) puis relancer la publication ;",
+                 "ou, si la fiche doit vraiment quitter le site, ajouter `\"retiree\": true` à son entrée",
+                 "dans `config/fiches.json`. La version précédente du site reste en ligne."]
+        log("")
+        for ligne in texte:
+            log(ligne.replace("**", "").replace("`", ""))
+        for w in warnings:
+            log("  - " + w)
+        write_summary(["### ⛔ Publication annulée", "", *texte, "",
+                       *[f"- ⚠ {w}" for w in warnings]])
+        sys.exit(1)
 
     (OUT / "media").mkdir(exist_ok=True)
     shutil.copy2(ROOT / "assets" / "logo-madcityzen.svg", OUT / LOGO)
@@ -370,17 +413,19 @@ def main():
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     media.save_meta()
     state_path.write_text(json.dumps(state, ensure_ascii=False))
+    # Adresse des nouvelles fiches figée dans la configuration : le workflow enregistre ce fichier
+    # dans le dépôt, pour qu'un titre retouché dans Notion ne change plus l'adresse publiée.
+    if nouvelles and not only:
+        cfg_doc["fiches"] = cfg_list + nouvelles
+        cfg_path.write_text(json.dumps(cfg_doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        log(f"\nconfig/fiches.json : adresse figée pour {len(nouvelles)} nouvelle(s) fiche(s).")
     n_files = sum(1 for _ in OUT.rglob("*") if _.is_file())
     log(f"\n{len(fiches)} fiches générées, {n_files} fichiers, {notion.calls} appels Notion.")
     if warnings:
         log(f"\n{len(warnings)} avertissement(s) :")
         for w in warnings:
             log("  - " + w)
-    summary = Path(__import__("os").environ.get("GITHUB_STEP_SUMMARY", "/dev/null"))
-    with open(summary, "a") as fh:
-        fh.write(f"### {len(fiches)} fiches publiées\n\n")
-        for w in warnings:
-            fh.write(f"- ⚠ {w}\n")
+    write_summary([f"### {len(fiches)} fiches publiées", ""] + [f"- ⚠ {w}" for w in warnings])
     if len(fiches) == 0:
         sys.exit(1)
 
