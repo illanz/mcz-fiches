@@ -1,0 +1,38 @@
+{
+ "_doc": "Traduction en de « COURSE DIGITALE ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "course-digitale",
+ "segments": [
+  {
+   "fr": "COURSE DIGITALE",
+   "en": "DIGITAL RACE"
+  },
+  {
+   "fr": "La course collaborative et connectée !",
+   "en": "The connected race you win together!"
+  },
+  {
+   "fr": "Nous partagerons, ensuite, le QR Code ou le lien internet qui permettra aux participants de rejoindre notre page web en ligne (cela nécessite donc une connexion internet stable). Ils pourront rejoindre une des deux équipes proposées.",
+   "en": "We then share the QR code or the web link that takes everyone to our online page — a stable internet connection is needed. Each person joins one of the two teams."
+  },
+  {
+   "fr": "Les participants devront, alors, contrôler depuis leur téléphone, transformé en joystick, leur voiture sur le circuit projeté sur un grand écran. Une particularité, les membres des équipes contrôlent tous ensemble le véhicule, rendant le déplacement dernier bien plus complexe !",
+   "en": "Phones become joysticks, and each team drives its car around the circuit projected on a big screen. The twist: everyone in the team steers the same car at once, which makes getting anywhere a good deal harder."
+  },
+  {
+   "fr": "Adaptable",
+   "en": "Flexible"
+  },
+  {
+   "fr": "2m²/participant",
+   "en": "2 m² per participant"
+  },
+  {
+   "fr": "La course est personnalisable sur la durée et sur le fond (possibilité de mettre en place un tournoi)",
+   "en": "The race can be tailored in length and in content, and can be run as a tournament"
+  },
+  {
+   "fr": "<strong>The Race Présentiel : </strong>",
+   "en": "<strong>The Race on site:</strong>"
+  }
+ ]
+}

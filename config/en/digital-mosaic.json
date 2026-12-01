@@ -1,0 +1,86 @@
+{
+ "_doc": "Traduction en de « DIGITAL MOSAIC ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "digital-mosaic",
+ "segments": [
+  {
+   "fr": "DIGITAL MOSAIC",
+   "en": "DIGITAL MOSAIC"
+  },
+  {
+   "fr": "Réalisez un mur digital de photos de vos collaborateurs.",
+   "en": "Build a digital wall out of your teams' photos."
+  },
+  {
+   "fr": "L'animation peut durer aussi bien une heure qu'une semaine, selon le temps que vous souhaitez donner aux participants.",
+   "en": "The activity can run for an hour or for a week, depending on how long you want to give people."
+  },
+  {
+   "fr": "Les participants découvrent le concept le jour du lancement et ont X temps pour réaliser leur photo via un lien internet partagé.",
+   "en": "Participants discover the idea on launch day and have a set window to take their photo through a shared web link."
+  },
+  {
+   "fr": "Après l’évènement, nous vous enverrons toutes les photos ainsi que la mosaïque si vous souhaitez la garder en souvenir et pourquoi pas l’imprimer dans vos locaux (format 1080p)",
+   "en": "After the event we send you every photo along with the mosaic itself, should you want to keep it, or even print it for your offices (1080p)"
+  },
+  {
+   "fr": "La mosaïque digitale sera animée et réunira toutes les photos envoyées durant le temps imparti.",
+   "en": "The digital mosaic is animated and gathers every photo sent in during the window."
+  },
+  {
+   "fr": "A noter qu’il sera possible de personnaliser notre photomaton digital aux couleurs de votre entreprise.",
+   "en": "The digital photo booth can be styled in your company's colours."
+  },
+  {
+   "fr": "<strong>Politique RGPD</strong>, toutes les photos seront automatiquement supprimées 15 jours après la date de fin de l’événement. Aucune copie ne sera conservée. Aucun usage en dehors de l’événement ne sera effectué.",
+   "en": "<strong>GDPR policy</strong>: every photo is deleted automatically 15 days after the end of the event. No copy is kept, and nothing is used outside the event."
+  },
+  {
+   "fr": "Clip animé de la mosaique",
+   "en": "An animated clip of the mosaic"
+  },
+  {
+   "fr": "X jours",
+   "en": "X days"
+  },
+  {
+   "fr": "Lien Web du photomaton digital mis à disposition",
+   "en": "A web link to the digital photo booth is provided"
+  },
+  {
+   "fr": "Tutoriel de la prise de photos mis à disposition",
+   "en": "A short guide to taking the photos is provided"
+  },
+  {
+   "fr": "1 responsable production durant l’évènement",
+   "en": "1 production manager during the event"
+  },
+  {
+   "fr": "Son logo en .png",
+   "en": "Your logo as a .png"
+  },
+  {
+   "fr": "Une phrase de lancement (que l’on placera au début de notre page web)",
+   "en": "An opening line, which we put at the top of the web page"
+  },
+  {
+   "fr": "Une phrase de conclusion",
+   "en": "A closing line"
+  },
+  {
+   "fr": "Option : Clip Animé Mosaic Balade",
+   "en": "Option: animated clip, Mosaic Stroll"
+  },
+  {
+   "fr": "Option : Clip Animé Mosaic Forme",
+   "en": "Option: animated clip, Mosaic Shape"
+  },
+  {
+   "fr": "Option : Clip Animé Mosaic Simple",
+   "en": "Option: animated clip, Mosaic Simple"
+  },
+  {
+   "fr": "Option : Clip Animé Mosaic Vague",
+   "en": "Option: animated clip, Mosaic Wave"
+  }
+ ]
+}

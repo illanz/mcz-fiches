@@ -86,6 +86,29 @@
   { "fr": "Une salle ou espace permettant d’accueillir le groupe afin de réaliser un briefing général", "en": "A room or space able to hold the whole group for the general briefing" },
   { "fr": "Les participants doivent pouvoir évoluer librement dans différents endroits afin de réaliser les scènes de leur film", "en": "Participants need to be able to move freely around several places to shoot the scenes of their film" },
 
-  { "fr": "Lien vers la page de l’animation sur le site www.madcityzen.fr", "en": "See this activity on www.madcityzen.fr" }
+  { "fr": "Lien vers la page de l’animation sur le site www.madcityzen.fr", "en": "See this activity on www.madcityzen.fr" },
+  { "fr": "Lien vers la page de l’animation présentielle sur le site www.madcityzen.fr", "en": "See the on-site version on www.madcityzen.fr" },
+  { "fr": "Lien vers la page de l’animation distancielle sur le site www.madcityzen.fr", "en": "See the remote version on www.madcityzen.fr" },
+
+  { "fr": "Une fois le matériel et les participants installés en présentiel et/ou les participants connectés sur la visioconférence en distanciel, l’animation peut commencer.", "en": "Once the kit and the participants are in place on site, or everyone has joined the video call, the session can begin." },
+  { "fr": "Notre animateur débutera par une présentation de l’animation et des spécificités techniques telles que le scan du QR Code ou l’utilisation du téléphone portable comme télécommande.", "en": "Our host opens by explaining the activity and the practical points: scanning the QR code, and using a phone as the controller." },
+  { "fr": "Dès lors que le briefing de notre animateur sera terminé et que les participants seront connectés sur notre page web, le jeu commencera directement.", "en": "As soon as the briefing is over and everyone is connected, the game starts." },
+  { "fr": "Notre animateur sera présent tout le long afin de communiquer avec les participants aussi bien sur le fond de l’animation que sur les aspects techniques en cas de problèmes.", "en": "Our host stays with the group throughout, both to carry the session and to sort out any technical hitches." },
+  { "fr": "Puis, lorsque le jeu se terminera, notre animateur effectuera un débriefing.", "en": "When the game ends, our host leads a debrief." },
+  { "fr": "<strong>Distanciel</strong> : Compatible avec toutes les plateformes visioconférences (Zoom, Teams, Google Meet, Webex, etc…)", "en": "<strong>Remote</strong>: works with every video conferencing platform (Zoom, Teams, Google Meet, Webex and the rest)" },
+  { "fr": "Compatible avec toutes les plateformes visioconférences (Zoom, Teams, Google Meet, Webex, etc…)", "en": "Works with every video conferencing platform (Zoom, Teams, Google Meet, Webex and the rest)" },
+  { "fr": "<strong>Distanciel</strong> :", "en": "<strong>Remote</strong>:" },
+  { "fr": "<strong>Présentiel </strong>:", "en": "<strong>On site</strong>:" },
+  { "fr": "Minimum 10 participants", "en": "10 participants minimum" },
+  { "fr": "Un ordinateur", "en": "A computer" },
+  { "fr": "Un équipemet d’effets sonores", "en": "Sound effects equipment" },
+  { "fr": "Un système de sonorisation", "en": "A sound system" },
+  { "fr": "Des assises pour les participants", "en": "Seating for the participants" },
+  { "fr": "Une table et une chaise pour notre staff", "en": "A table and a chair for our team" },
+  { "fr": "Une connexion internet stable", "en": "A stable internet connection" },
+  { "fr": "1 régisseur", "en": "1 stage manager" },
+  { "fr": "Temps d’installation : minimum 15 minutes", "en": "Set-up time: 15 minutes minimum" },
+  { "fr": "<strong>[Facultatif]</strong> : Une récompense pour l’équipe gagnante (ou le top 3)", "en": "<strong>[Optional]</strong>: a prize for the winning team (or the top 3)" },
+  { "fr": "<strong>[Facultatif]</strong> : Une récompense pour l’équipe gagnante.", "en": "<strong>[Optional]</strong>: a prize for the winning team." }
  ]
 }

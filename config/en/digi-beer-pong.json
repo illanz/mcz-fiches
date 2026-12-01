@@ -1,0 +1,90 @@
+{
+ "_doc": "Traduction en de « DIGI BEER PONG - Beer Pong Digital ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "digi-beer-pong",
+ "segments": [
+  {
+   "fr": "DIGI BEER PONG - Beer Pong Digital",
+   "en": "DIGI BEER PONG - Digital Beer Pong"
+  },
+  {
+   "fr": "Animez vos événements avec le célèbre jeu du Beer Pong, version digitalisée !",
+   "en": "Liven up your event with the famous game of beer pong, gone digital!"
+  },
+  {
+   "fr": "La table de Digibeer Pong est installée sur le lieu de votre événement. Cette dernière est munies d’une technologie digitale unique",
+   "en": "The Digibeer Pong table is set up at your venue, fitted with technology you will not find anywhere else"
+  },
+  {
+   "fr": "Ecran à LED intégré à la table permettant d’afficher les score et de faire défiler un message personnalisé",
+   "en": "An LED screen built into the table, showing the scores and scrolling a message of your choice"
+  },
+  {
+   "fr": "Capteurs NFC sous les gobelets permettant de détecter le nombre de gobelets toujours en place",
+   "en": "NFC sensors under the cups, which keep count of how many are still standing"
+  },
+  {
+   "fr": "Sèche balle intégré à la table, les balles entrent littéralement en lévitation lorsqu’on les rentre dans les sèche balle",
+   "en": "A built-in ball dryer, where the balls literally levitate as they are cleaned"
+  },
+  {
+   "fr": "À chaque extrémité de la table, 2 joueurs s’affrontent pour éliminer jusqu’au dernier les gobelets de leur adversaire en lançant une balle de ping pong à l’intérieur.",
+   "en": "At either end of the table, 2 players go head to head, landing a ping-pong ball in their opponent's cups until the last one is gone."
+  },
+  {
+   "fr": "Les joueurs vont devoir réfléchir à quelle stratégie adopter : Tir rapide ? Tir arqué ? Tir avec rebond ?",
+   "en": "Players have to settle on a strategy: fast and flat, high and arced, or off the bounce?"
+  },
+  {
+   "fr": "Le contenant du gobelet n’est pas fourni, c’est à vous de choisir si vous souhaitez les remplir d’alcool ou d’eau.",
+   "en": "What goes in the cups is not provided: it is up to you whether they hold alcohol or water."
+  },
+  {
+   "fr": "Message personnalisé sur la table de Digibeer Pong",
+   "en": "A custom message on the Digibeer Pong table"
+  },
+  {
+   "fr": "20m²",
+   "en": "20 m²"
+  },
+  {
+   "fr": "Dimensions table pliée : 1,25m de longueur x 0,60m de largeur",
+   "en": "Folded table: 1.25 m long × 0.60 m wide"
+  },
+  {
+   "fr": "Dimensions table installée : 2,50m de longueur x 0,60m de largeur",
+   "en": "Table set up: 2.50 m long × 0.60 m wide"
+  },
+  {
+   "fr": "Temps de montage : minimum 1h30",
+   "en": "Set-up time: 1 hour 30 minimum"
+  },
+  {
+   "fr": "Temps de démontage : minimum 1h00",
+   "en": "Take-down time: 1 hour minimum"
+  },
+  {
+   "fr": "Minimum 2 personnes en simultané",
+   "en": "2 people at a time minimum"
+  },
+  {
+   "fr": "Pas de maximum si équipes",
+   "en": "No maximum when played in teams"
+  },
+  {
+   "fr": "Le temps de passage varie en fonction du nombre de participants autour de la table",
+   "en": "How long each turn lasts depends on how many people are round the table"
+  },
+  {
+   "fr": "1 animateur Digibeer Pong",
+   "en": "1 Digibeer Pong host"
+  },
+  {
+   "fr": "Espace minimum de 20m²",
+   "en": "A minimum of 20 m² of space"
+  },
+  {
+   "fr": "Contenant des gobelets",
+   "en": "Whatever goes in the cups"
+  }
+ ]
+}
