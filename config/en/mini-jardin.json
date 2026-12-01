@@ -1,0 +1,82 @@
+{
+ "_doc": "Traduction en de « MINI JARDIN ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "mini-jardin",
+ "segments": [
+  {
+   "fr": "MINI JARDIN",
+   "en": "MINI GARDEN"
+  },
+  {
+   "fr": "Apprendre à créer sont mini jardin !",
+   "en": "Learn to make a garden of your own, in miniature."
+  },
+  {
+   "fr": "Nous sensibiliserons les participants sur l’utilisation, l’entretien et les biens faits des plantes au quotidien. <br />Le but est de souligner ses nombreux avantages et d’enseigner des méthodes naturelles de culture respectueuses de la biodiversité.<br />Les participants auront par la suite la possibilité de reproduire les mêmes techniques chez eux.",
+   "en": "We talk the group through what plants do for us day to day, how to use them and how to look after them. <br />The aim is to bring out how much they offer and to teach natural growing methods that work with biodiversity rather than against it.<br />Everyone leaves able to do the same at home."
+  },
+  {
+   "fr": "Une découverte des différents outils et techniques sera abordée avant le début de l’animation.",
+   "en": "The tools and techniques are introduced before the session proper begins."
+  },
+  {
+   "fr": "Nous mettrons ensuite à leur disposition un pot par personne qu’ils pourront personnaliser de différentes manières (peinture acrylique, poscas, bombe, pochoir)",
+   "en": "Each person then gets a pot to decorate as they like, with acrylic paint, paint markers, spray or stencils."
+  },
+  {
+   "fr": "Une fois cette personnalisation effectuée, le remplissage des pots peut commencer",
+   "en": "Once the pots are decorated, the filling can start"
+  },
+  {
+   "fr": "Plusieurs étapes sont à respecter pour que la plantation dure le plus longtemps possible :",
+   "en": "A few steps matter if the planting is to last:"
+  },
+  {
+   "fr": "Billes d’argile",
+   "en": "Clay pebbles"
+  },
+  {
+   "fr": "Terreau",
+   "en": "Potting compost"
+  },
+  {
+   "fr": "Empotage de la plante",
+   "en": "Potting the plant"
+  },
+  {
+   "fr": "Les participants ont maintenant la possibilité de repartir avec leur création et de la laisser dans leur bureau.",
+   "en": "Participants take their creation away with them, to keep on their desk."
+  },
+  {
+   "fr": "Selon la plante utilisée, nous communiquerons des instructions d’entretien adaptées.",
+   "en": "We give care instructions suited to the plant used."
+  },
+  {
+   "fr": "Customisation sur mesure des pots",
+   "en": "Pots decorated to your brief"
+  },
+  {
+   "fr": "Sélection des pots, peintures acrylique, poscas, bombes et plantes grasses",
+   "en": "A selection of pots, acrylic paints, paint markers, spray paint and succulents"
+  },
+  {
+   "fr": "Matériel de jardinage (gants, sécateur, mini pelle, bille d’argile, terreau, ect...)",
+   "en": "Gardening kit: gloves, secateurs, a hand trowel, clay pebbles, compost and more"
+  },
+  {
+   "fr": "Temps de montage : minimum 1h selon accessibilité",
+   "en": "Set-up time: 1 hour minimum, depending on access"
+  },
+  {
+   "fr": "Temps de démontage : minimum 45min selon accessibilité",
+   "en": "Take-down time: 45 minutes minimum, depending on access"
+  },
+  {
+   "fr": "1 animateur jardinier / artiste",
+   "en": "1 host, gardener and artist"
+  },
+  {
+   "fr": "Espace minimum de 2m² par personne pour le format<b> team building</b>",
+   "en": "A minimum of 2 m² per person for the<b> team building</b> format"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "_doc": "Traduction en de « TEAM THÉÂTRE ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "team-theatre",
+ "segments": [
+  {
+   "fr": "TEAM THÉÂTRE",
+   "en": "TEAM THEATRE"
+  },
+  {
+   "fr": "Initiez vos collaborateurs au monde du théâtre, encadré par notre coach spécialisé !",
+   "en": "An introduction to theatre for your team, led by a specialist coach."
+  },
+  {
+   "fr": "L’objectif de cette animation est de lâcher prise et de découvrir de nouvelles zones ignorées de son soi. Le bénéfice de  ce travail est individuel mais aussi vis à vis du groupe. En effet, de plus en plus d’entreprises font appel à la possibilité de s’émanciper, de se développer par le jeu théâtral, qui puise ses sources dans l’imagination.",
+   "en": "The point of the session is to let go and find parts of yourself you had not looked at. What comes of that work is personal, but it also serves the group: more and more companies are turning to acting, rooted as it is in the imagination, as a way of growing and of giving people room."
+  },
+  {
+   "fr": "Avec plusieurs thèmes possibles, notre but est de répondre à vos problématiques en s’adaptant à vos envies et vos demandes.",
+   "en": "Several themes are available, so the session can answer your own questions and fit what you are asking for."
+  },
+  {
+   "fr": "Voici quelques-uns de nos thèmes : Comprendre son équipe, Training ventes, Gérer des situations conflictuelles, Accroitre son sens de l’accueil, Être à l’aise à l’oral, Développer la confiance en soi, etc.",
+   "en": "A few of our themes: understanding your team, sales training, handling conflict, welcoming people well, speaking with ease, building self-confidence and more."
+  },
+  {
+   "fr": "Accompagnés par notre coach spécialisé, les participants seront mis face à des situations en rapport avec les différents thèmes, avec pour but de passer 100% du temps de l’animation dans le jeu.",
+   "en": "Guided by our specialist coach, participants are put in situations drawn from the chosen themes, the aim being to spend the whole session in character."
+  },
+  {
+   "fr": "Chaque personne pourra tout au long des improvisations se glisser dans un ou plusieurs personnages. Pour cela, il possèdera à chaque fois un prénom adapté à la situation proposée, qu’il choisira ou que ses collègues lui donneront. Cela permettra de garder à l’esprit qu’il s’agit avant tout d’un jeu… Tout jeu ayant des règles, celles‐ci seront définies dès le début de la séance. Par exemple : « Action » pour initier l’exercice et « NEXT » pour l’arrêter et passer immédiatement à la personne ou aux personnes suivante(s).",
+   "en": "Through the improvisations each person slips into one character or several. Each time they take a first name that suits the situation, either chosen by them or given by their colleagues — a reminder that this is, above all, a game. And every game has rules, set out at the start of the session: \"Action\" to begin an exercise, say, and \"NEXT\" to stop it and move straight on to the next person or people."
+  },
+  {
+   "fr": "Création sur mesure de thèmes personnalisés",
+   "en": "Themes written to your brief"
+  },
+  {
+   "fr": "2 à 3h",
+   "en": "2 to 3 hours"
+  },
+  {
+   "fr": "3m²/personne",
+   "en": "3 m² per person"
+  },
+  {
+   "fr": "Capacité de l’animation : à partir de 8 personnes",
+   "en": "Capacity: from 8 people"
+  },
+  {
+   "fr": "1 coach spécialisé",
+   "en": "1 specialist coach"
+  },
+  {
+   "fr": "Espace minimum de 3m² par personne",
+   "en": "A minimum of 3 m² per person"
+  }
+ ]
+}

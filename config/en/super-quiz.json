@@ -1,0 +1,122 @@
+{
+ "_doc": "Traduction en de « SUPER QUIZ - Quiz Entreprise ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "super-quiz",
+ "segments": [
+  {
+   "fr": "SUPER QUIZ - Quiz Entreprise",
+   "en": "SUPER QUIZ — The Company Quiz"
+  },
+  {
+   "fr": "Animez vos événements par des quizz en tout genre !",
+   "en": "Liven up your events with quizzes of every kind."
+  },
+  {
+   "fr": "Une animation Quiz pour pimenter votre événement en y apportant un côté ludique et interactif, et une sacrée dose de convivialité, le tout sur des thématiques variées (culture générale, sport, cinéma, blind test).",
+   "en": "A quiz session to sharpen up your event: playful, interactive and genuinely sociable, across a range of themes — general knowledge, sport, film, name that tune."
+  },
+  {
+   "fr": "Guidés par un animateur, les équipes ou les tables devront s’affronter au travers de nombreux challenges qui leur seront proposés sous forme de questions.",
+   "en": "Led by a host, the teams, or the tables, go up against each other through a long run of challenges put as questions."
+  },
+  {
+   "fr": "Chaque équipe disposera de son propre smartphone afin de pouvoir répondre de manière interactive aux différentes questions.",
+   "en": "Each team has its own phone to answer on."
+  },
+  {
+   "fr": "Les résultats seront immédiatement enregistrés puis le détail des votes et les bonnes réponses seront affichées sur grand écran.",
+   "en": "Results are recorded at once, and the breakdown of the answers and the correct ones go up on the big screen."
+  },
+  {
+   "fr": "Notre équipe prend possession des lieux pour installer le matériel nécessaire (ordinateur, équipement d’effets sonores, sonorisation si besoin).",
+   "en": "Our team takes over the space to install what is needed: a computer, sound effects equipment and a sound system if required."
+  },
+  {
+   "fr": "Une fois le matériel et les participants installés en présentiel, l’animation peut commencer.",
+   "en": "Once the kit and the participants are in place on site, the session can begin."
+  },
+  {
+   "fr": "Notre animateur débutera par une présentation de l’animation et des spécificités techniques telles que l’utilisation du téléphone portable comme télécommande, ou encore la présentation des équipes (possibilité de participer individuellement).",
+   "en": "Our host opens by explaining the activity and the practical points: using a phone as the controller, and introducing the teams — playing individually is also possible."
+  },
+  {
+   "fr": "Pas d’application à télécharger, le jeu se déroule via une web app.",
+   "en": "There is no app to download: the game runs in a web app."
+  },
+  {
+   "fr": "Nous partagerons ensuite le QR Code ou le lien internet qui permettra aux participants de rejoindre notre page web en ligne (cela nécessite donc une connexion internet stable). Ils pourront ensuite rejoindre leur équipe.",
+   "en": "We then share the QR code or the web link that takes everyone to our online page — a stable internet connection is needed. Each person then joins their team."
+  },
+  {
+   "fr": "Dès lors que le briefing de notre animateur sera terminé et que les participants seront connectés sur notre page web, le jeu pourra commencer.",
+   "en": "As soon as the briefing is over and everyone is connected, the game starts."
+  },
+  {
+   "fr": "Les participants devront répondre aux questions correctement pour avoir le maximum de point et se retrouver à la tête du classement ! Les scores sont établis avec la moyenne des réponses de l’équipe.",
+   "en": "Answer correctly to score as highly as possible and top the leaderboard. Scores are worked out from the team's average."
+  },
+  {
+   "fr": "Un fois le jeu terminé, notre animateur effectuera un débriefing avec récompenses si nécessaire.",
+   "en": "Once the game is over, our host leads a debrief, with prizes if you want them."
+  },
+  {
+   "fr": "Différentes thématiques disponibles : sport, cinéma, culture générale, etc.",
+   "en": "Several themes are available: sport, film, general knowledge and others"
+  },
+  {
+   "fr": "Mad Burger > Adaptation Mad du célèbre Burger Quiz",
+   "en": "Mad Burger > our take on the famous Burger Quiz"
+  },
+  {
+   "fr": "Home Challenge > Les jeux télévisés phares du petit écran",
+   "en": "Home Challenge > the best-known games on television"
+  },
+  {
+   "fr": "Home School > Retour sur les bancs de l'école",
+   "en": "Home School > back to the school desk"
+  },
+  {
+   "fr": "Home Blind Test > Quand la musique est bonne ...",
+   "en": "Home Music Quiz > when the music's good…"
+  },
+  {
+   "fr": "Quiz Race > Soyez performants pour faire décoller votre fusée !",
+   "en": "Quiz Race > answer well and your rocket takes off"
+  },
+  {
+   "fr": "Capacité de l’animation : minimum 10 participants",
+   "en": "Capacity: 10 participants minimum"
+  },
+  {
+   "fr": "Durée de l’animation : 1h00 ou 1h30",
+   "en": "Length: 1h00 or 1h30"
+  },
+  {
+   "fr": "Distanciel : compatible avec toutes les plateformes visioconférences (Zoom, Teams, Google Meet, Webex, etc.)",
+   "en": "Remote: works with every video conferencing platform (Zoom, Teams, Google Meet, Webex and the rest)"
+  },
+  {
+   "fr": "1 régisseur technique",
+   "en": "1 technical stage manager"
+  },
+  {
+   "fr": "Un espace adapté au nombre de participants (disposition théâtre)",
+   "en": "A space suited to the number of participants, laid out theatre-style"
+  },
+  {
+   "fr": "Un système de diffusion (vidéoprojecteur ou écran avec port HDMI)",
+   "en": "A display system: a projector or a screen with an HDMI port"
+  },
+  {
+   "fr": "Un système de sonorisation (via HDMI) + un micro HF",
+   "en": "A sound system fed over HDMI, and a radio microphone"
+  },
+  {
+   "fr": "Une connexion internet stable (filaire pour la régie idéalement)",
+   "en": "A stable internet connection, ideally wired for the control position"
+  },
+  {
+   "fr": "<b>[Facultatif] : </b>5 questions personnalisées possibles",
+   "en": "<b>[Optional]:</b> up to 5 questions of your own"
+  }
+ ]
+}

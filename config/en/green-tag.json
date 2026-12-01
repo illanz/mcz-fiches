@@ -1,0 +1,150 @@
+{
+ "_doc": "Traduction en de « GREEN TAG - Fresque Végétale ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "green-tag",
+ "segments": [
+  {
+   "fr": "GREEN TAG - Fresque Végétale",
+   "en": "GREEN TAG — Living Mural"
+  },
+  {
+   "fr": "Sensibilisez vos participants au développement durable, tout en révélant leur âme d’artiste !",
+   "en": "Open your group's eyes to sustainability — and bring out the artist in them."
+  },
+  {
+   "fr": "Véritable activité de graffiti végétal, cette animation est disponible en deux formats : <b>Team-Building</b> et <b>Libre accès. </b>Fabrication puis application de la colle naturelle et manipulation de la mousse naturelle, ce graffiti écologique n’aura plus de secret pour vous.",
+   "en": "Moss graffiti, properly done, in two formats: <b>team building</b> and <b>open access.</b> You make the natural glue, apply it and work with the moss itself — by the end, eco-graffiti holds no mysteries."
+  },
+  {
+   "fr": "Une fois finalisées, les œuvres pourront être conservées plusieurs années à condition qu’elles ne soient pas exposées à la lumière directe du soleil et qu’elles ne subissent pas de trop importantes variations de température.",
+   "en": "Once finished, the works keep for years, provided they are out of direct sunlight and away from sharp changes in temperature."
+  },
+  {
+   "fr": "Cette activité peut être proposée selon deux formats selon l’intensité que vous souhaitez donner à l’atelier.",
+   "en": "The two formats let you set how demanding you want the workshop to be."
+  },
+  {
+   "fr": "Pour le format <b>Team-Building</b> :",
+   "en": "In the <b>team building</b> format:"
+  },
+  {
+   "fr": "Les animateurs accompagneront les participants dans une phase de brainstorming afin de de réfléchir, d’échanger, de rechercher et de trouver le graphisme final qui sera reproduit sur plusieurs supports.",
+   "en": "The hosts lead a brainstorming phase in which the group thinks, talks, searches and settles on the final design, which is then reproduced across several panels."
+  },
+  {
+   "fr": "Ces supports (plaques de bois 80cm x 40cm) pourront être rassemblées pour former une œuvre unique ou bien rester indépendantes.",
+   "en": "Those panels, wooden boards of 80 cm × 40 cm, can be brought together into a single work or left as separate pieces."
+  },
+  {
+   "fr": "Pour le format <b>Libre accès</b> :",
+   "en": "In the <b>open access</b> format:"
+  },
+  {
+   "fr": "Le visuel déjà pré-esquissé en amont de l’animation, les participants n’auront pas à réfléchir et devront mettre la main à la pâte.",
+   "en": "The design is sketched out beforehand, so there is nothing to work out — participants simply get stuck in."
+  },
+  {
+   "fr": "Utilisation de support d’un support en bois de 240cm x 80cm (ou 3 supports de 80cm x 80cm)",
+   "en": "A single wooden panel of 240 cm × 80 cm is used, or three of 80 cm × 80 cm"
+  },
+  {
+   "fr": "Il est temps de passer à l’action : avec l’application de la colle naturelle, préalablement faite, en fonction du graphisme choisi.",
+   "en": "Then to work: the natural glue, made earlier, goes on following the chosen design."
+  },
+  {
+   "fr": "La touche finale avec la pose de la matière végétale, afin de donner vie à l’œuvre finale.",
+   "en": "The finishing touch is the moss itself, which brings the work to life."
+  },
+  {
+   "fr": "Pré-esquisse du visuel souhaité en amont de l’animation (format <b>Team-Building</b>)",
+   "en": "The design you want sketched out in advance (<b>team building</b> format)"
+  },
+  {
+   "fr": "Personnalisation complexe en amont de l’animation (format <b>Libre accès</b>)",
+   "en": "A more elaborate design prepared in advance (<b>open access</b> format)"
+  },
+  {
+   "fr": "Livraison de l’œuvre post-événement",
+   "en": "The finished work delivered after the event"
+  },
+  {
+   "fr": "1h30 à 2h00",
+   "en": "1h30 to 2h00"
+  },
+  {
+   "fr": "à partir de 8 personnes",
+   "en": "from 8 people"
+  },
+  {
+   "fr": "Illimité",
+   "en": "Unlimited"
+  },
+  {
+   "fr": "8m²",
+   "en": "8 m²"
+  },
+  {
+   "fr": "Activité légèrement salissante (mousse végétale, colle naturelle)",
+   "en": "A slightly messy activity: moss and natural glue"
+  },
+  {
+   "fr": "Les lieux / tables sont protégées par nos soins",
+   "en": "We protect the venue and the tables ourselves"
+  },
+  {
+   "fr": "Matériel :",
+   "en": "Equipment:"
+  },
+  {
+   "fr": "Panneaux en bois aggloméré",
+   "en": "Chipboard panels"
+  },
+  {
+   "fr": "Mousse végétale stabilisée",
+   "en": "Preserved moss"
+  },
+  {
+   "fr": "Colle naturelle (sucre, bière, farine)",
+   "en": "Natural glue, made from sugar, beer and flour"
+  },
+  {
+   "fr": "Ustensile divers (ciseaux, casserole, réchaud, etc.)",
+   "en": "Assorted utensils: scissors, a pan, a stove and so on"
+  },
+  {
+   "fr": "Temps de montage : minimum 45min selon accessibilité",
+   "en": "Set-up time: 45 minutes minimum, depending on access"
+  },
+  {
+   "fr": "Temps de démontage : minimum 30min selon accessibilité",
+   "en": "Take-down time: 30 minutes minimum, depending on access"
+  },
+  {
+   "fr": "Capacité de l’animation : 40-50 personnes par heure en libre accès / 5 à 10 personnes par groupe en team building",
+   "en": "Capacity: 40 to 50 people an hour in open access, 5 to 10 people per group in team building"
+  },
+  {
+   "fr": "1 artiste animateur ou + selon la taille du groupe",
+   "en": "1 artist-host, or more according to the size of the group"
+  },
+  {
+   "fr": "Espace minimum de 2m² / participants (format <b>Team-Building</b>)",
+   "en": "A minimum of 2 m² per participant (<b>team building</b> format)"
+  },
+  {
+   "fr": "8m² de surface au sol (format <b>Libre accès</b>)",
+   "en": "8 m² of floor space (<b>open access</b> format)"
+  },
+  {
+   "fr": "Tables en fonction du nombre de participants / de plaques",
+   "en": "Tables, according to the number of participants and panels"
+  },
+  {
+   "fr": "Chaises en fonction du nombre de participants",
+   "en": "Chairs, according to the number of participants"
+  },
+  {
+   "fr": "Prise électrique",
+   "en": "A mains socket"
+  }
+ ]
+}

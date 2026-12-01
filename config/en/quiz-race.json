@@ -1,0 +1,66 @@
+{
+ "_doc": "Traduction en de « QUIZ RACE - Quiz Interactif ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "quiz-race",
+ "segments": [
+  {
+   "fr": "QUIZ RACE - Quiz Interactif",
+   "en": "QUIZ RACE — Interactive Quiz"
+  },
+  {
+   "fr": "Un quizz en équipe où les bonnes réponses vous feront atteindre les sommets !",
+   "en": "A team quiz where the right answers take you sky high."
+  },
+  {
+   "fr": "Cette animation est réalisable en <b>présentiel</b>. La durée des sessions (nombre de questions) ainsi que le thème du quiz (type de questions) est <b>entièrement personnalisable</b>. Il est possible de créer plusieurs manches afin de permettre un découpage du quizz sur plusieurs temps au sein de votre événement.",
+   "en": "The activity can run <b>on site</b>. The length of each session, meaning the number of questions, and the theme of the quiz are <b>entirely yours to set</b>. Several rounds can be created so that the quiz is spread across your event rather than taken in one sitting."
+  },
+  {
+   "fr": "L’interface du jeu sur le grand écran et le smartphone des participants est <b>personnalisée avec le logo de l’entreprise</b>.",
+   "en": "The game interface, on the big screen and on each player's phone, is <b>branded with your company logo</b>."
+  },
+  {
+   "fr": "A l’aide de votre smartphone vous vous connectez simplement à une web app. Dans un premier temps il est demandé aux participants de choisir une équipe (<b>possibilité de jouer entre de 2 et 8 équipes</b>)",
+   "en": "You connect to a web app from your phone. First, each person picks a team — <b>anywhere from 2 to 8 teams can play</b>."
+  },
+  {
+   "fr": "L’écran de jeu permettra aux participants de répondre aux différentes questions mais aussi de <b>suivre la progression de la fusée de leur équipe</b> ! Le but étant que la majorité des personnes d’une équipe répondent correctement, afin de lui faire gagner des points et battre les autres équipes !",
+   "en": "The game screen is where answers are given, and also where players <b>follow their team's rocket climbing</b>. The aim is to have most of the team answer correctly, which earns points and keeps you ahead of the others."
+  },
+  {
+   "fr": "Notre algorithme tient compte des bonnes ou mauvaises réponses données par les participants mais également du temps de réponse de ces derniers. Cela crée <b>une véritable tension au sein des équipes</b> afin que leur fusée franchisse la ligne d’arrivée en premier. C’est un parfait mélange entre un Quiz et une course !",
+   "en": "Our algorithm weighs not only right and wrong answers but how quickly they come in. That puts <b>real tension in the teams</b> as each tries to get its rocket over the line first. Part quiz, part race."
+  },
+  {
+   "fr": "Cette animation est également disponible <b>en distanciel </b>:",
+   "en": "The activity is also available <b>remotely</b>:"
+  },
+  {
+   "fr": "Connexion via un site de visioconférence (Zoom, Teams, etc.)",
+   "en": "Everyone joins through a video platform: Zoom, Teams and the rest"
+  },
+  {
+   "fr": "Les participants se connectent via la réunion créée, où notre animateur se charge de mener le jeu à distance",
+   "en": "Players connect to the meeting, where our host runs the game remotely"
+  },
+  {
+   "fr": "Personnalisation du jeu avec des éléments propres à l’entreprise (véhicules, produits, objets, etc).",
+   "en": "The game branded with elements of your own (vehicles, products, objects and so on)."
+  },
+  {
+   "fr": "Fait l’objet d’un développement spécifique, nous consulter",
+   "en": "This requires bespoke development — please ask us"
+  },
+  {
+   "fr": "Personnalisation des questions proposées",
+   "en": "Questions written to your brief"
+  },
+  {
+   "fr": "2 à 8 équipes constituées",
+   "en": "2 to 8 teams are formed"
+  },
+  {
+   "fr": "Un espace muni d’une connexion internet pour les joueurs (3G-4G-5G ou wifi)",
+   "en": "A space with internet access for the players (3G/4G/5G or Wi-Fi)"
+  }
+ ]
+}

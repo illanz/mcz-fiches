@@ -1,0 +1,62 @@
+{
+ "_doc": "Traduction en de « FIT & FUN ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "fit-fun",
+ "segments": [
+  {
+   "fr": "FIT & FUN",
+   "en": "FIT & FUN"
+  },
+  {
+   "fr": "Un moment sportif décalé pour défouler vos collaborateurs !",
+   "en": "An offbeat workout to let your team blow off steam."
+  },
+  {
+   "fr": "Le Fit&Fun se fait à distance, avec une connexion internet et le site de visioconférence de votre choix (Zoom, Teams, Skype Pro, …).",
+   "en": "Fit & Fun runs remotely: an internet connection and the video platform of your choice — Zoom, Teams, Skype for Business and the rest."
+  },
+  {
+   "fr": "L’activité nécessite des habits de sport, une petite bouteille d'eau et un peu d’espace pour pouvoir reproduire les mouvements de l’animateur facilement.",
+   "en": "You will need sports clothes, a small bottle of water and enough room to follow the host's movements comfortably."
+  },
+  {
+   "fr": "Entre fitness, musculation et chorégraphies, vos collaborateurs pourront bénéficier de cette bulle sportive pour se relâcher et rire entre collègues.",
+   "en": "Part fitness class, part strength work, part dance routine: a pocket of exercise where colleagues can unwind and laugh together."
+  },
+  {
+   "fr": "Notre animateur à la double casquette d’humoriste et de coach sportif se fera une joie de vous faire bouger derrière vos écrans !",
+   "en": "Our host is both comedian and fitness coach, and will be delighted to get you moving in front of your screens."
+  },
+  {
+   "fr": "de 45min à 1h00",
+   "en": "45 minutes to 1 hour"
+  },
+  {
+   "fr": "4m²",
+   "en": "4 m²"
+  },
+  {
+   "fr": "Choix du système de visioconférence libre",
+   "en": "Any video conferencing system you like"
+  },
+  {
+   "fr": "Ordinateurs obligatoires",
+   "en": "Computers required"
+  },
+  {
+   "fr": "Connexion internet nécessaire",
+   "en": "An internet connection is needed"
+  },
+  {
+   "fr": "Capacité de l’animation : Minimum 10 personnes",
+   "en": "Capacity: 10 people minimum"
+  },
+  {
+   "fr": "1 animateur coach sportif / comédien",
+   "en": "1 host, fitness coach and actor"
+  },
+  {
+   "fr": "Espace minimum de 4m² pour les participants",
+   "en": "A minimum of 4 m² for the participants"
+  }
+ ]
+}

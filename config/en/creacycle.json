@@ -1,0 +1,90 @@
+{
+ "_doc": "Traduction en de « CREACYCYCLE - Atelier Recyclage ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "creacycle",
+ "segments": [
+  {
+   "fr": "CREACYCYCLE - Atelier Recyclage",
+   "en": "CREACYCLE — Recycling Workshop"
+  },
+  {
+   "fr": "Donnez une seconde vie aux produits recyclés, en créant une œuvre à l’image de votre entreprise !",
+   "en": "Give recycled material a second life, in a work that looks like your company."
+  },
+  {
+   "fr": "Cette animation est disponible en <b>Team Building</b> ou en <b>Libre Accès</b>.",
+   "en": "The activity comes as <b>team building</b> or <b>open access</b>."
+  },
+  {
+   "fr": "Pour le format <b>Team Building</b>, l’animateur se chargera de faire un brief général aux participants, pour sensibiliser à l’approche écologique de cette animation. Les participants devront par la suite faire un brainstorming afin de dégager une idée d’œuvre à réaliser. Les équipes seront formées, généralement des sous-groupes de 5-6 personnes.",
+   "en": "In the <b>team building</b> format, the host gives a general briefing that sets out the environmental thinking behind the activity. Participants then brainstorm to settle on the work they want to make, and teams are formed — usually sub-groups of five or six."
+  },
+  {
+   "fr": "Les équipes pourront se lancer sur la réalisation de leur œuvre, en utilisant les bouchons mis à disposition en fonction des couleurs dont ils ont besoin. pour reproduire le visuel. Ils œuvrent collectivement pour les placer sur des supports bois grâce à des pistolets à colle. Selon votre choix, il pourra s’agir de panneaux individuels ou d’une grande oeuvre collective.",
+   "en": "The teams then set to work, picking from the bottle caps provided in whatever colours their design calls for. Together they glue them onto wooden panels with hot glue guns. Depending on what you choose, the result is a set of individual panels or one large collective work."
+  },
+  {
+   "fr": "Viendra le moment de présenter les œuvres au reste de l’assemblée, en expliquant l’idée générale du travail.",
+   "en": "Each team then presents its work to the rest of the group and explains the thinking behind it."
+  },
+  {
+   "fr": "Pour le format <b>Libre Accès</b>, il sera nécessaire de déterminer l’œuvre à réaliser en amont de l’animation. Notre équipe de production se chargera de préparer le support pour le jour J.",
+   "en": "In the <b>open access</b> format the work has to be decided before the day, and our production team prepares the panel in advance."
+  },
+  {
+   "fr": "Le jour de l’animation, les participants devront reproduire l’œuvre définie au préalable.",
+   "en": "On the day, participants reproduce the design that was agreed."
+  },
+  {
+   "fr": "Possibilité de mettre à disposition d’autres matériaux (sac en plastique, canettes, papiers, etc.)",
+   "en": "Other materials can be provided: plastic bags, cans, paper and so on"
+  },
+  {
+   "fr": "8m²",
+   "en": "8 m²"
+  },
+  {
+   "fr": "1h30 à 2h00",
+   "en": "1h30 to 2h00"
+  },
+  {
+   "fr": "Sélection de bouchons recyclés et triés par couleurs",
+   "en": "A selection of recycled bottle caps, sorted by colour"
+  },
+  {
+   "fr": "Pistolets à colle mis à disposition + tubes de colle",
+   "en": "Glue guns provided, with glue sticks"
+  },
+  {
+   "fr": "Matériel de création divers (gommes, ciseaux, crayons à papier, etc.)",
+   "en": "Assorted craft materials: erasers, scissors, pencils and so on"
+  },
+  {
+   "fr": "Temps de montage : minimum 45min selon accessibilité",
+   "en": "Set-up time: 45 minutes minimum, depending on access"
+  },
+  {
+   "fr": "Temps de démontage : minimum 30min selon accessibilité",
+   "en": "Take-down time: 30 minutes minimum, depending on access"
+  },
+  {
+   "fr": "40-50 personnes par heure en format animation libre accès",
+   "en": "40 to 50 people an hour in the open-access format"
+  },
+  {
+   "fr": "5-6 personnes par équipe en format activité team building",
+   "en": "5 to 6 people per team in the team building format"
+  },
+  {
+   "fr": "1 animateur recycleur",
+   "en": "1 recycling host"
+  },
+  {
+   "fr": "Espace minimum de 8m² pour le format <b>libre accès</b>",
+   "en": "A minimum of 8 m² for the <b>open access</b> format"
+  },
+  {
+   "fr": "Espace minimum de 2m² par personne pour le format<b> team building</b>",
+   "en": "A minimum of 2 m² per person for the<b> team building</b> format"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "_doc": "Traduction en de « QUIZ CINE SERIES ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "quiz-cine-series",
+ "segments": [
+  {
+   "fr": "QUIZ CINE SERIES",
+   "en": "FILM & TV QUIZ"
+  },
+  {
+   "fr": "Un petit Netflix & Chill ?",
+   "en": "Fancy a Netflix and chill?"
+  },
+  {
+   "fr": "Le quiz ciné série est fait pour tester vos connaissances cinématographiques. Il existe deux format :",
+   "en": "The Film & TV Quiz is there to put your screen knowledge to the test. It comes in two formats:"
+  },
+  {
+   "fr": "Ce jeu peut être réalisé en distanciel ou en présentiel. Il se compose de 4 manches :",
+   "en": "The game can be played remotely or on site. It runs over four rounds:"
+  },
+  {
+   "fr": "<u>Manche Culture Gé</u> : Des questions de culture générale sur l’univers du cinéma et des séries télévisuelles.",
+   "en": "<u>General knowledge round</u>: questions drawn from the worlds of film and television."
+  },
+  {
+   "fr": "<u>Manche Citations</u> : Trouvez la provenance de la citation.",
+   "en": "<u>Quotation round</u>: name where the line comes from."
+  },
+  {
+   "fr": "<u>Manche Logo</u> : Trouvez la série ou le film que le logo représente.",
+   "en": "<u>Logo round</u>: name the series or the film the logo belongs to."
+  },
+  {
+   "fr": "<u>Manche Blind Test</u> : Trouvez la provenance de la musique.",
+   "en": "<u>Soundtrack round</u>: name where the music comes from."
+  },
+  {
+   "fr": "Il est possible de former 2, 4, 6 ou 8 équipes.",
+   "en": "You can field 2, 4, 6 or 8 teams."
+  },
+  {
+   "fr": "<b>Quiz Ciné Série Présentiel</b> :",
+   "en": "<b>Film & TV Quiz on site</b>:"
+  }
+ ]
+}
