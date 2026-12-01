@@ -1,0 +1,90 @@
+{
+ "_doc": "Traduction en de « PAC MAN VR ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "pac-man-vr",
+ "segments": [
+  {
+   "fr": "PAC MAN VR",
+   "en": "PAC MAN VR"
+  },
+  {
+   "fr": "Entrez dans le monde virtuel de Pac Man !",
+   "en": "Step inside the virtual world of Pac-Man!"
+  },
+  {
+   "fr": "Les participants découvriront la réalité virtuelle en plongeant dans l’univers du célèbre jeu Pac Man !",
+   "en": "Participants discover virtual reality by stepping into the world of the famous Pac-Man game."
+  },
+  {
+   "fr": "A l’intérieur du labyrinthe ils retrouveront leur collègues et pourront les affronter ou collaborer dans deux modes de jeu différents.",
+   "en": "Inside the maze they find their colleagues, and can either compete against them or work together, in two different game modes."
+  },
+  {
+   "fr": "Le jeu permet de jouer en réseau jusqu’à 6 joueurs, en simultané dans la même partie.",
+   "en": "Up to 6 players can join the same networked game at once."
+  },
+  {
+   "fr": "Les joueurs choisissent leur équipe :",
+   "en": "Players choose their side:"
+  },
+  {
+   "fr": "être un Pac Man : collecter toutes les boules jaunes",
+   "en": "Pac-Man: collect all the yellow dots"
+  },
+  {
+   "fr": "être un Fantôme : attraper les Pac Man pour les éliminer",
+   "en": "Ghost: catch the Pac-Men and knock them out"
+  },
+  {
+   "fr": "Nos animateurs s’occuperont d’installer le casque VR sur les participants, mais également de leur expliquer le fonctionnement du jeu.",
+   "en": "Our hosts fit the VR headsets and explain how the game works."
+  },
+  {
+   "fr": "En tournant sur eux-mêmes pour se diriger dans le labyrinthe, les joueurs devront collecter les boules jaunes / attraper les Pac Man présents dans la partie.",
+   "en": "Turning on the spot to steer through the maze, players collect the dots or chase down the Pac-Men."
+  },
+  {
+   "fr": "Un écran de retour peut être mis à disposition des spectateurs afin de suivre la partie en temps réel, d’afficher les pseudos et les scores des meilleurs joueurs.",
+   "en": "A spectator screen can be provided to follow the game live and show player names and the top scores."
+  },
+  {
+   "fr": "Écran de retour pour suivre la partie",
+   "en": "A spectator screen to follow the game"
+  },
+  {
+   "fr": "Personnalisation des murs du labyrinthe avec le logo de l’entreprise",
+   "en": "The maze walls branded with your company logo"
+  },
+  {
+   "fr": "De 1 à 6 joueurs en simultané",
+   "en": "From 1 to 6 players at a time"
+  },
+  {
+   "fr": "10m²",
+   "en": "10 m²"
+  },
+  {
+   "fr": "Capacité de l’animation : 6 maximum en simultané",
+   "en": "Capacity: 6 people at a time maximum"
+  },
+  {
+   "fr": "Casque VR",
+   "en": "VR headset"
+  },
+  {
+   "fr": "Ordinateur et logiciels",
+   "en": "Computer and software"
+  },
+  {
+   "fr": "1 animateur VR / logisticien",
+   "en": "1 VR host and logistics assistant"
+  },
+  {
+   "fr": "Espace minimum de 10m²",
+   "en": "A minimum of 10 m² of space"
+  },
+  {
+   "fr": "Chaise",
+   "en": "A chair"
+  }
+ ]
+}

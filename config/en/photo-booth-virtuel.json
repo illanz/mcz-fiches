@@ -1,0 +1,66 @@
+{
+ "_doc": "Traduction en de « PHOTO BOOTH VIRTUEL ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "photo-booth-virtuel",
+ "segments": [
+  {
+   "fr": "PHOTO BOOTH VIRTUEL",
+   "en": "VIRTUAL PHOTO BOOTH"
+  },
+  {
+   "fr": "It’s Selfie Time !",
+   "en": "It's selfie time!"
+  },
+  {
+   "fr": "Une fois la date, la durée de l’évènement et les éléments de personnalisation paramétrés sur notre logiciel web, nous vous communiquons un lien internet sur lequel les participants peuvent se connecter directement avec leur téléphone portable.",
+   "en": "Once the date, the length of the event and your branding are set up in our web software, we send you a link that participants open straight from their phones."
+  },
+  {
+   "fr": "Les participants arriveront sur une page d'accueil, accéderont ensuite à notre photomaton virtuel où ils devront prendre un selfie. Puis, ils auront la possibilité de poster la photo sur leurs réseaux sociaux et/ou sur le réseau interne de l'entreprise.",
+   "en": "They land on a welcome page, move through to the virtual photo booth and take a selfie. From there they can post it on their social media, on the company's internal network, or both."
+  },
+  {
+   "fr": "Les participants seront accompagnés tout le long de l’évènement par la page web. Nous serons également joignable tout le long de la durée de l’évènement en cas de besoin.",
+   "en": "The web page guides them from start to finish, and we stay reachable throughout the event should anything be needed."
+  },
+  {
+   "fr": "Les participants auront la possibilité de mettre des stickers personnalisés ou non et des effets : photo simple, GIF & Boomerang.",
+   "en": "They can add stickers, branded or not, and effects: still photo, GIF or boomerang."
+  },
+  {
+   "fr": "De 1 heure à X Jours",
+   "en": "From 1 hour to several days"
+  },
+  {
+   "fr": "Les participants doivent avoir un téléphone portable muni d’une caméra photo et accès à une connexion Internet stable.",
+   "en": "Participants need a phone with a camera and a stable internet connection."
+  },
+  {
+   "fr": "1 responsable (à appeller en cas de besoin)",
+   "en": "1 manager, reachable by phone if needed"
+  },
+  {
+   "fr": "<strong>[Facultatif]</strong> : Les éléments de personnalisation pour le Photobooth Virtuel :",
+   "en": "<strong>[Optional]</strong>: the branding for the virtual photo booth:"
+  },
+  {
+   "fr": "Logo de l’entreprise",
+   "en": "The company logo"
+  },
+  {
+   "fr": "Une phrase d’introduction",
+   "en": "An opening line"
+  },
+  {
+   "fr": "Une phrase de conclusion",
+   "en": "A closing line"
+  },
+  {
+   "fr": "Un fond spécifique au couleur de l’entreprise",
+   "en": "A background in the company's colours"
+  },
+  {
+   "fr": "Des stickers",
+   "en": "Stickers"
+  }
+ ]
+}
