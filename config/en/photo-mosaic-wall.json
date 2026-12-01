@@ -1,0 +1,122 @@
+{
+ "_doc": "Traduction en de « PHOTO MOSAIC WALL - Atelier Photo Mosaïque ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "photo-mosaic-wall",
+ "segments": [
+  {
+   "fr": "PHOTO MOSAIC WALL - Atelier Photo Mosaïque",
+   "en": "PHOTO MOSAIC WALL - Photo Mosaic Workshop"
+  },
+  {
+   "fr": "L’art de rassembler tout le monde autour d’une seule œuvre !",
+   "en": "The art of gathering everyone into a single picture!"
+  },
+  {
+   "fr": "Notre animateur est présent sur place et installe la zone de studio photo avec un fond blanc. Pendant l'événement, les participants viennent se faire prendre en photo, seuls ou en groupe. Les étiquettes adhésives sont carrées et peuvent être au format 5x5 cm ou 10x10 cm",
+   "en": "Our host is on site and sets up the photo studio area against a white backdrop. Through the event, guests come to have their picture taken, alone or in groups. The adhesive labels are square, either 5 × 5 cm or 10 × 10 cm."
+  },
+  {
+   "fr": "Lors de l'animation, les participants collent leur étiquette sur un mur mosaïque créé pour cet effet, avec l'aide de notre équipe présente. Chaque étiquette comporte un code que le participant doit respecter.",
+   "en": "Guests then stick their label onto a mosaic wall built for the occasion, helped by our team. Each label carries a code that tells them where it goes."
+  },
+  {
+   "fr": "Une fois la photo prise, un algorithme prépare et modifie leurs photos afin de les inclure dans le projet final.",
+   "en": "Once a photo is taken, software prepares and adjusts it so that it fits into the finished piece."
+  },
+  {
+   "fr": "Le participant récupère à la sortie de l’imprimante une étiquette adhésive avec des coordonnées. Il doit retrouver ces coordonnées sur un panneau regroupant toutes les photos.",
+   "en": "The printer hands back an adhesive label marked with coordinates, which each guest has to find on the board holding all the photos."
+  },
+  {
+   "fr": "Le résultat : une gigantesque mosaïque à votre effigie.",
+   "en": "The result: a huge mosaic in your image."
+  },
+  {
+   "fr": "Borne tactile interactive pour l’impression en direct des photos prises ou partage mail / réseaux sociaux",
+   "en": "An interactive touch screen to print photos on the spot or share them by email and social media"
+  },
+  {
+   "fr": "Bandeau personnalisé positionné sur les photos imprimées",
+   "en": "A custom banner added to the printed photos"
+  },
+  {
+   "fr": "12m²",
+   "en": "12 m²"
+  },
+  {
+   "fr": "Fond blanc de 240 cm de large, hauteur réglable",
+   "en": "White backdrop 240 cm wide, adjustable height"
+  },
+  {
+   "fr": "Appareil Photo Canon + Trépied",
+   "en": "Canon camera and tripod"
+  },
+  {
+   "fr": "Imprimante étiquette Epson",
+   "en": "Epson label printer"
+  },
+  {
+   "fr": "Les tailles de mosaïque en fonction du nombre de participants :",
+   "en": "Mosaic sizes, according to the number of participants:"
+  },
+  {
+   "fr": "110x110cm pour 121 photos de 10x10cm (durée minimum : 3h)",
+   "en": "110 × 110 cm for 121 photos of 10 × 10 cm (minimum duration: 3h)"
+  },
+  {
+   "fr": "200x140cm pour 280 photos de 10x10 cm (durée minimum : 7h)",
+   "en": "200 × 140 cm for 280 photos of 10 × 10 cm (minimum duration: 7h)"
+  },
+  {
+   "fr": "200x160cm pour 320 photos de 10x10 cm (durée minimum : 8h)",
+   "en": "200 × 160 cm for 320 photos of 10 × 10 cm (minimum duration: 8h)"
+  },
+  {
+   "fr": "Matière : Forex 3mm",
+   "en": "Material: 3 mm Forex board"
+  },
+  {
+   "fr": "Les tailles pour les photos :",
+   "en": "Photo sizes:"
+  },
+  {
+   "fr": "10x10 cm",
+   "en": "10 × 10 cm"
+  },
+  {
+   "fr": "5x5 cm",
+   "en": "5 × 5 cm"
+  },
+  {
+   "fr": "Temps de montage : minimum 1h00",
+   "en": "Set-up time: 1 hour minimum"
+  },
+  {
+   "fr": "Temps de démontage : minimum 1h00",
+   "en": "Take-down time: 1 hour minimum"
+  },
+  {
+   "fr": "Capacité de l’animation : groupe de 8 personnes maximum sur des passages de 2min environ",
+   "en": "Capacity: groups of up to 8 people, in sittings of around 2 minutes"
+  },
+  {
+   "fr": "1 technicien",
+   "en": "1 technician"
+  },
+  {
+   "fr": "Espace minimum de 5m x 3m au sol et 2,50m de hauteur sous plafond",
+   "en": "A floor space of at least 5 m × 3 m, with 2.50 m of headroom"
+  },
+  {
+   "fr": "Table et chaises pour les 2 techniciens",
+   "en": "A table and chairs for the 2 technicians"
+  },
+  {
+   "fr": "Le visuel à incorporer dans le logiciel",
+   "en": "The image to be built into the software"
+  },
+  {
+   "fr": "<strong>En option</strong> : le bandeau pour les photos",
+   "en": "<strong>Optional</strong>: the banner on the photos"
+  }
+ ]
+}

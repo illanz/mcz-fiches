@@ -1,0 +1,106 @@
+{
+ "_doc": "Traduction en de « LIGHT PAINTING ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "light-painting",
+ "segments": [
+  {
+   "fr": "LIGHT PAINTING",
+   "en": "LIGHT PAINTING"
+  },
+  {
+   "fr": "Créez des oeuvres lumineuses avec notre artiste, en direct et sans aucune retouche…",
+   "en": "Create pictures drawn in light with our artist — live, with no retouching at all…"
+  },
+  {
+   "fr": "Nous installons sur le lieu de l’animation notre “black box”, une cabine permettant d’avoir l’obscurité nécessaire aux photos de light painting. Le stand est constitué de cette box, et d’une table afin que l’assistant photo installe ordinateur et imprimante photo.",
+   "en": "We set up our “black box” on site, a booth that provides the darkness light painting needs. The stand is made up of the box itself and a table where the photo assistant sets out the computer and the photo printer."
+  },
+  {
+   "fr": "Si le client dispose d’un endroit ou d’une pièce totalement obscur, il n’est pas obligatoire d’utiliser notre “Black Box”",
+   "en": "If you have a room or a space that is completely dark, our “Black Box” is not needed"
+  },
+  {
+   "fr": "Accompagnés par le photographe animateur les invités s’installent dans la tente seuls ou à plusieurs (4-6 pers. maxi). Ils peuvent se tenir assis ou debout.",
+   "en": "Guided by the photographer, guests step into the tent alone or in small groups (4 to 6 people maximum). They can sit or stand."
+  },
+  {
+   "fr": "Face au photographe, les instructions sont données, la lumière est coupée et les participants font leur plus belle pose pendant que l’artiste réalise son oeuvre lumineuse. Sans retouches et en direct les lumières utilisées sont captées par l’objectif dans l’obscurité (principe de la pose lente)",
+   "en": "Facing the photographer, they are told what to do, the lights go out, and they strike their best pose while the artist draws with light around them. Live and with no retouching, the lens captures the light trails in the darkness — the principle of the long exposure."
+  },
+  {
+   "fr": "Accompagnés par un assistant imprimant les photos en temps réel, c’est parti pour un photomaton très spécial !",
+   "en": "With an assistant printing the shots as they are taken, it becomes a very special photo booth indeed."
+  },
+  {
+   "fr": "Les œuvres de lumière ainsi capturées en live sont imprimées en direct et remises aux invités au format photo 10x15 grâce à une imprimante photo professionnelle. A la fin de l’événement, les photos sont remises au client sur clé USB ou par lien de transfert.",
+   "en": "The light pictures are printed on the spot on a professional photo printer and handed to guests as 10 × 15 cm prints. At the end of the event the full set is given to the client on a USB stick or through a download link."
+  },
+  {
+   "fr": "Bandeau personnalisé positionné sur les photos imprimées",
+   "en": "A custom banner added to the printed photos"
+  },
+  {
+   "fr": "Diffusion des photos sur un écran placé à l’entrée de la tente",
+   "en": "The photos shown on a screen at the entrance to the tent"
+  },
+  {
+   "fr": "Borne tactile interactive pour le partage sur les réseaux sociaux",
+   "en": "An interactive touch screen for sharing on social media"
+  },
+  {
+   "fr": "15m²",
+   "en": "15 m²"
+  },
+  {
+   "fr": "Tente noire “Black Box” :",
+   "en": "“Black Box” blackout tent:"
+  },
+  {
+   "fr": "Dimensions de la tente : 300cm de longueur, 300cm de largeur, 220cm de hauteur",
+   "en": "Tent dimensions: 300 cm long, 300 cm wide, 220 cm high"
+  },
+  {
+   "fr": "Appareil Photo Canon avec transfert des photos par Wifi",
+   "en": "Canon camera with Wi-Fi photo transfer"
+  },
+  {
+   "fr": "Imprimante Photo professionnelle DS620",
+   "en": "Professional DS620 photo printer"
+  },
+  {
+   "fr": "Temps de montage : minimum 1h30",
+   "en": "Set-up time: 1 hour 30 minimum"
+  },
+  {
+   "fr": "Temps de démontage : minimum 1h00",
+   "en": "Take-down time: 1 hour minimum"
+  },
+  {
+   "fr": "Capacité de l’animation : variable selon fréquentation et inspiration des participants",
+   "en": "Capacity: varies with the number of guests and how inspired they feel"
+  },
+  {
+   "fr": "1 photographe artiste light painter",
+   "en": "1 light painting photographer and artist"
+  },
+  {
+   "fr": "1 technicien audiovisuel",
+   "en": "1 audiovisual technician"
+  },
+  {
+   "fr": "Espace minimum de 5m x 3m au sol et 2,50m de hauteur sous plafond",
+   "en": "A floor space of at least 5 m × 3 m, with 2.50 m of headroom"
+  },
+  {
+   "fr": "Assise dans la tente pour les participants (optionnel)",
+   "en": "Seating inside the tent for participants (optional)"
+  },
+  {
+   "fr": "Table et chaises pour le technicien assistant photo",
+   "en": "A table and chairs for the photo assistant"
+  },
+  {
+   "fr": "<strong>En option</strong> : bandeau pour les photos",
+   "en": "<strong>Optional</strong>: a banner on the photos"
+  }
+ ]
+}

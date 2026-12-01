@@ -1,0 +1,118 @@
+{
+ "_doc": "Traduction en de « POSTER BOX - Posters Géants ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "poster-box",
+ "segments": [
+  {
+   "fr": "POSTER BOX - Posters Géants",
+   "en": "POSTER BOX - Giant Posters"
+  },
+  {
+   "fr": "Votre poster format XXL imprimé en moins d’une minute pour un souvenir mémorable !",
+   "en": "Your XXL poster printed in under a minute — a keepsake worth taking home!"
+  },
+  {
+   "fr": "Imaginez un photomaton géant qui imprime vos photos au format poster (60x90cm)",
+   "en": "Picture a giant photo booth that prints your photos at poster size (60 × 90 cm)"
+  },
+  {
+   "fr": "Les invités rentrent dans la Poster Box seuls ou à plusieurs pour se faire tirer le portrait.",
+   "en": "Guests step into the Poster Box alone or in groups to have their portrait taken."
+  },
+  {
+   "fr": "Accompagnés par notre photographe professionnel dissimulé derrière un miroir sans tain, ils sont guidés par sa voix grâce à une sonorisation. Ils peuvent alors donner libre cours à leur créativité à l’intérieur de la cabine !",
+   "en": "Our professional photographer, hidden behind a two-way mirror, directs them by voice over a speaker system, and they are free to be as creative as they like inside the booth."
+  },
+  {
+   "fr": "Un concept d’animation convivial et décalé permettant à tous les invités de repartir avec un souvenir de taille. Une fois la séance finie, ils peuvent récupérer leur gigantesque tirage (format 60x90cm) qui sort en moins d’une minute (Noir & Blanc).",
+   "en": "A warm, offbeat activity that sends every guest home with a keepsake of real size. As soon as the sitting is over they collect their giant print (60 × 90 cm), which comes out in under a minute, in black and white."
+  },
+  {
+   "fr": "La Poster Box, fun, simple et surprenante est certaine de rencontrer un grand succès auprès de tous les publics. Pour plus de variété et changer d’ambiance, plusieurs fonds sont disponibles en arrière plan.",
+   "en": "Fun, simple and surprising, the Poster Box goes down well with every kind of audience. Several backdrops are available to vary the mood."
+  },
+  {
+   "fr": "A noter que le tirage en noir et blanc sur papier standard permet une impression en moins d’une minute.",
+   "en": "Note that it is the black and white print on standard paper that makes the one-minute turnaround possible."
+  },
+  {
+   "fr": "Borne tactile interactive pour partage mail / réseaux sociaux",
+   "en": "An interactive touch screen for sharing by email and social media"
+  },
+  {
+   "fr": "Personnalisation du fond intérieur",
+   "en": "Custom backdrop inside the booth"
+  },
+  {
+   "fr": "Personnalisation extérieure de la cabine (partielle ou totale)",
+   "en": "Custom branding on the outside of the booth (partial or complete)"
+  },
+  {
+   "fr": "Impression couleur sur papier épais (5-6 minutes par tirage)",
+   "en": "Colour printing on heavy paper (5 to 6 minutes per print)"
+  },
+  {
+   "fr": "12m²",
+   "en": "12 m²"
+  },
+  {
+   "fr": "Cabine insonorisée livrée dans deux flight cases (2,50m longueur x 0,70m de largeur x 1m de hauteur / poids max d’une flight case = 150kg)",
+   "en": "Soundproofed booth delivered in two flight cases (2.50 m long × 0.70 m wide × 1 m high; maximum weight of one case: 150 kg)"
+  },
+  {
+   "fr": "Dimensions de la cabine : 360cm de longueur, 180cm de largeur, 210cm de hauteur",
+   "en": "Booth dimensions: 360 cm long, 180 cm wide, 210 cm high"
+  },
+  {
+   "fr": "Caméra Full HD + Ecran plat pour transmission des chansons",
+   "en": "Full HD camera and flat screen"
+  },
+  {
+   "fr": "Montage de la cabine en 2 à 3 heures par deux techniciens",
+   "en": "The booth is assembled in 2 to 3 hours by two technicians"
+  },
+  {
+   "fr": "Fond décor + éclairage LED",
+   "en": "Backdrop and LED lighting"
+  },
+  {
+   "fr": "Enceintes + micros mains pour les participants",
+   "en": "Speakers and handheld microphones for the participants"
+  },
+  {
+   "fr": "Grammage : 80g / m2",
+   "en": "Paper weight: 80 gsm"
+  },
+  {
+   "fr": "<strong>En option :</strong> Possibilité<strong> </strong>d’habiller l’intérieur et l’extérieur de la cabine",
+   "en": "<strong>Optional:</strong> the inside and outside of the booth<strong> </strong>can be branded"
+  },
+  {
+   "fr": "Temps de montage : minimum 2h00",
+   "en": "Set-up time: 2 hours minimum"
+  },
+  {
+   "fr": "Temps de démontage : minimum 1h00",
+   "en": "Take-down time: 1 hour minimum"
+  },
+  {
+   "fr": "Capacité de l’animation : groupe de 6 personnes maximum",
+   "en": "Capacity: groups of up to 6 people"
+  },
+  {
+   "fr": "1 Photographe animateur audiovisuel",
+   "en": "1 photographer and audiovisual host"
+  },
+  {
+   "fr": "1 technicien régisseur",
+   "en": "1 technician and stage manager"
+  },
+  {
+   "fr": "Espace minimum de 5m x 3m au sol et 2,50m de hauteur sous plafond",
+   "en": "A floor space of at least 5 m × 3 m, with 2.50 m of headroom"
+  },
+  {
+   "fr": "Un accès de plain pied (ou manutentionnaire supplémentaire requis)",
+   "en": "Step-free access (otherwise an extra handler is required)"
+  }
+ ]
+}

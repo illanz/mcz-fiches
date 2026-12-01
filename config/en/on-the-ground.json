@@ -1,0 +1,82 @@
+{
+ "_doc": "Traduction en de « ON THE GROUND - Stand Photo Original ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "on-the-ground",
+ "segments": [
+  {
+   "fr": "ON THE GROUND - Stand Photo Original",
+   "en": "ON THE GROUND - An Unusual Photo Stand"
+  },
+  {
+   "fr": "Installez-vous au sol avec vos collègues pour prendre des clichés insolites en apesanteur !",
+   "en": "Lie down on the floor with your colleagues for photos that look weightless!"
+  },
+  {
+   "fr": "Nos animateurs se chargent d’installer le studio photo sur le lieu de votre événement. D’un nouveau genre, ce studio propose aux invités de s’allonger au sol pour donner une impression d’apesenteur !",
+   "en": "Our hosts set the photo studio up at your venue. It works the other way round from the usual: guests lie on the floor, and the picture looks as though they are floating."
+  },
+  {
+   "fr": "Les invités passent en libre accès tout au long de la soirée, pour réaliser des poses insolites et laisser libre cours à leur imagination.",
+   "en": "Guests drop by whenever they like through the evening, to strike unlikely poses and let their imagination run."
+  },
+  {
+   "fr": "Nos animateurs vous donneront des conseils sur les différentes poses à adopter, afin de vous mettre sur la voie du cliché parfait.",
+   "en": "Our hosts suggest poses and set you on the way to the perfect shot."
+  },
+  {
+   "fr": "De nombreux accessoires seront mis à disposition des participants pour ajouter une touche de folie aux clichés.",
+   "en": "A generous box of props is on hand to add a touch of madness to the pictures."
+  },
+  {
+   "fr": "Une fois la photo prise, elles sont retouchées, imprimées et mises à disposition pour que les participants puissent les récupérer durant la soirée !",
+   "en": "Once taken, the photos are edited, printed and laid out so that everyone can pick theirs up during the evening."
+  },
+  {
+   "fr": "25m²",
+   "en": "25 m²"
+  },
+  {
+   "fr": "Trépied girafe",
+   "en": "Boom tripod"
+  },
+  {
+   "fr": "Matériel photo professionnel",
+   "en": "Professional camera equipment"
+  },
+  {
+   "fr": "Eclairage studio",
+   "en": "Studio lighting"
+  },
+  {
+   "fr": "Temps de montage : minimum 1h00",
+   "en": "Set-up time: 1 hour minimum"
+  },
+  {
+   "fr": "Temps de démontage : minimum 1h00",
+   "en": "Take-down time: 1 hour minimum"
+  },
+  {
+   "fr": "Capacité de l’animation : 10 groupes / heure",
+   "en": "Capacity: 10 groups per hour"
+  },
+  {
+   "fr": "1 photographe professionnel",
+   "en": "1 professional photographer"
+  },
+  {
+   "fr": "1 assistant photo et logistique",
+   "en": "1 photo and logistics assistant"
+  },
+  {
+   "fr": "Espace minimum de 25m²",
+   "en": "A minimum of 25 m² of space"
+  },
+  {
+   "fr": "Table",
+   "en": "A table"
+  },
+  {
+   "fr": "Chaises",
+   "en": "Chairs"
+  }
+ ]
+}
