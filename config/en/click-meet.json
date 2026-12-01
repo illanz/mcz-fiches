@@ -1,0 +1,74 @@
+{
+ "_doc": "Traduction en de « CLICK & MEET - Qui est Qui ? ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "click-meet",
+ "segments": [
+  {
+   "fr": "CLICK & MEET - Qui est Qui ?",
+   "en": "CLICK & MEET — Who's Who?"
+  },
+  {
+   "fr": "Une application de rencontre corporate, pour briser la glace avec ses collègues ou ses invités !",
+   "en": "A corporate matchmaking app, to break the ice with colleagues or guests."
+  },
+  {
+   "fr": "Les participants se connectent à une web app sur leurs smartphones via un lien préalablement communiqué par nos soins ou via un QR code présent sur l’événement.",
+   "en": "Participants open a web app on their phones, either from a link we send in advance or from a QR code displayed at the event."
+  },
+  {
+   "fr": "Chacun crée son profil en quelques secondes en prenant un selfie et en renseignant les informations demandées (nom, prénom, société, fonction, etc.)",
+   "en": "Each person sets up a profile in seconds: a selfie and a few details — name, company, job title and so on."
+  },
+  {
+   "fr": "Les participants notent ensuite leurs centres d’intérêts de 1 à 5, sur une sélection de 15 critères (cuisine, sport, littérature, voyages, ...)",
+   "en": "They then rate their interests from 1 to 5 across a set of 15 criteria: cooking, sport, books, travel and the rest."
+  },
+  {
+   "fr": "Ils découvriront les profils de participants avec le taux de correspondance le plus élevé, qui auront des centres d’intérêt similaires.",
+   "en": "The app then shows them the profiles they match most closely — the people whose interests line up with theirs."
+  },
+  {
+   "fr": "La rencontre et la discussion entre les invités est facilitée grace à la photo, les gens peuvent directement se retrouver et engager la conversation. C’est le moment de se rencontrer, en retrouvant son ou ses match !",
+   "en": "The photo does the rest: guests can spot each other across the room and strike up a conversation. Time to go and find your match."
+  },
+  {
+   "fr": "L’animation Click & Meet est disponible en présentiel ou en distanciel, et permet de faire se rencontrer les participants et échanger autour de leurs centres d’intérêt !",
+   "en": "Click & Meet runs on site or remotely, and gets participants talking around what they have in common."
+  },
+  {
+   "fr": "Personnalisation entière de la web app (textes, couleurs, charte, etc.)",
+   "en": "The web app fully branded: wording, colours, visual identity and so on"
+  },
+  {
+   "fr": "Création d’un QR code",
+   "en": "A QR code created for you"
+  },
+  {
+   "fr": "Animation possible en présentiel et en distanciel",
+   "en": "The activity can run on site or remotely"
+  },
+  {
+   "fr": "-",
+   "en": "—"
+  },
+  {
+   "fr": "Connexion internet (Wifi / 4G-5G)",
+   "en": "An internet connection: Wi-Fi or 4G/5G"
+  },
+  {
+   "fr": "1 animateur “briseur de glace” (en option)",
+   "en": "1 ice-breaking host (optional)"
+  },
+  {
+   "fr": "Sélection de 15 critères",
+   "en": "Your selection of 15 criteria"
+  },
+  {
+   "fr": "Choix de paramétrage pour la web app",
+   "en": "Your settings for the web app"
+  },
+  {
+   "fr": "Smartphones pour les participants",
+   "en": "Smartphones for the participants"
+  }
+ ]
+}

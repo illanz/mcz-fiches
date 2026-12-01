@@ -136,6 +136,22 @@
   { "fr": "1 régisseur", "en": "1 stage manager" },
   { "fr": "Temps d’installation : minimum 15 minutes", "en": "Set-up time: 15 minutes minimum" },
   { "fr": "<strong>[Facultatif]</strong> : Une récompense pour l’équipe gagnante (ou le top 3)", "en": "<strong>[Optional]</strong>: a prize for the winning team (or the top 3)" },
-  { "fr": "<strong>[Facultatif]</strong> : Une récompense pour l’équipe gagnante.", "en": "<strong>[Optional]</strong>: a prize for the winning team." }
+  { "fr": "<strong>[Facultatif]</strong> : Une récompense pour l’équipe gagnante.", "en": "<strong>[Optional]</strong>: a prize for the winning team." },
+
+  { "fr": "Team Building Distanciel", "en": "Remote team building" },
+  { "fr": "Team Building Présentiel", "en": "On-site team building" },
+  { "fr": "1h00 - 1h30", "en": "1h00 – 1h30" },
+  { "fr": "Un ordinateur par personne", "en": "One computer per person" },
+  { "fr": "<b>[Facultatif] : </b>5 questions personnalisées", "en": "<b>[Optional]:</b> 5 questions of your own" },
+  { "fr": "Un équipement d’effets sonores", "en": "Sound effects equipment" },
+  { "fr": "<b>Distanciel </b>: Le jeu se joue à distance via un ordinateur portable connecté à Internet et un ordinateur équipé d'un logiciel de visioconférence. Avec l'aide de notre animateur, vous pouvez rejoindre l'activité en direct via un QR Code. Il vous suffit de cliquer pour rejoindre le jeu !", "en": "<b>Remote</b>: the game is played from a laptop with an internet connection, on a machine running video conferencing software. Our host gives you a QR code to join the activity live — one tap and you are in the game." },
+  { "fr": "<b>Présentiel</b> : Avec l'aide de notre animateur, vous pouvez rejoindre l'activité en direct via un QR Code. Il vous suffit de cliquer pour rejoindre le jeu !", "en": "<b>On site</b>: our host gives you a QR code to join the activity live — one tap and you are in the game." },
+  { "fr": "Tout le long de l’animation, les participants seront accompagnés de notre animateur.", "en": "Our host stays with the participants from start to finish." },
+  { "fr": "Pas d’équipe possible", "en": "Teams are not possible" },
+  { "fr": "Il existe deux format :", "en": "It comes in two formats:" },
+  { "fr": "La version 1h00", "en": "The one-hour version" },
+  { "fr": "La version 1h30", "en": "The hour-and-a-half version" },
+  { "fr": "Ce jeu peut être réalisé en distanciel ou en présentiel.", "en": "The game can be played remotely or on site." },
+  { "fr": "<u>N’oubliez pas les paroles</u> : Trouver le ou les mots manquants d’une chanson.", "en": "<u>Don't forget the lyrics</u>: find the missing word or words in a song." }
  ]
 }

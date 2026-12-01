@@ -1,0 +1,50 @@
+{
+ "_doc": "Traduction en de « HOME CHALLENGE - Challenge a Domicile ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "home-challenge",
+ "segments": [
+  {
+   "fr": "HOME CHALLENGE - Challenge a Domicile",
+   "en": "HOME CHALLENGE — The Game Show at Home"
+  },
+  {
+   "fr": "Affrontez vos collaborateurs au sein de célèbres jeux télévisés !",
+   "en": "Take on your colleagues across the best-known TV game shows."
+  },
+  {
+   "fr": "Le Home Challenge est fait pour s’affronter sur les jeux français télévisés les plus connus.                              Il existe deux format :",
+   "en": "Home Challenge pits you against each other on France's most famous television games. It comes in two formats:"
+  },
+  {
+   "fr": "Ce jeu peut être réalisé en distanciel ou en présentiel. Il se compose de 5 jeux parmi les 8 jeux suivants :",
+   "en": "The game can be played remotely or on site. It is built from five games out of the following eight:"
+  },
+  {
+   "fr": "<u>Les 12 Coups de Midi ou Questions pour un Champion</u> : Des questions de culture générale.",
+   "en": "<u>Quiz-show classics</u>: general-knowledge questions in the style of the great TV quizzes."
+  },
+  {
+   "fr": "<u>Le Juste Prix</u> : Trouver le juste prix d’objets insolites.",
+   "en": "<u>The Price is Right</u>: guess the price of some decidedly unusual objects."
+  },
+  {
+   "fr": "<u>Où est Charlie ?</u> : Trouver Charlie ou son équivalent sur une image.",
+   "en": "<u>Where's Wally?</u>: find Wally, or whoever is standing in for him, in the picture."
+  },
+  {
+   "fr": "<u>Fort Boyard</u> : Résoudre les célèbres énigmes du Père Fouras",
+   "en": "<u>Fort Boyard</u>: solve Père Fouras's famous riddles."
+  },
+  {
+   "fr": "<u>Qui est-ce ?</u> : Retrouver des personnages célèbres.",
+   "en": "<u>Guess Who?</u>: name the famous faces."
+  },
+  {
+   "fr": "Pas d’équipe possible pour le Home Challenge.",
+   "en": "Home Challenge is played individually, not in teams."
+  },
+  {
+   "fr": "<b>Home Challenge Présentiel</b> :",
+   "en": "<b>Home Challenge on site</b>:"
+  }
+ ]
+}

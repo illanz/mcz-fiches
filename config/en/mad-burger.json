@@ -1,0 +1,50 @@
+{
+ "_doc": "Traduction en de « MAD BURGER - Burger Quiz ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "mad-burger",
+ "segments": [
+  {
+   "fr": "MAD BURGER - Burger Quiz",
+   "en": "MAD BURGER — Burger Quiz"
+  },
+  {
+   "fr": "Une envie de Burger Quiz ?",
+   "en": "In the mood for a Burger Quiz?"
+  },
+  {
+   "fr": "Le Mad Burger est un dérivé du célèbre jeu : le Burger Quiz. Il existe deux formats :",
+   "en": "Mad Burger is our take on the famous Burger Quiz. It comes in two formats:"
+  },
+  {
+   "fr": "Ce jeu peut être réalisé en distanciel ou en présentiel. Il se compose de 5 manches :",
+   "en": "The game can be played remotely or on site. It runs over five rounds:"
+  },
+  {
+   "fr": "<u>Manche Nuggets</u> : Une question posée avec quatre réponses proposées dont une bonne.",
+   "en": "<u>Nuggets round</u>: a question with four answers offered, one of them right."
+  },
+  {
+   "fr": "<u>Manche Fast-Food</u> : Une question posée avec deux réponses proposées dont une bonne.",
+   "en": "<u>Fast-food round</u>: a question with two answers offered, one of them right."
+  },
+  {
+   "fr": "<u>Manche Sel ou Poivre</u> : Une question posée avec trois réponses proposées dont deux bonnes.",
+   "en": "<u>Salt or pepper round</u>: a question with three answers offered, two of them right."
+  },
+  {
+   "fr": "<u>Manche Menu</u> : Une question posée avec quatre réponses proposées dont une bonne (toutes les questions sont sur un thème précis).",
+   "en": "<u>Menu round</u>: a question with four answers offered, one of them right — and every question on a single theme."
+  },
+  {
+   "fr": "<u>Manche Burger de la Mort</u> : Dix questions posées d’affilée au participant.",
+   "en": "<u>Burger of Death round</u>: ten questions fired at the player one after another."
+  },
+  {
+   "fr": "Il est possible de former 2 équipes (Ketchup et Mayo) et d’aller jusqu’à 4 équipes.",
+   "en": "You can field two teams — Ketchup and Mayo — and up to four."
+  },
+  {
+   "fr": "<b>Mad Burger Présentiel</b> :",
+   "en": "<b>Mad Burger on site</b>:"
+  }
+ ]
+}

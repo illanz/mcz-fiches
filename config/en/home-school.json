@@ -1,0 +1,30 @@
+{
+ "_doc": "Traduction en de « HOME SCHOOL ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "home-school",
+ "segments": [
+  {
+   "fr": "HOME SCHOOL",
+   "en": "HOME SCHOOL"
+  },
+  {
+   "fr": "Méritez vous votre baccalauréat ? C’est ce qu’on va voir !",
+   "en": "Do you still deserve those school exams? Let's find out."
+  },
+  {
+   "fr": "Le Home School est jeu à travers lequel, les participants reproduisent le parcours scolaire du CP à la Terminale. C’est un réel retour en enfance !",
+   "en": "Home School walks participants back through their whole school career, from the first year of primary to the final year of secondary. A proper return to childhood."
+  },
+  {
+   "fr": "Il se compose de 12 manches qui reprennent chacune un niveau d’étude de la 6ème à la Terminale.",
+   "en": "It is made up of twelve rounds, one for each school year from the start of secondary to the final year."
+  },
+  {
+   "fr": "Le jeu peut accueillir 2, 3, 4, 5 ou 6 équipes",
+   "en": "The game takes 2, 3, 4, 5 or 6 teams"
+  },
+  {
+   "fr": "<b>Home School Présentiel</b> :",
+   "en": "<b>Home School on site</b>:"
+  }
+ ]
+}

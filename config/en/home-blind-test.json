@@ -1,0 +1,62 @@
+{
+ "_doc": "Traduction en de « HOME BLIND TEST ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "home-blind-test",
+ "segments": [
+  {
+   "fr": "HOME BLIND TEST",
+   "en": "HOME MUSIC QUIZ"
+  },
+  {
+   "fr": "Affrontez vos collaborateurs pour savoir qui a la meilleure culture musicale !",
+   "en": "Take on your colleagues and settle who really knows their music."
+  },
+  {
+   "fr": "Le Home Blind Test va bien au-delà du simple blind test classique.",
+   "en": "The Home Music Quiz goes well beyond the usual name-that-tune round."
+  },
+  {
+   "fr": "Il existe deux formats :",
+   "en": "It comes in two formats:"
+  },
+  {
+   "fr": "La version 1h00",
+   "en": "The one-hour version"
+  },
+  {
+   "fr": "La version 1h30",
+   "en": "The hour-and-a-half version"
+  },
+  {
+   "fr": "Ce jeu peut être réalisé en distanciel ou en présentiel. En plus de la manche classique nous vous proposons celles ci-dessous :",
+   "en": "The game can be played remotely or on site. Alongside the classic round, these are also on offer:"
+  },
+  {
+   "fr": "<u>N’oubliez pas les paroles</u> : Trouver le ou les mots manquants d’une chanson.",
+   "en": "<u>Don't forget the lyrics</u>: find the missing word or words in a song."
+  },
+  {
+   "fr": "<u>La diffusion de Clip</u> : Trouver l’artiste ou la chanson d’un clip diffusé.",
+   "en": "<u>Music video</u>: name the artist or the song from the video played."
+  },
+  {
+   "fr": "<u>Culture Générale</u> : Trouver la ou les bonnes réponses de questions de culture générale autour de l’univers de la musique.",
+   "en": "<u>General knowledge</u>: answer general-knowledge questions drawn from the world of music."
+  },
+  {
+   "fr": "<u>Les réponses miroirs</u> : Associer les bonnes réponses entre elles.",
+   "en": "<u>Matching pairs</u>: pair the right answers with one another."
+  },
+  {
+   "fr": "<u>Le bon ordre</u> : Classer différentes réponses dans le bon ordre.",
+   "en": "<u>In order</u>: put the answers in the right sequence."
+  },
+  {
+   "fr": "Pas d’équipe possible pour le Home Blind Test.",
+   "en": "The Home Music Quiz is played individually, not in teams."
+  },
+  {
+   "fr": "<b>Home Blind Test Présentiel</b> :",
+   "en": "<b>Home Music Quiz on site</b>:"
+  }
+ ]
+}
