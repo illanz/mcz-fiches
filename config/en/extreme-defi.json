@@ -1,0 +1,70 @@
+{
+ "_doc": "Traduction en de « EXTRÊME DÉFI ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "extreme-defi",
+ "segments": [
+  {
+   "fr": "EXTRÊME DÉFI",
+   "en": "EXTREME DARE"
+  },
+  {
+   "fr": "Lancez des défis à vos collaborateurs pour faire monter l’adrénaline !",
+   "en": "Set your colleagues a dare and watch the adrenaline climb."
+  },
+  {
+   "fr": "Notre équipe d’animateurs proposera une multitude de défis pour une animations riche en émotions.",
+   "en": "Our team of hosts puts a whole run of dares to the group, and the session is not short on feeling."
+  },
+  {
+   "fr": "Les participants regroupés en petites équipes passent en rotation sur chacun des pôles afin d’être mis à l’épreuve sur les différents défis.",
+   "en": "In small teams, participants rotate between the stations and are put to the test at each one."
+  },
+  {
+   "fr": "4 ateliers peuvent être proposés, avec chacun 3 niveaux de difficultés (soft, medium et hard) :",
+   "en": "Four workshops are available, each at three levels of difficulty — soft, medium and hard:"
+  },
+  {
+   "fr": "Dégustation d’insectes : sélection d’insectes à déguster, du plus petit au plus gros, du plus inoffensif au plus effrayant.",
+   "en": "Insect tasting: a selection of insects to try, from smallest to largest, from the harmless to the frankly alarming."
+  },
+  {
+   "fr": "Bocaux mystères : 9 bocaux opaques contenant différents produits aux textures inquiétantes (chenilles, liquides visqueux, insectes divers, bile animale)",
+   "en": "Mystery jars: nine opaque jars holding things of distinctly unsettling texture — caterpillars, viscous liquids, assorted insects, animal bile."
+  },
+  {
+   "fr": "Dégustation à l’aveugle : 9 bocaux + masques afin de faire déguster un ensembles de produits (vessie de mouton, testicule de taureau, œil de bœuf, cervelle de porc, etc.)",
+   "en": "Blind tasting: nine jars and a blindfold, for a run of things to taste — sheep's bladder, bull's testicle, ox eye, pig's brain and more."
+  },
+  {
+   "fr": "Atelier olfactif : 9 bocaux contenant des odeurs plus ou moins fortes, les participants doivent deviner à quoi elles correspondent.",
+   "en": "Smell workshop: nine jars of scents, some mild and some not, which participants have to identify."
+  },
+  {
+   "fr": "Illimité",
+   "en": "Unlimited"
+  },
+  {
+   "fr": "10m²",
+   "en": "10 m²"
+  },
+  {
+   "fr": "Différents niveaux de difficultés possibles",
+   "en": "Several levels of difficulty are possible"
+  },
+  {
+   "fr": "Scénographie du stand : décoration de table, contenants, accessoires, etc.",
+   "en": "The stand is dressed for the occasion: table decoration, containers, props and so on"
+  },
+  {
+   "fr": "1 animateur par pôle / table",
+   "en": "1 host per station or table"
+  },
+  {
+   "fr": "Espace minimum de 10m²",
+   "en": "A minimum of 10 m²"
+  },
+  {
+   "fr": "Table pour mise en place du stand",
+   "en": "A table on which to set up the stand"
+  }
+ ]
+}

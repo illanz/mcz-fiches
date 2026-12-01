@@ -1,0 +1,138 @@
+{
+ "_doc": "Traduction en de « OBJECTIF TOTEM - Olympiades Koh Lanta ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "objectif-totem",
+ "segments": [
+  {
+   "fr": "OBJECTIF TOTEM - Olympiades Koh Lanta",
+   "en": "TOTEM HUNT — Survivor-Style Olympics"
+  },
+  {
+   "fr": "Affrontez-vous sur plusieurs mini-jeux pour remporter le Koh-Lanta !",
+   "en": "Take each other on across a series of mini-games and win the island."
+  },
+  {
+   "fr": "Les participants sont réunis en équipes. L’animation commence par un briefing, au cours duquel les équipes se voient remettre un roadbook contenant les rotations sur les différents mini-jeux.",
+   "en": "Participants are put into teams. The session opens with a briefing, where each team is handed a road book setting out its rotation through the mini-games."
+  },
+  {
+   "fr": "Le but de chaque équipe est de réaliser la meilleure performance possible sur les mini-jeux sélectionnés, pour remporter le plus de points.",
+   "en": "The aim is to perform as well as possible at each of the chosen mini-games and bank the most points."
+  },
+  {
+   "fr": "L’équipe qui aura accumulé le plus grand nombre de points remportera le Koh-Lanta",
+   "en": "The team with the highest total takes the win."
+  },
+  {
+   "fr": "Voici les différents mini-jeux que nous proposons :",
+   "en": "Here are the mini-games we offer:"
+  },
+  {
+   "fr": "<b>Challenge des poteaux :</b> Test d’équilibre où les participants doivent rester debout le plus longtemps possible sur de petits poteaux.",
+   "en": "<b>The posts:</b> a balance test — stay standing on a small post for as long as you can."
+  },
+  {
+   "fr": "<b>Dégustation d’insectes :</b> Défi culinaire audacieux avec dégustation d’insectes comestibles pour repousser ses limites.",
+   "en": "<b>Insect tasting:</b> a bold culinary challenge, with edible insects to try and limits to push."
+  },
+  {
+   "fr": "<b>Parcours du combattant : </b>Course de relais intense où les équipes affrontent divers obstacles physiques.",
+   "en": "<b>Assault course:</b> a hard-run relay over a series of physical obstacles."
+  },
+  {
+   "fr": "<b>Tour Froebel : </b>Construction collaborative d’une tour stable en blocs de bois, nécessitant précision et coordination.",
+   "en": "<b>Froebel tower:</b> build a stable tower of wooden blocks together — precision and coordination both required."
+  },
+  {
+   "fr": "<b>Memory géant : </b>Jeu de mémoire collaboratif géant où les équipes retrouvent des paires d’images identiques.",
+   "en": "<b>Giant memory:</b> an oversized memory game played as a team, matching pairs of identical pictures."
+  },
+  {
+   "fr": "<b>Course à l’aveugle : </b>Parcours d’obstacles en équipe où des guides dirigent leurs coéquipiers aux yeux bandés.",
+   "en": "<b>Blindfold run:</b> a team obstacle course where guides talk their blindfolded teammates through."
+  },
+  {
+   "fr": "<b>Course enchainé : </b>Parcours d’obstacles réalisé en équipe, avec les membres attachés ensemble par une corde.",
+   "en": "<b>Roped together:</b> a team obstacle course run with everyone tied to the same rope."
+  },
+  {
+   "fr": "<b>Tir à l’Arc : </b>Duel en 1v1. Chaque participant tire 1 à 3 flèches. Le participant avec le meilleur score remporte un point pour son équipe.",
+   "en": "<b>Archery:</b> one against one. Each archer shoots one to three arrows, and the better score takes a point for their team."
+  },
+  {
+   "fr": "<b>Pipeline : </b>Le but est de<b> </b>faire communiquer des tubes afin de relier une source d’eau à un récipient à remplir. L’équipe qui remplira le plus / le plus vite son récipient remportera le mini-jeu",
+   "en": "<b>Pipeline:</b> join lengths of tube to carry water from the source to a container. Fill it fastest, or fullest, and the game is yours"
+  },
+  {
+   "fr": "<b>Jeu de la Fontaine : </b>Jeu d’adresse consistant à transférer de l’eau d’un gobelet à l’autre sans la renverser. Particularité, les participants sons assis sur des chaises en file indienne.",
+   "en": "<b>The fountain:</b> a game of dexterity — pass water from cup to cup without spilling it, seated in single file."
+  },
+  {
+   "fr": "<b>Planche à gruyère : </b>Défi d’agilité où les équipes déplacent habilement des balles sur une planche percée de trous.",
+   "en": "<b>Holey board:</b> a test of agility — move the balls across a board riddled with holes."
+  },
+  {
+   "fr": "<b>Course de relais de Kapla : </b>Course d’adresse où les équipes transportent des Kaplas à l’aide de baguettes, évitant obstacles et chutes.",
+   "en": "<b>Kapla relay:</b> a race of fine control, carrying wooden planks with chopsticks past obstacles and without a drop."
+  },
+  {
+   "fr": "Une cérémonie de remise des prix peut être réalisée, avec remise de récompenses si fournies par le client.",
+   "en": "An awards ceremony can close the session, with prizes handed out if you provide them."
+  },
+  {
+   "fr": "Thématiques spéciales (Olympiade, Récréation, Éco Olympiades)",
+   "en": "Special themes: Olympics, Playground, Eco Olympics"
+  },
+  {
+   "fr": "de 1h30 à 2h30",
+   "en": "1h30 to 2h30"
+  },
+  {
+   "fr": "240 maximum",
+   "en": "240 maximum"
+  },
+  {
+   "fr": "variable selon nombre de px",
+   "en": "varies with the number of participants"
+  },
+  {
+   "fr": "Nombre de mini-jeux : 6 ou 8 épreuves",
+   "en": "Number of mini-games: six or eight events"
+  },
+  {
+   "fr": "Nombre de participants : 240 max. <i>(sur demande pour un nombre plus élevé)</i>",
+   "en": "Number of participants: 240 max. <i>(more on request)</i>"
+  },
+  {
+   "fr": "6 - 12 - 18 - 24 équipes pour 6 épreuves",
+   "en": "6, 12, 18 or 24 teams for six events"
+  },
+  {
+   "fr": "8 - 16 - 24 - 32 équipes pour 8 épreuves",
+   "en": "8, 16, 24 or 32 teams for eight events"
+  },
+  {
+   "fr": "6 à 8 px par équipe",
+   "en": "6 to 8 participants per team"
+  },
+  {
+   "fr": "1 animateur leader",
+   "en": "1 lead host"
+  },
+  {
+   "fr": "1 encadrant / mini-jeux",
+   "en": "1 supervisor per mini-game"
+  },
+  {
+   "fr": "Espace extérieur ou espace intérieur adapté aux mini-jeux",
+   "en": "An outdoor space, or an indoor space suited to the mini-games"
+  },
+  {
+   "fr": "Liste des équipes en amont de l’animation",
+   "en": "The team list, ahead of the session"
+  },
+  {
+   "fr": "Récompenses si souhaitées par le client",
+   "en": "Prizes, if you would like them awarded"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "_doc": "Traduction en de « DEGUSTATION D’INSECTES ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "degustation-insectes",
+ "segments": [
+  {
+   "fr": "DEGUSTATION D’INSECTES",
+   "en": "INSECT TASTING"
+  },
+  {
+   "fr": "Dépassez vos limites en dégustant notre sélection d’insectes !",
+   "en": "Push past your limits with our selection of edible insects."
+  },
+  {
+   "fr": "Notre animateur entomologiste se chargera de préparer un stand pour faire découvrir différents insectes, leur provenance et leurs qualités nutritives et gustatives..",
+   "en": "Our host, an entomologist, sets up a stand introducing a range of insects: where they come from, what they offer nutritionally and how they taste."
+  },
+  {
+   "fr": "Simple dégustation ou challenge, les participants les plus téméraires pourront dépasser leur limite en mangeant des insectes de plus en plus gros.",
+   "en": "A straightforward tasting or a challenge: the bolder participants can work their way up to larger and larger insects."
+  },
+  {
+   "fr": "Cette animation est 100% personnalisable en fonction de vos envies !",
+   "en": "The activity can be tailored entirely to what you have in mind."
+  },
+  {
+   "fr": "10m²",
+   "en": "10 m²"
+  },
+  {
+   "fr": "Différents niveaux de difficultés possibles (en fonction de la taille des insectes)",
+   "en": "Several levels of difficulty are possible, according to the size of the insects"
+  },
+  {
+   "fr": "Différents insectes possibles (criquets, larve, araignées, blatte, grillons, etc.)",
+   "en": "A range of insects is available: locusts, larvae, spiders, cockroaches, crickets and others"
+  },
+  {
+   "fr": "Scénographie du stand : décoration de table, contenants, accessoires, etc.",
+   "en": "The stand is dressed for the occasion: table decoration, containers, props and so on"
+  },
+  {
+   "fr": "Capacité de l’animation : 15-20 personnes / heure",
+   "en": "Capacity: 15 to 20 people an hour"
+  },
+  {
+   "fr": "Espace minimum de 10m²",
+   "en": "A minimum of 10 m²"
+  },
+  {
+   "fr": "Table pour mise en place du stand",
+   "en": "A table on which to set up the stand"
+  }
+ ]
+}

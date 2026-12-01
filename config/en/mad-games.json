@@ -1,0 +1,146 @@
+{
+ "_doc": "Traduction en de « MAD GAMES - Olympiades Enteprise ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "mad-games",
+ "segments": [
+  {
+   "fr": "MAD GAMES - Olympiades Enteprise",
+   "en": "MAD GAMES — Company Olympics"
+  },
+  {
+   "fr": "Affrontez-vous sur plusieurs mini-jeux pour remporter ces Mad Games !",
+   "en": "Take each other on across a series of mini-games and win the Mad Games."
+  },
+  {
+   "fr": "Les participants sont réunis en équipes. L’animation commence par un briefing, au cours duquel les équipes se voient remettre un roadbook contenant les rotations sur les différents mini-jeux.",
+   "en": "Participants are put into teams. The session opens with a briefing, where each team is handed a road book setting out its rotation through the mini-games."
+  },
+  {
+   "fr": "Le but de chaque équipe est de réaliser la meilleure performance possible sur les mini-jeux sélectionnés, pour remporter le plus de points.",
+   "en": "The aim is to perform as well as possible at each of the chosen mini-games and bank the most points."
+  },
+  {
+   "fr": "L’équipe qui aura accumulé le plus grand nombre de points remportera les Mad Games.",
+   "en": "The team with the highest total wins the Mad Games."
+  },
+  {
+   "fr": "Voici les différents mini-jeux que nous proposons :",
+   "en": "Here are the mini-games we offer:"
+  },
+  {
+   "fr": "<b>Tir à la corde :</b> l’équipe qui tire le plus fort, en faisant passer l’intégralité de l’équipe adverse au delà de la limite, remporte le mini-jeu",
+   "en": "<b>Tug of war:</b> pull the entire opposing team past the line and the game is yours"
+  },
+  {
+   "fr": "<b>Football :</b> Atelier de précision et d’agilité.",
+   "en": "<b>Football:</b> a test of precision and agility."
+  },
+  {
+   "fr": "<b>Rugby : </b>Parcours d'obstacles en relais. L'équipe qui termine en premier remporte la victoire.",
+   "en": "<b>Rugby:</b> an obstacle course run as a relay. First team home wins."
+  },
+  {
+   "fr": "<b>Tir à l’Arc : </b>Duel en 1v1. Chaque participant tire 1 à 3 flèches. Le participant avec le meilleur score remporte un point pour son équipe.",
+   "en": "<b>Archery:</b> one against one. Each archer shoots one to three arrows, and the better score takes a point for their team."
+  },
+  {
+   "fr": "<b>Course des garçons de café : </b>plateau avec des verres remplis d’eau à la main, l’équipe qui perdra le moins d’eau sur un parcours d’obstacles remportera le mini-jeu",
+   "en": "<b>Waiters' race:</b> tray in hand, glasses full of water — the team that spills least over an obstacle course wins"
+  },
+  {
+   "fr": "<b>Corn Hole :</b> le but est de lancer / faire rentrer dans un trou le maximum de sac, en un minimum de temps",
+   "en": "<b>Cornhole:</b> sink as many bags as you can through the hole, as fast as you can"
+  },
+  {
+   "fr": "<b>Lego Mania : </b>l’équipe qui reproduira de la meilleure des façons le modèle présenté remportera le mini-jeu",
+   "en": "<b>Lego Mania:</b> the team that reproduces the model most faithfully wins"
+  },
+  {
+   "fr": "<b>Memory géant : </b>le but est de faire concorder les paires de symboles entre eux en un minimum de temps possible",
+   "en": "<b>Giant memory:</b> match the pairs of symbols in as little time as possible"
+  },
+  {
+   "fr": "<b>Mastermind : </b>après qu’une équipe ait déterminé une combinaison, l’équipe adverse devra retrouver la bonne combinaison de couleurs en un minimum de tentatives",
+   "en": "<b>Mastermind:</b> one team sets a combination, and the other has to find the right sequence of colours in as few attempts as possible"
+  },
+  {
+   "fr": "<b>Fear Factor : </b>dégustation d’insectes, box mystère et défi des sens, l’équipe la plus courageuse remportera ce mini-jeu",
+   "en": "<b>Fear Factor:</b> insect tasting, mystery boxes and a challenge for the senses — the bravest team wins"
+  },
+  {
+   "fr": "<b>Ski géant : </b>2-3 joueurs devront réaliser un parcours en un minimum de temps, tout en coordonnant leur mouvement sur une même paire de ski",
+   "en": "<b>Giant skis:</b> two or three players cover a course as fast as they can, sharing a single pair of skis and coordinating every step"
+  },
+  {
+   "fr": "<b>Blindtest : </b>l’équipe qui aura la meilleure culture musicale remportera le mini-jeu",
+   "en": "<b>Music quiz:</b> the team with the best ear for music wins"
+  },
+  {
+   "fr": "<b>Quiz : s</b>érie de questions thématiques posées aux équipes",
+   "en": "<b>Quiz:</b> a set of themed questions put to the teams"
+  },
+  {
+   "fr": "<b>Pipeline : </b>faire communiquer des tubes afin de relier une source d’eau à un récipient à remplir. L’équipe qui remplira le plus / le plus vite son récipient remportera le mini-jeu",
+   "en": "<b>Pipeline:</b> join lengths of tube to carry water from the source to a container. Fill it fastest, or fullest, and the game is yours"
+  },
+  {
+   "fr": "<b>Beer Pong :</b> l’équipe qui éliminera le plus rapidement tous les gobelets de l’équipe adverse remportera ce mini-jeu",
+   "en": "<b>Beer pong:</b> clear the other team's cups first and the game is yours"
+  },
+  {
+   "fr": "<b>Mikado géant : </b>l’équipe qui enlèvera le plus de bâton géant sans faire bouger les autres remportera le mini-jeu",
+   "en": "<b>Giant pick-up sticks:</b> remove the most sticks without disturbing the rest and you win"
+  },
+  {
+   "fr": "<b>Puissance 4 : </b>le célèbre jeu où les équipes devront aligner 4 jetons pour battre l’équipe adverse",
+   "en": "<b>Connect 4:</b> the classic game — line up four counters before the other team does"
+  },
+  {
+   "fr": "Une cérémonie de remise des prix peut être réalisée, avec remise de récompenses si fournies par le client.",
+   "en": "An awards ceremony can close the session, with prizes handed out if you provide them."
+  },
+  {
+   "fr": "Thématiques spéciales (Koh-Lanta, Fort Boyard, RSE, etc.)",
+   "en": "Special themes: Survivor, Fort Boyard, sustainability and others"
+  },
+  {
+   "fr": "de 1h30 à 2h30",
+   "en": "1h30 to 2h30"
+  },
+  {
+   "fr": "240 maximum",
+   "en": "240 maximum"
+  },
+  {
+   "fr": "variable selon nombre de px",
+   "en": "varies with the number of participants"
+  },
+  {
+   "fr": "Nombre de mini-jeux : 5 à 6 épreuves",
+   "en": "Number of mini-games: five or six events"
+  },
+  {
+   "fr": "Nombre de participants : 240 max. <i>(sur demande pour un nombre plus élevé)</i>",
+   "en": "Number of participants: 240 max. <i>(more on request)</i>"
+  },
+  {
+   "fr": "1 animateur leader",
+   "en": "1 lead host"
+  },
+  {
+   "fr": "1 encadrant / mini-jeux",
+   "en": "1 supervisor per mini-game"
+  },
+  {
+   "fr": "Espace extérieur ou espace intérieur adapté aux mini-jeux",
+   "en": "An outdoor space, or an indoor space suited to the mini-games"
+  },
+  {
+   "fr": "Liste des équipes en amont de l’animation",
+   "en": "The team list, ahead of the session"
+  },
+  {
+   "fr": "Récompenses si souhaitées par le client",
+   "en": "Prizes, if you would like them awarded"
+  }
+ ]
+}
