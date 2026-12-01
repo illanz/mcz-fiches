@@ -1,0 +1,62 @@
+{
+ "_doc": "Traduction en de « MASSAGE AMMA ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "massage-amma",
+ "segments": [
+  {
+   "fr": "MASSAGE AMMA",
+   "en": "AMMA MASSAGE"
+  },
+  {
+   "fr": "Diminuez le stress et augmentez l’efficacité chez vos collaborateurs !",
+   "en": "Lower the stress in your teams and raise what they get done!"
+  },
+  {
+   "fr": "Cette animation permet de dissiper le stress tout en apportant un bien-être du corps et de l’esprit afin que les collaborateurs soient plus efficaces.",
+   "en": "The session clears away stress and leaves body and mind at ease, so that people work better afterwards."
+  },
+  {
+   "fr": "Ce massage habillé se déroule en position assise, installé sur une chaise ergonomique spécialement conçue à cet effet.",
+   "en": "The massage is given fully clothed and seated, on a purpose-built ergonomic chair."
+  },
+  {
+   "fr": "L’ensemble des pressions, des étirements, de frictions et de percussions visent à détendre les différents groupes musculaires, le tout réalisé par des masseurs professionnels.",
+   "en": "Pressure, stretching, friction and percussion work together to relax the muscle groups, all in the hands of professional therapists."
+  },
+  {
+   "fr": "Cette animation s’organise sous forme de séances individuelles de 20 min / personne, sur une vacation totale de 4 heures.",
+   "en": "It runs as individual sittings of 20 minutes per person, over a total shift of 4 hours."
+  },
+  {
+   "fr": "20min / personne",
+   "en": "20min per person"
+  },
+  {
+   "fr": "à partir de 6 participants",
+   "en": "from 6 participants"
+  },
+  {
+   "fr": "3m² par personne",
+   "en": "3 m² per person"
+  },
+  {
+   "fr": "Chaise ergonomique de massage",
+   "en": "Ergonomic massage chair"
+  },
+  {
+   "fr": "Capacité de l’animation : 4 personnes / masseur / heure - massage de 15-20 min",
+   "en": "Capacity: 4 people per therapist per hour, for a 15 to 20 minute massage"
+  },
+  {
+   "fr": "Masseurs professionnels en fonction du nombre de personnes à masser",
+   "en": "Professional massage therapists, as many as the number of people to be massaged requires"
+  },
+  {
+   "fr": "Espace minimum de 3m² par personne",
+   "en": "A minimum of 3 m² per person"
+  },
+  {
+   "fr": "Un espace calme de préférence",
+   "en": "A quiet space, ideally"
+  }
+ ]
+}

@@ -49,6 +49,7 @@ jobs:
         run: |
           python tests/test_offline.py
           python tests/test_en.py
+          python tests/verifier_traductions.py
 
       - name: Restaurer le cache des médias
         if: ${{ !inputs.reset_cache }}

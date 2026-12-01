@@ -1,0 +1,98 @@
+{
+ "_doc": "Traduction en de « RELAX@HOME ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "relax-home",
+ "segments": [
+  {
+   "fr": "RELAX@HOME",
+   "en": "RELAX@HOME"
+  },
+  {
+   "fr": "L’instant ZEN de votre journée…",
+   "en": "The calm moment in your day…"
+  },
+  {
+   "fr": "Une fois les participants connectés sur la visioconférence en distanciel, l’animation peut commencer.",
+   "en": "Once everyone has joined the video call, the session can begin."
+  },
+  {
+   "fr": "Notre animateur débutera par une présentation de l’animation et ses spécificités techniques.",
+   "en": "Our host opens with an introduction to the session and how it works."
+  },
+  {
+   "fr": "Dès lors que le briefing de notre animateur sera terminé, l’animation se déroulera sur une durée de 45 à 60 mintues.",
+   "en": "Once that briefing is over, the session itself runs for 45 to 60 minutes."
+  },
+  {
+   "fr": "Les participants devront, alors, suivre les instructions de notre animateur pour maximiser leur relaxation et leur permettre d’oublier les angoisses du travail.",
+   "en": "Participants then follow the host's instructions, to get the most out of the relaxation and leave the worries of work behind."
+  },
+  {
+   "fr": "Notre animateur sera présent tout le long afin de communiquer avec les participants et de les accompagner quant à leurs potentiels questions.",
+   "en": "The host stays with the group throughout, talking them through it and answering any questions."
+  },
+  {
+   "fr": "En clair, le module comporte de l’automassage, de l’auto étirement, des exercices de respiration.<br>Il permet de rectifier certaines postures utilisées au quotidien, propose de petits mouvements très simples pour préserver des tensions musculaires, réduire la fatigue et préserver sa santé.",
+   "en": "In practice the session covers self-massage, self-stretching and breathing exercises.<br>It corrects some of the postures we fall into every day, and offers very simple movements that keep muscle tension at bay, reduce fatigue and look after your health."
+  },
+  {
+   "fr": "Les exercices seront simples, à la portée de tous et permettent d’apporter des effets concrets et immédiats.",
+   "en": "The exercises are simple, within everyone's reach, and their effect is immediate and tangible."
+  },
+  {
+   "fr": "Généralement nous demandons aux participants de faire un peu d’espace chez eux, de se vêtir avec des vêtements souples et d’avoir une bouteille d’eau à proximité.",
+   "en": "We usually ask participants to clear a little space at home, wear loose clothing and keep a bottle of water within reach."
+  },
+  {
+   "fr": "Team Building Distanciel",
+   "en": "Remote team building"
+  },
+  {
+   "fr": "1h00 - 1h30",
+   "en": "1h00 - 1h30"
+  },
+  {
+   "fr": "Un ordinateur par personne",
+   "en": "One computer per person"
+  },
+  {
+   "fr": "Nous proposons deux versions pour l’animation :",
+   "en": "The session comes in two lengths:"
+  },
+  {
+   "fr": "45 minutes",
+   "en": "45 minutes"
+  },
+  {
+   "fr": "1h00",
+   "en": "1 hour"
+  },
+  {
+   "fr": "Compatible avec toutes les plateformes visioconférences (Zoom, Teams, Google Meet, Webex, etc…)",
+   "en": "Works with every video conferencing platform (Zoom, Teams, Google Meet, Webex and the rest)"
+  },
+  {
+   "fr": "Temps d’installation : minimum 15 minutes",
+   "en": "Set-up time: 15 minutes minimum"
+  },
+  {
+   "fr": "Minimum 10 personnes",
+   "en": "10 people minimum"
+  },
+  {
+   "fr": "1 régisseur",
+   "en": "1 stage manager"
+  },
+  {
+   "fr": "Un espace pour les participants",
+   "en": "Space for the participants"
+  },
+  {
+   "fr": "Des vêtements souples",
+   "en": "Loose clothing"
+  },
+  {
+   "fr": "Une bouteille d’eau",
+   "en": "A bottle of water"
+  }
+ ]
+}
