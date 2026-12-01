@@ -1,0 +1,114 @@
+{
+ "_doc": "Traduction en de « CREATION DE PARFUMS ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "creation-de-parfums",
+ "segments": [
+  {
+   "fr": "CREATION DE PARFUMS",
+   "en": "PERFUME CREATION"
+  },
+  {
+   "fr": "Découvrez et associez les fragrances pour créer votre propre parfum !",
+   "en": "Discover the fragrances, combine them, and create a perfume of your own!"
+  },
+  {
+   "fr": "Les ateliers s’organisent en 2 parties distinctes permettant de découvrir le monde du parfum, et de créer sa propre composition.",
+   "en": "The workshop falls into two parts: discovering the world of perfume, then composing your own."
+  },
+  {
+   "fr": "L’étape de découverte : Le parfumeur fait sentir aux participants la dizaine de parfums qu’ils pourront créer ; avec eux, il décrit leur style et leur accord majeur.",
+   "en": "Discovery: the perfumer has participants smell the ten or so perfumes they will be able to create, describing the style and the main accord of each."
+  },
+  {
+   "fr": "L’étape de création : Pour chaque type de parfum à créer, les participants disposent d’un orgue avec plusieurs compositions.",
+   "en": "Creation: for each type of perfume, participants work at a perfumer's organ holding several compositions."
+  },
+  {
+   "fr": "Guidés par notre parfumeur, ils créent leur parfum en suivant ou en modifiant les formules proposées.",
+   "en": "Guided by our perfumer, they create their own scent, following the given formulas or changing them."
+  },
+  {
+   "fr": "Pendant une heure trente, le groupe de participants découvre les coulisses de la création d’un parfum, en sentant les différentes facettes de la parfumerie et ses plus beaux ingrédients: Les fleurs, les agrumes, les bois, les épices, les aromates, les notes gourmandes, les notes ambrées ou encore musquées…",
+   "en": "For an hour and a half the group goes behind the scenes of perfume making, smelling the many facets of the craft and its finest ingredients: flowers, citrus, woods, spices, herbs, gourmand notes, amber and musk…"
+  },
+  {
+   "fr": "Des visuels des matières premières et parfums sont présentés.",
+   "en": "Images of the raw materials and the perfumes are shown throughout."
+  },
+  {
+   "fr": "Puis les parfumeurs, « Nez » assistent chaque « apprenti » pour la formulation de son parfum exclusif. Les participants utilisent le matériel classique de laboratoire à parfum: orgue à parfums, beschers, pipettes, mouillettes et formules.",
+   "en": "The perfumers, the “Noses”, then help each apprentice formulate their own exclusive scent. Participants work with the classic tools of the perfume laboratory: the perfumer's organ, beakers, pipettes, blotters and formulas."
+  },
+  {
+   "fr": "Les participants repartent avec leur parfum à la fin de l’atelier.",
+   "en": "Everyone leaves with their perfume at the end of the workshop."
+  },
+  {
+   "fr": "Personnalisation du guide",
+   "en": "A customised booklet"
+  },
+  {
+   "fr": "2m²",
+   "en": "2 m²"
+  },
+  {
+   "fr": "4m²",
+   "en": "4 m²"
+  },
+  {
+   "fr": "40 - 50 pax / heure",
+   "en": "40 - 50 pax per hour"
+  },
+  {
+   "fr": "Animation dégageant de fortes odeurs",
+   "en": "The activity gives off strong smells"
+  },
+  {
+   "fr": "Prévoir une salle avec possibilité d’aération",
+   "en": "A room that can be aired is needed"
+  },
+  {
+   "fr": "Matériel mis à disposition par MadCityZen",
+   "en": "Equipment provided by MadCityZen"
+  },
+  {
+   "fr": "Flacons de 10 ou 15ml",
+   "en": "10 or 15 ml bottles"
+  },
+  {
+   "fr": "Concentrés de parfums",
+   "en": "Perfume concentrates"
+  },
+  {
+   "fr": "Alcool",
+   "en": "Alcohol"
+  },
+  {
+   "fr": "Pipettes",
+   "en": "Pipettes"
+  },
+  {
+   "fr": "Mouillettes",
+   "en": "Blotters"
+  },
+  {
+   "fr": "Vaporisateurs",
+   "en": "Atomisers"
+  },
+  {
+   "fr": "Capacité de l’animation : groupe de 4 à 5 personnes",
+   "en": "Capacity: groups of 4 to 5 people"
+  },
+  {
+   "fr": "1 animateur parfumeur",
+   "en": "1 perfumer host"
+  },
+  {
+   "fr": "1 assistant parfumeur",
+   "en": "1 perfumer's assistant"
+  },
+  {
+   "fr": "Espace minimum de 2m² par personne",
+   "en": "A minimum of 2 m² per person"
+  }
+ ]
+}

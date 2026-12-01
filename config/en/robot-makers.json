@@ -1,0 +1,66 @@
+{
+ "_doc": "Traduction en de « ROBOT MAKERS - Challenge Robotique ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "robot-makers",
+ "segments": [
+  {
+   "fr": "ROBOT MAKERS - Challenge Robotique",
+   "en": "ROBOT MAKERS - Robotics Challenge"
+  },
+  {
+   "fr": "Associez-vous avec vos collègues, et construisez votre propre robot !",
+   "en": "Team up with your colleagues and build your own robot!"
+  },
+  {
+   "fr": "L’animation consiste à découvrir l’univers de la robotique de façon ludique et accompagnée par nos animateurs spécialisés.",
+   "en": "The activity is a playful introduction to robotics, in the hands of our specialist hosts."
+  },
+  {
+   "fr": "Pour introduire l’animation, nos animateurs se chargeront d’expliquer le déroulement de l’activité, et de donner les instructions de base ainsi que de présenter les composants robotiques.",
+   "en": "To open the session, our hosts explain how it will run, give the basic instructions and introduce the robotic components."
+  },
+  {
+   "fr": "Il faudra constituer des équipes de 4 personnes ou 6 personnes selon le choix du client",
+   "en": "Teams are made up of 4 or 6 people, as you prefer"
+  },
+  {
+   "fr": "Chaque équipe dispose de 2 kits de construction de robots strictement identiques (nombre et type de pièces). Le challenge consiste à fabriquer 2 robots en respectant un certain nombre de contraintes imposées, qui au final s’assembleront pour devenir qu’un seul et même robot pilotable par une télécommande.",
+   "en": "Each team gets 2 build kits with exactly the same parts. The challenge is to build 2 robots within a set of constraints, which in the end join together into a single robot driven by remote control."
+  },
+  {
+   "fr": "Une fois assemblés, les robots seront présentés à tous les participants, afin de déterminer quel sera le robot le plus créatif de l’animation !",
+   "en": "Once assembled, the robots are shown to everyone, to decide which is the most inventive of the day."
+  },
+  {
+   "fr": "Selon le temps disponible, une course ou une “parade” des robots pourra être envisagée !",
+   "en": "Time permitting, the robots can finish with a race or a parade."
+  },
+  {
+   "fr": "1m² par personne",
+   "en": "1 m² per person"
+  },
+  {
+   "fr": "Kit de construction avec matériel de robotique",
+   "en": "Build kit with robotics components"
+  },
+  {
+   "fr": "Capacité de l’animation : Minimum 12 participants pour une durée d’atelier de 2 heures",
+   "en": "Capacity: 12 participants minimum, for a 2 hour workshop"
+  },
+  {
+   "fr": "1 animateur robotique",
+   "en": "1 robotics host"
+  },
+  {
+   "fr": "1 assistant robotique",
+   "en": "1 robotics assistant"
+  },
+  {
+   "fr": "Espace minimum de 1m² par personne",
+   "en": "A minimum of 1 m² per person"
+  },
+  {
+   "fr": "Prise de courant classique de type PC 16”",
+   "en": "A standard 16 A mains socket"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "_doc": "Traduction en de « ORIGAMI ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "origami",
+ "segments": [
+  {
+   "fr": "ORIGAMI",
+   "en": "ORIGAMI"
+  },
+  {
+   "fr": "Découvrez l’art japonais du pliage le temps de votre événement !",
+   "en": "Discover the Japanese art of paper folding during your event!"
+  },
+  {
+   "fr": "Laissez parler votre créativité, le tout dans une ambiance zen et apaisante.",
+   "en": "Let your creativity speak, in a calm and soothing atmosphere."
+  },
+  {
+   "fr": "Celle-ci demandera toute votre concentration, une attention méticuleuse et aiguisera votre sens du détail. Elle requiert habilité et patience et éveille<br>votre toucher par le travail de la texture.",
+   "en": "It asks for your full concentration and a meticulous eye, and sharpens your sense of detail. It calls for dexterity and patience, and awakens<br>the sense of touch through the feel of the paper."
+  },
+  {
+   "fr": "Réalisez des formes soignées et précises en suivant les étapes de notre coach et permettez à vos invités de repartir avec un souvenir de votre évènement.",
+   "en": "Fold clean, precise shapes by following our coach step by step, and send your guests home with a keepsake of the event."
+  },
+  {
+   "fr": "Notre coach spécialisé en origami apportera son savoir-faire pour accompagner les participants dans la création d’un pliage japonais.",
+   "en": "Our origami specialist brings their craft to the group and guides each participant through a Japanese fold."
+  },
+  {
+   "fr": "En suivant les étapes de conception, les participants devront réalisez les pliages choisis en faisant preuve de patience et de minutie.",
+   "en": "Following each step in turn, participants make the folds they have chosen, with patience and care."
+  },
+  {
+   "fr": "Plusieurs modèles variés seront proposés aux participants",
+   "en": "A range of different models is offered"
+  },
+  {
+   "fr": "Papier recyclé fourni",
+   "en": "Recycled paper provided"
+  },
+  {
+   "fr": "Capacité de l’animation : 10/ 12 en simultané par passage sur le stand",
+   "en": "Capacity: 10 to 12 people at a time at the stand"
+  },
+  {
+   "fr": "1 coach origami",
+   "en": "1 origami coach"
+  },
+  {
+   "fr": "Espace minimum de 2m² / personne",
+   "en": "A minimum of 2 m² per person"
+  }
+ ]
+}

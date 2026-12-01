@@ -1,0 +1,102 @@
+{
+ "_doc": "Traduction en de « CUSTOM PARTY - Personnalisation d’objets ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "custom-party",
+ "segments": [
+  {
+   "fr": "CUSTOM PARTY - Personnalisation d’objets",
+   "en": "CUSTOM PARTY - Customise Your Own Objects"
+  },
+  {
+   "fr": "MadCityZen vous propose de customiser des objets de votre quotidien : casquettes, mugs, coques de smartphones, disques vinyles ou tout autre goodies que vous souhaitez retravailler. Nous pouvons vous proposer une sélection de produits adaptés à l’activité.",
+   "en": "MadCityZen invites you to customise everyday objects: caps, mugs, phone cases, vinyl records or any other item you would like to rework. We can suggest a selection of products that suit the activity."
+  },
+  {
+   "fr": "Les participants choisissent l’objet qu’ils souhaitent customiser, avec la matériel mis à disposition (stylos, feutres et peintures).",
+   "en": "Participants pick the object they want to customise and work with the materials provided: pens, markers and paints."
+  },
+  {
+   "fr": "Les animateurs présents sur place accompagneront les participants afin de leur apprendre différentes techniques pour créer un objet unique. Selon le type de produit un temps de séchage peut être à prévoir (mise à disposition de souffleurs pour réduire le temps de séchage)",
+   "en": "Our hosts guide them and teach the techniques that turn an object into something of their own. Depending on the item, drying time may be needed — blowers are on hand to speed it up."
+  },
+  {
+   "fr": "Tous les participants pourront repartir avec leur propre objet personnalisé, pour garder un souvenir de votre événement.",
+   "en": "Everyone leaves with the object they customised, as a keepsake of your event."
+  },
+  {
+   "fr": "Choix de goodies variés (Tarif à partir de) :",
+   "en": "A choice of items (prices from):"
+  },
+  {
+   "fr": "Casquette : 7,50€ HT/pièce",
+   "en": "Cap: €7.50 excl. VAT each"
+  },
+  {
+   "fr": "Portes cartes : 4€ HT / pièce",
+   "en": "Card holder: €4 excl. VAT each"
+  },
+  {
+   "fr": "Mug en céramique : 7,50€ HT / pièce",
+   "en": "Ceramic mug: €7.50 excl. VAT each"
+  },
+  {
+   "fr": "Tote bags en coton : 3€ HT / pièce",
+   "en": "Cotton tote bag: €3 excl. VAT each"
+  },
+  {
+   "fr": "Disque vinyle : 5€ HT / pièce",
+   "en": "Vinyl record: €5 excl. VAT each"
+  },
+  {
+   "fr": "Gourde : 5 € HT / pièce",
+   "en": "Water bottle: €5 excl. VAT each"
+  },
+  {
+   "fr": "Pochette de PC : 9 € HT / pièce",
+   "en": "Laptop sleeve: €9 excl. VAT each"
+  },
+  {
+   "fr": "Sabots : 15 € HT / pièce",
+   "en": "Clogs: €15 excl. VAT each"
+  },
+  {
+   "fr": "Slippers : 9 € HT / pièce",
+   "en": "Slippers: €9 excl. VAT each"
+  },
+  {
+   "fr": "Utilisation d’objets propres à l’entreprise",
+   "en": "Using your company's own items"
+  },
+  {
+   "fr": "Thématiques disponibles",
+   "en": "Themes available"
+  },
+  {
+   "fr": "12m²",
+   "en": "12 m²"
+  },
+  {
+   "fr": "Sélection de goodies personnalisables",
+   "en": "A selection of items to customise"
+  },
+  {
+   "fr": "Peintures (stylo, feutres, bombe, etc.)",
+   "en": "Paints (pens, markers, spray and so on)"
+  },
+  {
+   "fr": "Protections pour le mobilier",
+   "en": "Covers to protect the furniture"
+  },
+  {
+   "fr": "Capacité de l’animation : variable selon fréquentation et inspiration des participants",
+   "en": "Capacity: varies with the number of guests and how inspired they feel"
+  },
+  {
+   "fr": "1 ou plusieurs artistes selon le nombre de participants",
+   "en": "One or more artists, depending on the number of participants"
+  },
+  {
+   "fr": "Espace minimum de 12m²",
+   "en": "A minimum of 12 m² of space"
+  }
+ ]
+}
