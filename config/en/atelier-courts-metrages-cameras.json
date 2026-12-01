@@ -1,0 +1,70 @@
+{
+ "_doc": "Traduction en de « ATELIER COURTS MÉTRAGES - Cameras ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "atelier-courts-metrages-cameras",
+ "segments": [
+  {
+   "fr": "ATELIER COURTS MÉTRAGES - Cameras",
+   "en": "SHORT FILM WORKSHOP - Cameras"
+  },
+  {
+   "fr": "Réunis en équipes, les participants auront l'occasion de réaliser ensemble un véritable petit film (court-métrage, publicité, film promotionnel) en fonction du thème qui leur sera proposé lors de cette activité. Cette animation se divise en 3 étapes distinctes : le storyboard, le tournage et le montage.",
+   "en": "In teams, participants make a real short film together — a short, an advert or a promotional film — on the theme they are given. The activity falls into three distinct stages: storyboard, shooting and editing."
+  },
+  {
+   "fr": "Après le briefing, les équipes écrivent le storyboard, qui est la base du travail. Dans cette partie, ils construisent l'histoire du film et définissent la manière dont les séquences seront filmées pour optimiser le temps de tournage et de montage. La durée de cette étape est entre 1h00 et 1h30.",
+   "en": "After the briefing, each team writes its storyboard, the foundation of everything that follows. This is where they build the story and decide how each sequence will be shot, to make the best use of the shooting and editing time. This stage lasts between 1h00 and 1h30."
+  },
+  {
+   "fr": "Une fois le scénario établi, les participants tournent leur film sur les espaces désirés, en extérieur ou en intérieur, en fonction des contraintes du lieu de l’événement et de leur scénario. La durée de cette étape est entre 1h00 et 2h00.",
+   "en": "With the script settled, teams shoot their film wherever they like, indoors or out, within what the venue and their own script allow. This stage lasts between 1h00 and 2h00."
+  },
+  {
+   "fr": "Les participants auront à leur disposition du matériel professionnel de tournage et également des accessoires de déguisement pour égayer, s'ils le souhaitent, leur mise en scène.",
+   "en": "Professional shooting equipment is at their disposal, along with a box of costumes and props to liven up the staging if they wish."
+  },
+  {
+   "fr": "Le montage consiste à assembler les séquences dans l'ordre souhaité pour créer le film final. Le monteur prend en compte les recommandations des participants ou travaille seul si le groupe n'est pas présent.",
+   "en": "Editing is where the sequences are assembled in the chosen order to make the finished film. Our editor follows the team's directions, or works alone if the group has moved on."
+  },
+  {
+   "fr": "Après la fin de l'activité, les films sont transférés sur un support informatique (disque dur, clé USB ou lien de transfert) qui vous est remis, afin que vous puissiez les visionner juste après l'animation ou à tout autre moment souhaité.",
+   "en": "Once the activity is over, the films are transferred to a hard drive, a USB stick or a download link and handed to you, so you can watch them straight away or whenever you choose."
+  },
+  {
+   "fr": "Il est important de noter que chaque équipe est munie de matériel de tournage professionel (pas d’iPad) et que les groupes sont encadrés par des professionnels de l’audiovisuel et du cinéma.",
+   "en": "Worth noting: every team shoots on professional equipment, not on iPads, and the groups are led by audiovisual and film professionals."
+  },
+  {
+   "fr": "Caméras professionnelles (Canon ou Sony)",
+   "en": "Professional cameras (Canon or Sony)"
+  },
+  {
+   "fr": "Trépieds",
+   "en": "Tripods"
+  },
+  {
+   "fr": "Perches, micros, casques, cartes mémoire et accesoires",
+   "en": "Boom poles, microphones, headphones, memory cards and accessories"
+  },
+  {
+   "fr": "Matériel professionnel (valeur > 5000€ HT)",
+   "en": "Professional equipment (worth over €5,000 excl. VAT)"
+  },
+  {
+   "fr": "<strong>Projection des films</strong> : la durée finale de l'animation dépend principalement du respect du timing par les participants. Cependant, le temps de montage des clips par notre équipe est également un facteur important. Il faut compter 3 heures entre la fin de l'animation et la diffusion du/des film(s).",
+   "en": "<strong>Screening the films</strong>: how long the activity runs depends mostly on the teams keeping to time, but our own editing time counts too. Allow 3 hours between the end of the activity and the screening."
+  },
+  {
+   "fr": "Capacité de l’animation : 2 groupes de 10-12 personnes pour 1 animateur",
+   "en": "Capacity: 2 groups of 10 to 12 people per host"
+  },
+  {
+   "fr": "1 animateur cadreur / monteur pour 2 groupes",
+   "en": "1 host, camera operator and editor for every 2 groups"
+  },
+  {
+   "fr": "Un espace de travail (salle de réunion ou espace informel) pour que les monteurs puissent réaliser leurs montages à l’issue de l’activité",
+   "en": "A working space — a meeting room or an informal area — where the editors can cut the films once the activity is over"
+  }
+ ]
+}

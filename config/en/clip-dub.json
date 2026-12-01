@@ -1,0 +1,86 @@
+{
+ "_doc": "Traduction en de « CLIP DUB ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "clip-dub",
+ "segments": [
+  {
+   "fr": "CLIP DUB",
+   "en": "CLIP DUB"
+  },
+  {
+   "fr": "Tournez avec vos collègues un véritable clip musical !",
+   "en": "Shoot a real music video with your colleagues!"
+  },
+  {
+   "fr": "Après s’être mis d’accord sur un choix de morceau en amont de l’événement, vos équipes seront divisées en 3 groupes : un groupe de musiciens et deux groupes de danseurs.",
+   "en": "Once the track has been agreed before the event, your teams are split into three groups: one of musicians and two of dancers."
+  },
+  {
+   "fr": "Le premier groupe apprends à mimer les gestes des percussions, la guitare, les basses, les claviers etc. pour un rendu réaliste et énergique tandis que les danseurs s’approprieront des chorégraphies simples et efficaces.",
+   "en": "The first group learns to mime drums, guitar, bass and keyboards for a convincing, high-energy result, while the dancers pick up simple, effective choreography."
+  },
+  {
+   "fr": "Notre équipe de tournage composée d’un ou plusieurs cadreurs équipés de matériel professionnel suivent les groupes tout au long de l’activité.",
+   "en": "Our crew — one or more camera operators with professional kit — follows the groups throughout."
+  },
+  {
+   "fr": "Une fois les participants à l’aise avec leur discipline, maquillés, déguisés et équipés, ils entreprendront un grand final sur scène pour réinterpréter le tube choisi.",
+   "en": "Once everyone is comfortable in their part, made up, dressed and equipped, the whole group takes the stage for a grand finale on the chosen hit."
+  },
+  {
+   "fr": "Des cadreurs professionnels immortalisent la performance à l’aide de caméras pour un rendu digne des clips TV.",
+   "en": "Professional camera operators capture the performance, for a result worthy of a TV music video."
+  },
+  {
+   "fr": "Coordination, écoute et esprit d’équipe sont sollicités en permanence pour réaliser ce Clip Dub d’un nouveau genre, redynamisé et mis au goût du jour.",
+   "en": "Coordination, listening and team spirit are called on constantly to pull off this fresh, up-to-date take on the Clip Dub."
+  },
+  {
+   "fr": "Au-delà du lip dub, plus original que le flash mob, ce module vous permet de mettre en situation vos collaborateurs au sein d’un véritable clip musical. Story-board, chorégraphie, répétitions, tournage : assistés de nos coachs, et sous la direction de notre cadreur réalisateur, les apprentis musiciens, chanteurs, danseurs, vont participer à une expérience musicale hors du commun, sur le titre de votre choix",
+   "en": "More than a lip dub and more original than a flash mob, this activity puts your teams inside a genuine music video. Storyboard, choreography, rehearsals, shooting: helped by our coaches and directed by our camera operator, the would-be musicians, singers and dancers take part in a musical experience out of the ordinary, on the track of your choice"
+  },
+  {
+   "fr": "Captation par drone",
+   "en": "Drone filming"
+  },
+  {
+   "fr": "minimum 30 participants",
+   "en": "30 participants minimum"
+  },
+  {
+   "fr": "5m² /pax",
+   "en": "5 m² per person"
+  },
+  {
+   "fr": "Sonorisation des espaces",
+   "en": "Sound system for the spaces used"
+  },
+  {
+   "fr": "Matériel de tournage professionnel",
+   "en": "Professional shooting equipment"
+  },
+  {
+   "fr": "Espace utilisé adaptable (grande surface ou simple salle)",
+   "en": "The space can be adapted, from a large area to a single room"
+  },
+  {
+   "fr": "Accessoires et costumes à disposition",
+   "en": "Props and costumes provided"
+  },
+  {
+   "fr": "Capacité de l’animation : adaptable à partir de 50 personnes",
+   "en": "Capacity: scalable from 50 people upwards"
+  },
+  {
+   "fr": "1 réalisateur professionnel accompagné de son équipe de cadreurs",
+   "en": "1 professional director with a crew of camera operators"
+  },
+  {
+   "fr": "Coachs et chorégraphes selon le nombre de participants",
+   "en": "Coaches and choreographers, as many as the group requires"
+  },
+  {
+   "fr": "Espaces adaptés à la réalisation de l’activité (répétitions et tournage)",
+   "en": "Spaces suited to the activity, for rehearsals and for shooting"
+  }
+ ]
+}

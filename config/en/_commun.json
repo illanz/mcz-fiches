@@ -78,6 +78,13 @@
   { "fr": "1 animateur principal", "en": "1 lead host" },
   { "fr": "1 assistant", "en": "1 assistant" },
   { "fr": "1 technicien", "en": "1 technician" },
+  { "fr": "1 chargé de production", "en": "1 production manager" },
+  { "fr": "à partir de 12 participants", "en": "from 12 participants" },
+  { "fr": "Temps de d’installation : minimum 1h00", "en": "Set-up time: 1 hour minimum" },
+  { "fr": "<strong>Liste du matériel fourni</strong> :", "en": "<strong>Equipment provided</strong>:" },
+  { "fr": "Moteur, action, ça tourne !", "en": "Lights, camera, action!" },
+  { "fr": "Une salle ou espace permettant d’accueillir le groupe afin de réaliser un briefing général", "en": "A room or space able to hold the whole group for the general briefing" },
+  { "fr": "Les participants doivent pouvoir évoluer librement dans différents endroits afin de réaliser les scènes de leur film", "en": "Participants need to be able to move freely around several places to shoot the scenes of their film" },
 
   { "fr": "Lien vers la page de l’animation sur le site www.madcityzen.fr", "en": "See this activity on www.madcityzen.fr" }
  ]

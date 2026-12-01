@@ -1,0 +1,102 @@
+{
+ "_doc": "Traduction en de « TRUCK TRUCK STUDIO - Studio Audiovisuel Mobile ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "truck-truck-studio",
+ "segments": [
+  {
+   "fr": "TRUCK TRUCK STUDIO - Studio Audiovisuel Mobile",
+   "en": "TRUCK TRUCK STUDIO - Mobile Audiovisual Studio"
+  },
+  {
+   "fr": "Différents types de questions peuvent être posées aux participants pour réaliser du Snack Content (Fast and Curious, Trou Story, Boîte à Question, Interview à trou et bien d’autres)",
+   "en": "Several kinds of question can be put to participants to produce snack content: Fast and Curious, Fill-in-the-blank stories, the Question Box, gap interviews and more."
+  },
+  {
+   "fr": "Le client peut lui même rédiger une série de questions à l’avance sur l’entreprise, l’événement ou tout autre sujet de son choix.",
+   "en": "You can write your own set of questions in advance, about the company, the event or anything else you like."
+  },
+  {
+   "fr": "Les invités s’installent dans le camion seuls ou à plusieurs",
+   "en": "Guests settle into the truck alone or in groups"
+  },
+  {
+   "fr": "Assis face à un grand écran, une des questions apparaît, les participants doivent la lire à haute voix puis se laissent guider par la voix.",
+   "en": "Sitting in front of a large screen, they see a question appear, read it out loud, and let the voice guide them from there."
+  },
+  {
+   "fr": "Accompagnés par un animateur radio en régie, c’est parti pour un<br>florilège de réponses décalées dans une ambiance festive et ludique !",
+   "en": "With a radio host at the controls, what follows is a<br>string of offbeat answers in a light, playful mood."
+  },
+  {
+   "fr": "L’ensemble des interventions des participants sont filmées pendant toute la durée de la prestation",
+   "en": "Everything participants say is filmed, for the whole length of the session"
+  },
+  {
+   "fr": "A l’issue de l’événement, sous 10 à 15 jours ouvrés, nous livrerons autant de vidéo souhaité pour vos réseaux sociaux ou l’intranet.",
+   "en": "Within 10 to 15 working days of the event we deliver as many videos as you need, for your social media or your intranet."
+  },
+  {
+   "fr": "Voici quelques exemples de questions :",
+   "en": "A few examples of questions:"
+  },
+  {
+   "fr": "<strong>Mad &amp; Curious :</strong> Thé ou Café ? / PSG ou OM ? / Gandalf ou Dumbledore ?",
+   "en": "<strong>Mad &amp; Curious:</strong> Tea or coffee? / PSG or OM? / Gandalf or Dumbledore?"
+  },
+  {
+   "fr": "<strong>Boite à Questions :</strong> Ton dernier fou rire au bureau ?",
+   "en": "<strong>Question Box:</strong> The last time you laughed out loud at work?"
+  },
+  {
+   "fr": "Personnalisation du fond intérieur",
+   "en": "Custom backdrop inside"
+  },
+  {
+   "fr": "Personnalisation extérieure du camion",
+   "en": "Custom branding on the outside of the truck"
+  },
+  {
+   "fr": "25m²",
+   "en": "25 m²"
+  },
+  {
+   "fr": "Camion de 20m3",
+   "en": "20 m³ truck"
+  },
+  {
+   "fr": "Caméra Full HD + Ecran plat pour transmission des questions",
+   "en": "Full HD camera and flat screen to display the questions"
+  },
+  {
+   "fr": "Fond décor + éclairage LED",
+   "en": "Backdrop and LED lighting"
+  },
+  {
+   "fr": "Enceintes + micro",
+   "en": "Speakers and microphone"
+  },
+  {
+   "fr": "<strong>En option :</strong> Possibilité<strong> </strong>d’habiller l’intérieur et l’extérieur du camion",
+   "en": "<strong>Optional:</strong> the inside and outside of the truck<strong> </strong>can be branded"
+  },
+  {
+   "fr": "Capacité de l’animation : groupe de 5 personnes maximum par passage",
+   "en": "Capacity: groups of up to 5 people per sitting"
+  },
+  {
+   "fr": "1 animateur comédien “voix”",
+   "en": "1 host and voice actor"
+  },
+  {
+   "fr": "Espace de stationnement de 10m de longueur x 2,5m de largeur x 3,5m de hauteur",
+   "en": "A parking space 10 m long × 2.5 m wide × 3.5 m high"
+  },
+  {
+   "fr": "Les questions à poser aux participants selon le contenu visé.",
+   "en": "The questions to put to participants, according to the content you want."
+  },
+  {
+   "fr": "Logo, phrase d’introduction et de conclusion pour les différentes vidéo",
+   "en": "A logo, plus an opening and closing line for the videos"
+  }
+ ]
+}

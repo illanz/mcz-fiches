@@ -1,0 +1,62 @@
+{
+ "_doc": "Traduction en de « ATELIER COURTS METRAGES - Tablettes ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "atelier-courts-metrages-tablettes",
+ "segments": [
+  {
+   "fr": "ATELIER COURTS METRAGES - Tablettes",
+   "en": "SHORT FILM WORKSHOP - Tablets"
+  },
+  {
+   "fr": "Réunis en équipes, les participants auront l'occasion de réaliser ensemble un véritable petit film (court-métrage, publicité, film promotionnel) en fonction du thème qui leur sera proposé lors de cette activité. Cette animation se divise en 3 étapes distinctes : le storyboard, le tournage et le montage.",
+   "en": "In teams, participants make a real short film together — a short, an advert or a promotional film — on the theme they are given. The activity falls into three distinct stages: storyboard, shooting and editing."
+  },
+  {
+   "fr": "Après le briefing, les équipes écrivent le storyboard, qui est la base du travail. Dans cette partie, ils construisent l'histoire du film et définissent la manière dont les séquences seront filmées pour optimiser le temps de tournage et de montage. La durée de cette étape est d’entre 1h et 1h30.",
+   "en": "After the briefing, each team writes its storyboard, the foundation of everything that follows. This is where they build the story and decide how each sequence will be shot, to make the best use of the shooting and editing time. This stage lasts between 1h and 1h30."
+  },
+  {
+   "fr": "Une fois le scénario établi, les participants tournent leur film sur les espaces désirés, en extérieur ou en intérieur, en fonction des contraintes du lieu de l’événement et de leur scénario. La durée de cette étape est entre 1h00 et 2h00.",
+   "en": "With the script settled, teams shoot their film wherever they like, indoors or out, within what the venue and their own script allow. This stage lasts between 1h00 and 2h00."
+  },
+  {
+   "fr": "Les participants auront à leur disposition une tablette de dernière génération pour réaliser le tournage et également des accessoires de déguisement pour égayer, s'ils le souhaitent, leur mise en scène.",
+   "en": "Each team shoots on a latest-generation tablet, with a box of costumes and props to liven up the staging if they wish."
+  },
+  {
+   "fr": "Le montage consiste à assembler les séquences dans l'ordre souhaité pour créer le film final. Chaque groupe devra alors réaliser leur propre montage directement sur la tablette via un logiciel. Ils seront bien sûr accompagné par notre coach pour leur donner toutes les clés.",
+   "en": "Editing is where the sequences are assembled in the chosen order to make the finished film. Each group does its own edit on the tablet, in a dedicated app, with our coach on hand to show them everything they need."
+  },
+  {
+   "fr": "Après la fin de l'activité, les films seront transférés via une lien ou par disque dur (à fournir par vos soins) afin que vous puissiez réaliser une diffusion de votre côté ou bien les visionner à tout autre moment.",
+   "en": "Once the activity is over, the films are sent by download link or copied to a hard drive you provide, so you can screen them yourself or watch them whenever you like."
+  },
+  {
+   "fr": "Il est important de noter que les groupes sont encadrés par des professionnels de l’audiovisuel et du cinéma.",
+   "en": "Worth noting: the groups are led throughout by audiovisual and film professionals."
+  },
+  {
+   "fr": "Animation de la diffusion en mode “cérémonie des Oscars” par notre animateur",
+   "en": "Our host presents the screening as an “Oscars ceremony”"
+  },
+  {
+   "fr": "3h - 4h",
+   "en": "3h - 4h"
+  },
+  {
+   "fr": "Minimum de 3 groupe de 8 participants (+/-2)",
+   "en": "At least 3 groups of 8 participants (give or take 2)"
+  },
+  {
+   "fr": "Tablette, Trépieds, Micro, Casque",
+   "en": "Tablet, tripods, microphone, headphones"
+  },
+  {
+   "fr": "Capacité de l’animation minimum : 3 groupes de 7-8 personnes",
+   "en": "Minimum capacity: 3 groups of 7 to 8 people"
+  },
+  {
+   "fr": "1 ou plusieurs animateurs professionnel du cinéma en fonction de la taille du groupe",
+   "en": "One or more professional film hosts, depending on the size of the group"
+  }
+ ]
+}

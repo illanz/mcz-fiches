@@ -1,0 +1,66 @@
+{
+ "_doc": "Traduction en de « HOME STORY - Interview d’Equipe a distance ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "home-story",
+ "segments": [
+  {
+   "fr": "HOME STORY - Interview d’Equipe a distance",
+   "en": "HOME STORY - Remote Team Interview"
+  },
+  {
+   "fr": "Répondez à des questions thématiques pour vous rapprocher de vos collaborateurs !",
+   "en": "Answer a set of themed questions and get to know your colleagues better!"
+  },
+  {
+   "fr": "Le client choisit avec notre aide une liste de questions qui seront posées aux collaborateurs.",
+   "en": "With our help, you choose the list of questions to put to your teams."
+  },
+  {
+   "fr": "Les collaborateurs doivent répondre à la série de question en se filmant sous format selfie, et envoyer les vidéos à nos équipes.",
+   "en": "Each person answers the questions on camera, selfie style, and sends us the clips."
+  },
+  {
+   "fr": "Notre monteur vidéo professionnel se chargera de récupérer, trier, séquencer les vidéos reçues, pour créer un montage vidéo dynamique et original.",
+   "en": "Our professional editor gathers, sorts and sequences everything that comes in, and cuts it into one lively, original film."
+  },
+  {
+   "fr": "Ce montage vidéo regroupant tous les collaborateurs vous sera remis sous 10 à 15 jours ouvrés suite à la réception des vidéos.",
+   "en": "The finished film, bringing the whole team together, is delivered 10 to 15 working days after we receive the clips."
+  },
+  {
+   "fr": "Libre",
+   "en": "Flexible"
+  },
+  {
+   "fr": "250 participants max",
+   "en": "250 participants max"
+  },
+  {
+   "fr": "-",
+   "en": "—"
+  },
+  {
+   "fr": "Animation qui peut s’étaler dans le temps (1 jour comme 1 mois)",
+   "en": "The activity can run over any period, from a single day to a month"
+  },
+  {
+   "fr": "Nombre de participants maximal : 250 (possibilité d’augmenter ce chiffre si nécessaire)",
+   "en": "Maximum number of participants: 250 (this can be raised if needed)"
+  },
+  {
+   "fr": "Cahier des charges pour les prises de vidéo à respecter",
+   "en": "Filming guidelines to follow"
+  },
+  {
+   "fr": "1 monteur vidéo professionnel",
+   "en": "1 professional video editor"
+  },
+  {
+   "fr": "Des vidéos respectant le cahier des charges fourni (format, qualité, etc.)",
+   "en": "Clips that follow the guidelines provided (format, quality and so on)"
+  },
+  {
+   "fr": "Respecter les délais déterminés en amont",
+   "en": "Keeping to the deadlines agreed beforehand"
+  }
+ ]
+}

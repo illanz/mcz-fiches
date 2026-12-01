@@ -1,0 +1,74 @@
+{
+ "_doc": "Traduction en de « ZAPPING ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "zapping",
+ "segments": [
+  {
+   "fr": "ZAPPING",
+   "en": "ZAPPING"
+  },
+  {
+   "fr": "Un zapping de votre propre événement, pour un souvenir original !",
+   "en": "A TV-style highlights reel of your own event, for a keepsake out of the ordinary!"
+  },
+  {
+   "fr": "Un véritable studio fond vert est installé sur le lieux de votre événement (lumière, son, image) ainsi qu’une régie permettant de réaliser l’incrustation vidéo en temps réel.",
+   "en": "A full green-screen studio is set up at your venue — lighting, sound and camera — along with a control desk that keys the backgrounds in live."
+  },
+  {
+   "fr": "Les participants ont le choix entre différents formats d’émission TV : Météo, Horoscope, Chasse et pêche, Télé Achat, Journal Télévisé, Sport, Bourse, Cinéma, …",
+   "en": "Participants pick from a range of TV formats: weather, horoscope, hunting and fishing, teleshopping, the evening news, sport, the markets, film reviews and more."
+  },
+  {
+   "fr": "Equipés de quelques accessoires de circonstance et plongés dans l’univers de l’émission grâce à un fond vert ils se retrouvent dans la peau d’un présentateur de JT, d’un commentateur sportif, d’un animateur de télé achat …",
+   "en": "With a few fitting props and the green screen dropping them into the set, they find themselves in the shoes of a news anchor, a sports commentator or a teleshopping host."
+  },
+  {
+   "fr": "Leur prestation est retransmise sur un écran pour le plus grand plaisir des autres participants de l’événement ou de la soirée qui y assistent en direct.",
+   "en": "Their performance goes out live on a screen, to the delight of everyone else at the event."
+  },
+  {
+   "fr": "L’émission est enregistrée et un best-of est livré dans les jours qui suivent l’événement.",
+   "en": "The whole show is recorded, and a best-of is delivered in the days that follow."
+  },
+  {
+   "fr": "20m²",
+   "en": "20 m²"
+  },
+  {
+   "fr": "Studio Fond vert professionnel",
+   "en": "Professional green-screen studio"
+  },
+  {
+   "fr": "Matériel ce captation et de mixage vidéo : caméras, mixeur pour l’incrustation en live, micro, éclairages, sonorisation",
+   "en": "Recording and video mixing equipment: cameras, a mixer for live keying, microphone, lighting and sound system"
+  },
+  {
+   "fr": "Costumes et accessoires",
+   "en": "Costumes and props"
+  },
+  {
+   "fr": "Livraison de la vidéo sous 10 à 15 jours ouvrés après votre événement",
+   "en": "The video is delivered 10 to 15 working days after your event"
+  },
+  {
+   "fr": "Temps de montage : minimum 1h30 selon accessibilité",
+   "en": "Set-up time: 1 hour 30 minimum, depending on access"
+  },
+  {
+   "fr": "Temps de démontage : minimum 1h00 selon accessibilité",
+   "en": "Take-down time: 1 hour minimum, depending on access"
+  },
+  {
+   "fr": "Capacité de l’animation : 3-4 groupes par heure",
+   "en": "Capacity: 3 to 4 groups per hour"
+  },
+  {
+   "fr": "1 animateur coach comédien",
+   "en": "1 host, coach and actor"
+  },
+  {
+   "fr": "Espace minimum de 20m²",
+   "en": "A minimum of 20 m² of space"
+  }
+ ]
+}
