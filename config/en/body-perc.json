@@ -1,0 +1,50 @@
+{
+ "_doc": "Traduction en de « BODY PERC - Atelier Body Percussions ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "body-perc",
+ "segments": [
+  {
+   "fr": "BODY PERC - Atelier Body Percussions",
+   "en": "BODY PERC — Body Percussion Workshop"
+  },
+  {
+   "fr": "Faites de la musique, sans instrument, avec votre propre corps !",
+   "en": "Make music with no instrument at all — just your own body."
+  },
+  {
+   "fr": "Nos artistes feront un show d’initiation, pour introduire l’animation à vos participants.",
+   "en": "Our artists open with a short performance that introduces the session."
+  },
+  {
+   "fr": "Pour éviter toutes blessures, un échauffement sera proposé aux participants.",
+   "en": "A warm-up follows, to keep everyone free of strains."
+  },
+  {
+   "fr": "Les participants rentreront dans le vif du sujet, en découvrant les différentes actions du Body Perc: frapper des mains, échange d’onomatopée, phrase rythmiques; etc.",
+   "en": "Then straight to it: participants discover what body percussion is made of — clapping, trading vocal sounds, rhythmic phrases and more."
+  },
+  {
+   "fr": "Des groupes seront formés en fonction des parties du corps utilisées : mains, cuisses, poitrines, etc.",
+   "en": "Groups are formed around the parts of the body in play: hands, thighs, chest and so on."
+  },
+  {
+   "fr": "Pour clôturer l’animation, un grand final sera fait avec tous les participants.",
+   "en": "The session closes with a grand finale involving everyone."
+  },
+  {
+   "fr": "Durée de 15 à 20 min",
+   "en": "15 to 20 minutes"
+  },
+  {
+   "fr": "Sonorisation : enceinte, micro madonna pour l’intervenant(e)",
+   "en": "Sound: a speaker and a headset microphone for the artist"
+  },
+  {
+   "fr": "Capacité de l’animation : à partir de 8 participants / nombre de coachs en fonction du nombre de participants",
+   "en": "Capacity: from 8 participants, with the number of coaches set by the size of the group"
+  },
+  {
+   "fr": "1 artiste ou plusieurs artistes Body Perc selon le format de l’événement",
+   "en": "One or more body percussion artists, according to the format of the event"
+  }
+ ]
+}

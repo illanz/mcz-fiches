@@ -1,0 +1,78 @@
+{
+ "_doc": "Traduction en de « LIP DUB STUDIO ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "lip-dub-studio",
+ "segments": [
+  {
+   "fr": "LIP DUB STUDIO",
+   "en": "LIP DUB STUDIO"
+  },
+  {
+   "fr": "Laissez vos collaborateurs exprimer leur talent, le temps d’un playback face à nos caméras !",
+   "en": "Give your colleagues the floor, and the camera, for one lip-synced number."
+  },
+  {
+   "fr": "Pendant votre événement ou soirée, les participants (seuls ou en groupe) vont chanter en playback une chanson sur un fond vert, munis de différents accessoires.",
+   "en": "During your event, participants lip-sync a song in front of a green screen, alone or in groups, with an assortment of props to hand."
+  },
+  {
+   "fr": "Nos équipes s’occupent d’installer le matériel nécessaires pour la prise de vue, ainsi que le fond vert qui constituera le studio de l’animation.",
+   "en": "Our team installs the camera kit and the green screen that makes up the studio."
+  },
+  {
+   "fr": "2 choix s’offrent à vous : un fond fixe ou un fond avec une incrustation vidéo.",
+   "en": "You have two options: a still background, or one with video keyed in."
+  },
+  {
+   "fr": "Les participants prennent place devant le fond vert avec à leur disposition des accessoires (chapeaux, moustaches, mégaphone, ...) et chantent en playback sur la chanson choisie en amont.",
+   "en": "Participants take their place in front of the green screen, pick from the props — hats, moustaches, a megaphone and the rest — and lip-sync to the song chosen beforehand."
+  },
+  {
+   "fr": "Un clip vidéo dynamique, original et de qualité professionnelle sera enregistré et vous sera remis sous 10 à 15 jours ouvrés à partir de votre événement.",
+   "en": "The result is a lively, original, professionally finished music video, delivered within 10 to 15 working days of your event."
+  },
+  {
+   "fr": "20m²",
+   "en": "20 m²"
+  },
+  {
+   "fr": "Matériel professionnel (caméras, micros, lumières, fond vert, etc.)",
+   "en": "Professional equipment: cameras, microphones, lighting, green screen and the rest"
+  },
+  {
+   "fr": "Costumes et accessoires",
+   "en": "Costumes and props"
+  },
+  {
+   "fr": "Groupes de 4-5 personnes par passage",
+   "en": "Groups of four or five per turn"
+  },
+  {
+   "fr": "Temps de montage : minimum 1h00 selon accessibilité",
+   "en": "Set-up time: 1 hour minimum, depending on access"
+  },
+  {
+   "fr": "Temps de démontage : minimum 30min selon accessibilité",
+   "en": "Take-down time: 30 minutes minimum, depending on access"
+  },
+  {
+   "fr": "Capacité de l’animation : 3-4 groupes par heure",
+   "en": "Capacity: three to four groups an hour"
+  },
+  {
+   "fr": "1 technicien audiovisuel",
+   "en": "1 audiovisual technician"
+  },
+  {
+   "fr": "1 animateur coach comédien",
+   "en": "1 host, coach and actor"
+  },
+  {
+   "fr": "Espace minimum de 20m²",
+   "en": "A minimum of 20 m²"
+  },
+  {
+   "fr": "Choix des musiques désirées",
+   "en": "Your choice of music"
+  }
+ ]
+}

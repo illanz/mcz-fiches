@@ -47,6 +47,9 @@
   { "fr": "30min", "en": "30min" },
   { "fr": "45min", "en": "45min" },
 
+  { "fr": "Captation vidéo de l’animation", "en": "Video coverage of the activity" },
+  { "fr": "Animation bruyante", "en": "A noisy activity" },
+  { "fr": "Scène ou estrade", "en": "A stage or platform" },
   { "fr": "Option disponible", "en": "Available option" },
   { "fr": "Options disponibles", "en": "Available options" },
   { "fr": "Photos", "en": "Photos" },

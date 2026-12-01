@@ -1,0 +1,122 @@
+{
+ "_doc": "Traduction en de « TEAM HAKA - Haka d'Entreprise ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "team-haka",
+ "segments": [
+  {
+   "fr": "TEAM HAKA - Haka d'Entreprise",
+   "en": "TEAM HAKA — A Haka for Your Company"
+  },
+  {
+   "fr": "Boostez l’esprit d’équipe de vos participants avec cette initiation à la légendaire danse maori !",
+   "en": "Lift your team's spirit with an introduction to the legendary Māori dance."
+  },
+  {
+   "fr": "2 formats différents proposés : <b>Team-Building</b> et <b>Energizer</b>",
+   "en": "Two formats are available: <b>Team Building</b> and <b>Energizer</b>."
+  },
+  {
+   "fr": "Pour le format <b>Energizer</b>, l’effet de surprise sera total quand les coachs débarqueront devant vos participants, en reproduisant le fameux Haka des All Blacks.",
+   "en": "In the <b>Energizer</b> format the surprise is complete: the coaches burst in on your group performing the All Blacks' famous haka."
+  },
+  {
+   "fr": "Les coachs prendront en charge le groupe et présenteront le contenu de l’animation. Ils expliqueront les règles et les objectifs du défi, ainsi que les différentes étapes à suivre durant l’animation.",
+   "en": "The coaches then take charge of the group and set out what the session involves: the rules, the aim of the challenge and the stages to come."
+  },
+  {
+   "fr": "Viendra ensuite l’apprentissage du Haka traditionnel en un seul et même groupe, en s’appuyant sur un visuel pédagogique diffusé via un vidéoprojecteur ou un écran télé.",
+   "en": "Everyone then learns the traditional haka together as one group, helped by a teaching slide shown on a projector or a television screen."
+  },
+  {
+   "fr": "Une fois la chorégraphie et les paroles assimilées, les participants réaliseront le grand final !",
+   "en": "Once the moves and the words have sunk in, the group performs the grand finale."
+  },
+  {
+   "fr": "Pour le format <b>Team-Building,</b> d’une durée plus longue certaines étapes viennent s’ajouter avant le grand final :",
+   "en": "The longer <b>Team Building</b> format adds further stages before the finale:"
+  },
+  {
+   "fr": "Séparation du groupe en plusieurs sous groupes, encadrés par nos coaches",
+   "en": "The group is split into sub-groups, each led by one of our coaches"
+  },
+  {
+   "fr": "Apprentissage d’un Haka personnalisé, réécrit avec des paroles et mouvements en rapport avec l’entreprise",
+   "en": "They learn a haka of their own, rewritten with words and movements that speak to the company"
+  },
+  {
+   "fr": "Maquillage, tatoos, polos de rugby (en option) et répétitions",
+   "en": "Face paint, transfers, rugby shirts (optional) and rehearsals"
+  },
+  {
+   "fr": "Phase de battle entre les deux équipes",
+   "en": "A battle between the two teams"
+  },
+  {
+   "fr": "Polos sérigraphiés avec la chorégraphie dans le dos",
+   "en": "Screen-printed shirts with the choreography on the back"
+  },
+  {
+   "fr": "Energizer",
+   "en": "Energizer"
+  },
+  {
+   "fr": "Les animateurs sont dotés de la tenue officielle des All Blacks.",
+   "en": "The hosts wear the official All Blacks kit."
+  },
+  {
+   "fr": "Mise à disposition d’un slide pédagogique à diffuser sur grand écran.",
+   "en": "A teaching slide is provided, to be shown on a large screen."
+  },
+  {
+   "fr": "Capacité de l’animation : capacité illimité / coach présent en fonction du nombre de participants",
+   "en": "Capacity: unlimited, with the number of coaches set by the size of the group"
+  },
+  {
+   "fr": "Format <b>Energizer </b>:",
+   "en": "<b>Energizer</b> format:"
+  },
+  {
+   "fr": "2 animateurs de 8 à 119 personnes",
+   "en": "2 hosts for 8 to 119 people"
+  },
+  {
+   "fr": "3 animateurs de 120 à 199 personnes",
+   "en": "3 hosts for 120 to 199 people"
+  },
+  {
+   "fr": "4 animateurs de 200 à 239 personnes",
+   "en": "4 hosts for 200 to 239 people"
+  },
+  {
+   "fr": "Format <b>Team-Building</b> :",
+   "en": "<b>Team Building</b> format:"
+  },
+  {
+   "fr": "1 ou 2 animateur(s) de 8 à 79 personnes",
+   "en": "1 or 2 hosts for 8 to 79 people"
+  },
+  {
+   "fr": "3 animateurs de 80 à 119 personnes",
+   "en": "3 hosts for 80 to 119 people"
+  },
+  {
+   "fr": "4 animateurs de 120 à 159 personnes",
+   "en": "4 hosts for 120 to 159 people"
+  },
+  {
+   "fr": "5 animateurs  de 160 à 199 personnes",
+   "en": "5 hosts for 160 to 199 people"
+  },
+  {
+   "fr": "6 animateurs de 200 à 239 personnes",
+   "en": "6 hosts for 200 to 239 people"
+  },
+  {
+   "fr": "Un vidéoprojecteur ou un écran télé",
+   "en": "A video projector or a television screen"
+  },
+  {
+   "fr": "Une sonorisation avec micros casques (pour les grandes assemblées)",
+   "en": "A sound system with headset microphones, for large gatherings"
+  }
+ ]
+}

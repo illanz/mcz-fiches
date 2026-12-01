@@ -1,0 +1,102 @@
+{
+ "_doc": "Traduction en de « SAMBA BATUCADA ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "samba-batucada",
+ "segments": [
+  {
+   "fr": "SAMBA BATUCADA",
+   "en": "SAMBA BATUCADA"
+  },
+  {
+   "fr": "Importez le Carnaval de Rio sur votre événement",
+   "en": "Bring the Rio carnival to your event"
+  },
+  {
+   "fr": "Répartis en sections instrumentales animées par nos percussionnistes professionnels, les participants apprennent lors de ce team building les rythmes et breaks de la Samba. Tambourins, cloches, agogos ou encore surdos seront leurs outils de travail.",
+   "en": "Split into instrument sections, each led by one of our professional percussionists, participants learn the rhythms and breaks of samba. Tamborims, bells, agogôs and surdos are the tools of the trade."
+  },
+  {
+   "fr": "Après un échauffement corporel, les participants apprendront les bases d’un pattern musical et travailleront les départs et les arrêts pour obtenir un rythme irréprochable ainsi que quelques pas de danse.",
+   "en": "After a physical warm-up, they pick up the basics of a pattern and work on starting and stopping together until the rhythm is clean — with a few dance steps along the way."
+  },
+  {
+   "fr": "Les étapes :",
+   "en": "The stages:"
+  },
+  {
+   "fr": "Accueil du groupe par notre Chef d’Orchestre et nos coaches et présentation du Challenge Batucada.",
+   "en": "Our bandleader and coaches welcome the group and introduce the Batucada challenge."
+  },
+  {
+   "fr": "Echauffement corporel et acquisition du rythme par une série de petits exercices ludiques",
+   "en": "A physical warm-up and a set of short, playful exercises to get the rhythm into the body"
+  },
+  {
+   "fr": "Découverte des instruments, explications et choix par les participants à travers différentes sections instrumentales.",
+   "en": "The instruments are introduced and explained, and participants choose their section."
+  },
+  {
+   "fr": "Répétitions communes, mélange des sonorités et complémentarité des rythmes, montée en puissance du groupe de Samba.",
+   "en": "Rehearsing together: the sounds blend, the rhythms lock in, and the samba band builds."
+  },
+  {
+   "fr": "Apprentissage des différents « Breaks » et phases de solos des sections sous les encouragements des autres membres du groupe",
+   "en": "Learning the breaks and the section solos, cheered on by everyone else"
+  },
+  {
+   "fr": "Grand final, tous les participants s’engagent avec énergie dans une performance époustouflante remplie de belles énergies et d’émotions fortes !",
+   "en": "The grand finale: everyone throws themselves into a performance with real power and real feeling."
+  },
+  {
+   "fr": "Entre 8 et 600 pax",
+   "en": "8 to 600 people"
+  },
+  {
+   "fr": "Mise à disposition d’un instrument par participant parmi :",
+   "en": "An instrument provided for each participant, from:"
+  },
+  {
+   "fr": "Le surdo",
+   "en": "The surdo"
+  },
+  {
+   "fr": "Le contre-surdo",
+   "en": "The counter-surdo"
+  },
+  {
+   "fr": "Le tamborim",
+   "en": "The tamborim"
+  },
+  {
+   "fr": "L’agogo",
+   "en": "The agogô"
+  },
+  {
+   "fr": "Les claves",
+   "en": "The claves"
+  },
+  {
+   "fr": "Temps de montage : minimum 30min selon le nombre de participants",
+   "en": "Set-up time: 30 minutes minimum, depending on the number of participants"
+  },
+  {
+   "fr": "Capacité de l’animation : de 8 à 600 participants",
+   "en": "Capacity: 8 to 600 participants"
+  },
+  {
+   "fr": "1 chef d’orchestre musicien professionnel.",
+   "en": "1 bandleader, a professional musician."
+  },
+  {
+   "fr": "Co animateurs coaches musiciens en accompagnement à partir d’un certain nombre de participants",
+   "en": "Musician-coaches as co-hosts once the group passes a certain size"
+  },
+  {
+   "fr": "Une salle avec (si cela est possible) une estrade",
+   "en": "A room with a platform, if at all possible"
+  },
+  {
+   "fr": "En cas de groupe important ou de grande salle, prévoir une sonorisation<br />",
+   "en": "For a large group or a large room, a sound system should be provided<br />"
+  }
+ ]
+}

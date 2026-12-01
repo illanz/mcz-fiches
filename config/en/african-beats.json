@@ -1,0 +1,106 @@
+{
+ "_doc": "Traduction en de « AFRICAN BEATS ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "african-beats",
+ "segments": [
+  {
+   "fr": "AFRICAN BEATS",
+   "en": "AFRICAN BEATS"
+  },
+  {
+   "fr": "Animation djembé pour tous publics",
+   "en": "A djembe session for every kind of group"
+  },
+  {
+   "fr": "Lors de cette animation, les participants apprendront guidés par un coach musicien et son équipe,  à frapper le Djembé en rythme et à maitriser ses trois sons fondamentaux.",
+   "en": "Guided by a musician-coach and their team, participants learn to strike the djembe in time and to master its three fundamental sounds."
+  },
+  {
+   "fr": "Accompagné du chant, cette animation événementielle favorise la cohésion et l’unité de groupe autour de la musique et de ses vertus stimulantes.",
+   "en": "Singing comes with it, and the session draws the group together around music and the lift it gives."
+  },
+  {
+   "fr": "Apprenez la maîtrise du corps et des rythmes, l’écoute et la cohésion de groupe dans une atmosphère festive et sereine.",
+   "en": "Body control, rhythm, listening and group cohesion, in an atmosphere at once festive and calm."
+  },
+  {
+   "fr": "Etapes :",
+   "en": "The stages:"
+  },
+  {
+   "fr": "Show de nos artistes devants les participants + Présentation de l’animation à venir",
+   "en": "A performance by our artists, followed by an introduction to the session ahead"
+  },
+  {
+   "fr": "Echauffement, Warm-up corporel",
+   "en": "A physical warm-up"
+  },
+  {
+   "fr": "Apprentissage de l’animation",
+   "en": "Learning the piece"
+  },
+  {
+   "fr": "Formation de groupes selon les instruments",
+   "en": "Groups formed by instrument"
+  },
+  {
+   "fr": "Grand final tous ensemble",
+   "en": "A grand finale, everyone together"
+  },
+  {
+   "fr": "Thème africain et un thème afro-brésilien",
+   "en": "An African theme and an Afro-Brazilian theme"
+  },
+  {
+   "fr": "A partir de 30 min",
+   "en": "From 30 minutes"
+  },
+  {
+   "fr": "Minimum 8 pax",
+   "en": "8 people minimum"
+  },
+  {
+   "fr": "1m² / personne",
+   "en": "1 m² per person"
+  },
+  {
+   "fr": "Mise à disposition d'un instrument par participant",
+   "en": "An instrument provided for each participant"
+  },
+  {
+   "fr": "Différentes tailles d’instruments peuvent être mis à disposition",
+   "en": "Instruments can be provided in a range of sizes"
+  },
+  {
+   "fr": "Temps de montage : minimum 30min selon accessibilité",
+   "en": "Set-up time: 30 minutes minimum, depending on access"
+  },
+  {
+   "fr": "Temps de démontage : minimum 30min selon accessibilité",
+   "en": "Take-down time: 30 minutes minimum, depending on access"
+  },
+  {
+   "fr": "Capacité de l’animation : minimum 8 participants",
+   "en": "Capacity: 8 participants minimum"
+  },
+  {
+   "fr": "Mestre (Chef d'Orchestre) accompagné de plusieurs coaches musiciens confirmés en fonction du nombre de participants.",
+   "en": "A mestre (bandleader) with as many experienced musician-coaches as the size of the group calls for."
+  },
+  {
+   "fr": "Espace adapté au nombre de personnes (attention activité bruyante)",
+   "en": "A space suited to the number of people — note that this is a noisy activity"
+  },
+  {
+   "fr": "Assisses pour les participants",
+   "en": "Seating for the participants"
+  },
+  {
+   "fr": "Estrade ou scène pour l’animateur ou équipe d’animation",
+   "en": "A platform or stage for the host or the hosting team"
+  },
+  {
+   "fr": "Sonorisation et micro madonna pour l’animateur principal (peut être fourni par nos soins)",
+   "en": "A sound system and a headset microphone for the lead host — we can supply these"
+  }
+ ]
+}

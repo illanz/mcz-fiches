@@ -1,0 +1,62 @@
+{
+ "_doc": "Traduction en de « TAP TAP SYMPHONY ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "tap-tap-symphony",
+ "segments": [
+  {
+   "fr": "TAP TAP SYMPHONY",
+   "en": "TAP TAP SYMPHONY"
+  },
+  {
+   "fr": "Associez-vous avec vos collègues pour créer une symphonie unique !",
+   "en": "Join forces with your colleagues and build a symphony of your own."
+  },
+  {
+   "fr": "Après une intro en et un warm-up corporel, une prise en main des instruments et un éveil rythmique ludique (3 à 10 min, nous voici partis pour des phases de grooves collectifs, à entreprendre ensemble des unissons ou questions réponses musicaux (4 à 12 min).",
+   "en": "After an introduction and a physical warm-up, a first handling of the instruments and a playful rhythmic wake-up (3 to 10 minutes), the group moves into collective grooves — unisons and musical call-and-response, taken on together (4 to 12 minutes)."
+  },
+  {
+   "fr": "Le choix sera large pour les participants : alliance de chorégraphies, rythmes, mélodies, chants, etc.",
+   "en": "There is plenty to draw on: choreography, rhythms, melodies, singing and more, in whatever combination."
+  },
+  {
+   "fr": "Une fois bien à l’aise, les participants chorégraphient des rythmes joués sur un playback ou interprété par les musiciens présents sur scène (10 à 20 min).",
+   "en": "Once at ease, participants choreograph rhythms over a backing track or over the musicians playing live on stage (10 to 20 minutes)."
+  },
+  {
+   "fr": "Tous les participants interprètent leur hymne chorégraphié et rythmé par nos Taps Taps colorés, imprimés aux couleurs de l’entreprise (option)",
+   "en": "Everyone then performs their own anthem, choreographed and driven by our brightly coloured Tap Taps, which can be printed in your company colours (optional)."
+  },
+  {
+   "fr": "Personnalisation des Taps Taps (couleurs, ou motifs, logos)",
+   "en": "Branded Tap Taps: colours, patterns or logos"
+  },
+  {
+   "fr": "20 à 40 minutes",
+   "en": "20 to 40 minutes"
+  },
+  {
+   "fr": "Une paire de Tap Tap gonflable en plastique par participants",
+   "en": "A pair of inflatable plastic Tap Taps for each participant"
+  },
+  {
+   "fr": "Possibilité de choisir la couleur des Tap Tap ou de les personnaliser",
+   "en": "The colour of the Tap Taps can be chosen, or they can be branded"
+  },
+  {
+   "fr": "Capacité de l’animation : à partir de 8 participants",
+   "en": "Capacity: from 8 participants"
+  },
+  {
+   "fr": "1 animateur chorégraphe / percussionniste",
+   "en": "1 host, choreographer and percussionist"
+  },
+  {
+   "fr": "Estrade / scène si possible",
+   "en": "A platform or stage, if possible"
+  },
+  {
+   "fr": "Micro casque",
+   "en": "A headset microphone"
+  }
+ ]
+}

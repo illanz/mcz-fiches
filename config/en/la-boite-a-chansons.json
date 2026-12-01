@@ -1,0 +1,110 @@
+{
+ "_doc": "Traduction en de « LA BOITE A CHANSONS - Cabine Karaoke ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "la-boite-a-chansons",
+ "segments": [
+  {
+   "fr": "LA BOITE A CHANSONS - Cabine Karaoke",
+   "en": "THE SONG BOX — Karaoke Booth"
+  },
+  {
+   "fr": "Un karaoké géant, filmé dans une cabine insonorisée pour vous lâcher avec vos collègues !",
+   "en": "A giant karaoke, filmed in a soundproofed booth — let rip with your colleagues."
+  },
+  {
+   "fr": "Le client choisit avec notre aide une liste de chansons dans notre base de karaoké. 8 à 10 chansons maximum sont requises afin de permettre un montage vidéo qualitatif.",
+   "en": "With our help you pick a set of songs from our karaoke library. Eight to ten at most are needed to allow for a well-edited film."
+  },
+  {
+   "fr": "Les invités s’installent dans la cabine seuls ou à plusieurs (5 pers. maxi)",
+   "en": "Guests step into the booth alone or in groups of up to five."
+  },
+  {
+   "fr": "Assis face à un grand écran, les paroles apparaissent, la musique est diffusée et les participants poussent la chansonnette filmés par notre caméra.",
+   "en": "Seated in front of a large screen, they watch the lyrics come up, the music starts, and they sing their hearts out while our camera rolls."
+  },
+  {
+   "fr": "Accompagnés par un animateur radio dissimulé en régie, c’est parti pour un florilège de chansons dans une ambiance festive et ludique !",
+   "en": "With a radio-style host egging them on from the hidden control room, the songs come thick and fast in a thoroughly playful mood."
+  },
+  {
+   "fr": "L’ensemble des interventions des participants sont filmées pendant toute la durée de la prestation.",
+   "en": "Every participant's turn is filmed, from start to finish of the booking."
+  },
+  {
+   "fr": "A l’issue de l’événement, sous 10 à 15 jours ouvrés, nous livrons un film best-of dynamique et rythmé avec les meilleurs interventions des participants pour une vidéo souvenir mémorable.",
+   "en": "Within 10 to 15 working days of the event we deliver a fast-cut best-of film of the finest moments — a keepsake worth watching again."
+  },
+  {
+   "fr": "Personnalisation du fond intérieur",
+   "en": "A branded backdrop inside the booth"
+  },
+  {
+   "fr": "Personnalisation extérieure de la cabine (partielle ou totale)",
+   "en": "The outside of the booth branded, in part or in full"
+  },
+  {
+   "fr": "Montage du clip vidéo sur place (5h requises)",
+   "en": "The film edited on site (5 hours required)"
+  },
+  {
+   "fr": "12m²",
+   "en": "12 m²"
+  },
+  {
+   "fr": "Cabine insonorisée livrée dans deux flight cases (2,50m longueur x 0,70m de largeur x 1m de hauteur / poids max d’une flight case = 150kg)",
+   "en": "A soundproofed booth delivered in two flight cases (2.50 m long × 0.70 m wide × 1 m high; each case weighs up to 150 kg)"
+  },
+  {
+   "fr": "Dimensions de la cabine : 360cm de longueur, 180cm de largeur, 220cm de hauteur",
+   "en": "Booth dimensions: 360 cm long, 180 cm wide, 220 cm high"
+  },
+  {
+   "fr": "Caméra Full HD + Ecran plat pour transmission des chansons",
+   "en": "A full-HD camera and a flat screen to show the songs"
+  },
+  {
+   "fr": "Montage de la cabine en 2 à 3 heures par deux techniciens",
+   "en": "The booth is assembled in 2 to 3 hours by two technicians"
+  },
+  {
+   "fr": "Fond décor + éclairage LED",
+   "en": "A backdrop and LED lighting"
+  },
+  {
+   "fr": "Enceintes + micros mains pour les participants",
+   "en": "Speakers and hand-held microphones for the participants"
+  },
+  {
+   "fr": "<b>En option :</b> Possibilité<b> </b>d’habiller l’intérieur et l’extérieur de la cabine",
+   "en": "<b>Optional:</b> the inside and outside of the booth can be branded"
+  },
+  {
+   "fr": "Capacité de l’animation : groupe de 6 personnes maximum",
+   "en": "Capacity: groups of 6 people at most"
+  },
+  {
+   "fr": "1 technicien audiovisuel",
+   "en": "1 audiovisual technician"
+  },
+  {
+   "fr": "1 animateur comédien “voix”",
+   "en": "1 host and actor as the voice"
+  },
+  {
+   "fr": "Espace minimum de 5m x 3m au sol et 2,50m de hauteur sous plafond",
+   "en": "A minimum floor area of 5 m × 3 m, with 2.50 m of headroom"
+  },
+  {
+   "fr": "Un accès de plain pied (ou manutentionnaire supplémentaire requis)",
+   "en": "Step-free access, failing which an extra handler is required"
+  },
+  {
+   "fr": "8-10 chansons maximum pour permettre un montage vidéo qualitatif.",
+   "en": "Eight to ten songs at most, to allow for a well-edited film."
+  },
+  {
+   "fr": "Logo, phrase d’introduction et de conclusion pour le clip “best of”",
+   "en": "A logo and an opening and closing line for the best-of film"
+  }
+ ]
+}

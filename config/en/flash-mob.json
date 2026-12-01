@@ -1,0 +1,66 @@
+{
+ "_doc": "Traduction en de « FLASH MOB ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "flash-mob",
+ "segments": [
+  {
+   "fr": "FLASH MOB",
+   "en": "FLASH MOB"
+  },
+  {
+   "fr": "Créer une chorégraphie inédite au milieu d’un public avec tous vos collaborateurs",
+   "en": "Build a routine of your own and perform it, with the whole team, in the middle of a crowd"
+  },
+  {
+   "fr": "Dans un premier temps la chorégraphie est apprise par tous les participants dans un lieu prévu pour l’événement (locaux de l’entreprise, lieu événementiel, hôtel, etc)",
+   "en": "First everyone learns the routine in a space set aside for it: your own offices, an event venue, a hotel or similar."
+  },
+  {
+   "fr": "Une fois la chorégraphie maîtrisée par les participants, vous réaliserez une première prestation en guise de test devant un public restreint afin de vous habituer en douceur aux regards des spectateurs.",
+   "en": "Once the routine is secure, you give a first run-through in front of a small audience, as a gentle way of getting used to being watched."
+  },
+  {
+   "fr": "En effet le principe du Flash Mob est de réalisée une chorégraphie “surprise” dans un lieu public : Place, gare, centre commercial, etc. sous les yeux médusés ou amusés des passants. La prestation doit être réalisée très rapidement ainsi que la libération des lieux afin de ne créer aucun trouble à l’ordre public.",
+   "en": "The point of a flash mob, after all, is to spring a routine on a public place — a square, a station, a shopping centre — in front of passers-by who are either baffled or delighted. The performance, and the clearing of the space afterwards, both have to be quick, so that nothing is disturbed."
+  },
+  {
+   "fr": "Nos coachs resteront disséminés parmi vous pour réaliser la prestation à vos côtés et vous permettre de ne pas perdre le fil de la chorégraphie. Des enceintes portatives sur batterie seront installées afin que la musique puisse être entendue par les participants.",
+   "en": "Our coaches stay scattered among you, dancing alongside so that nobody loses the thread. Battery-powered portable speakers are set up so everyone can hear the music."
+  },
+  {
+   "fr": "Le team building FlashMob vous permet de vous désinhiber et de vous habituer à réaliser une prestation artistique devant un large public",
+   "en": "Flash Mob is a team building session about shedding inhibitions and getting used to performing in front of a large audience."
+  },
+  {
+   "fr": "à partir de 30px",
+   "en": "from 30 participants"
+  },
+  {
+   "fr": "Lieu public pour le final ou scène à prévoir (selon la direction artistique choisie)",
+   "en": "A public place for the finale, or a stage, depending on the artistic direction chosen"
+  },
+  {
+   "fr": "Capacité de l’animation : à partir de 30 personnes",
+   "en": "Capacity: from 30 people"
+  },
+  {
+   "fr": "1 Responsable d’animation Chorégraphe professionnel",
+   "en": "1 activity manager, a professional choreographer"
+  },
+  {
+   "fr": "Coachs et chorégraphes professionnels en fonction du nombre de personnes",
+   "en": "Professional coaches and choreographers according to the number of people"
+  },
+  {
+   "fr": "Grand espace pour le briefing et les répétitions",
+   "en": "A large space for the briefing and the rehearsals"
+  },
+  {
+   "fr": "Sonorisation du lieu si possible",
+   "en": "The venue's sound system, if there is one"
+  },
+  {
+   "fr": "Constitution des groupes au préalable si souhait de créer des sous-groupes",
+   "en": "Groups set in advance, if you want to work in sub-groups"
+  }
+ ]
+}
