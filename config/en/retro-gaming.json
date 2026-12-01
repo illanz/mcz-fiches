@@ -1,0 +1,86 @@
+{
+ "_doc": "Traduction en de « RETRO GAMING ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "retro-gaming",
+ "segments": [
+  {
+   "fr": "RETRO GAMING",
+   "en": "RETRO GAMING"
+  },
+  {
+   "fr": "Permettez à vos participants de replonger en enfance grâce à notre sélection de consoles rétro !",
+   "en": "Send your guests straight back to childhood with our line-up of retro consoles!"
+  },
+  {
+   "fr": "Nos équipes se chargent d’installer tout le matériel : écrans, consoles rétro, jeux dans l’espace convenu préalablement.",
+   "en": "Our team sets everything up in the agreed space: screens, retro consoles and games."
+  },
+  {
+   "fr": "Les consoles sont des originales d’époque ainsi que les manettes et les cartouches.",
+   "en": "The consoles are genuine period machines, as are the controllers and the cartridges."
+  },
+  {
+   "fr": "Pour assurer un confort de jeu optimal, les consoles sont reliées à un écran plasma permettant à tous de participer, ainsi que de pouvoir contempler le gameplay.",
+   "en": "Each console is hooked up to a plasma screen, so everyone can play and everyone can watch in comfort."
+  },
+  {
+   "fr": "Nos grandes sélections de jeux et de consoles sont accessibles à tous les joueurs, du débutant à l’expert.",
+   "en": "Our wide selection of games and consoles suits every player, from beginner to expert."
+  },
+  {
+   "fr": "Les participants peuvent jouer assis ou debout (assises à prévoir par vos soins)",
+   "en": "Guests can play sitting or standing — seating is for you to provide"
+  },
+  {
+   "fr": "Voici les consoles disponibles et une partie des jeux disponibles :",
+   "en": "Here are the consoles available, and some of the games:"
+  },
+  {
+   "fr": "<strong>Nintendo NES</strong> : Bart VS The Space Mutants, Donkey Kong Classics, Pac Man, Super Mario Bros Tetris, Ferrari Grand Prix Challenge, ect…",
+   "en": "<strong>Nintendo NES</strong>: Bart vs. The Space Mutants, Donkey Kong Classics, Pac-Man, Super Mario Bros, Tetris, Ferrari Grand Prix Challenge and more"
+  },
+  {
+   "fr": "<strong>SEGA Master System 1 et 2 : </strong>After Burner, Bomber Raid, Great Soccer, Global Defense, Great Golf, Impossible Mission, ect…",
+   "en": "<strong>SEGA Master System 1 and 2:</strong> After Burner, Bomber Raid, Great Soccer, Global Defense, Great Golf, Impossible Mission and more"
+  },
+  {
+   "fr": "<strong>SEGA Megadrive 1 et 2 : </strong>Fatal Fury, James Bond 007 The duel, Mortal Kombat, Street Fighter II Special Champion, The Terminator, ect…",
+   "en": "<strong>SEGA Mega Drive 1 and 2:</strong> Fatal Fury, James Bond 007: The Duel, Mortal Kombat, Street Fighter II Special Champion Edition, The Terminator and more"
+  },
+  {
+   "fr": "<strong>Super Nintendo : </strong>FIFA 96, GP1, Looney Toons, All Stars Super WrestleMania, Superstar Soccer, Fighter II Turbo Super Mario, ect…",
+   "en": "<strong>Super Nintendo:</strong> FIFA 96, GP-1, Looney Tunes, All Stars, Super WrestleMania, Superstar Soccer, Street Fighter II Turbo, Super Mario and more"
+  },
+  {
+   "fr": "<strong>Nintendo 64 :</strong> F1 World Grand Prix II FIFA 98, Goldeneye 007, Mario Kart 64, Mission : Impossible NBA Live 99, NHL BreakAway 98 Perfect Dark, ect…",
+   "en": "<strong>Nintendo 64:</strong> F1 World Grand Prix II, FIFA 98, GoldenEye 007, Mario Kart 64, Mission: Impossible, NBA Live 99, NHL Breakaway 98, Perfect Dark and more"
+  },
+  {
+   "fr": "Plusieurs consoles en simultanées au choix.",
+   "en": "Several consoles running at once, as you choose."
+  },
+  {
+   "fr": "6m² par console",
+   "en": "6 m² per console"
+  },
+  {
+   "fr": "Capacité de l’animation : 1 à 2 personnes par console",
+   "en": "Capacity: 1 to 2 people per console"
+  },
+  {
+   "fr": "1 animateur / logisticien spécialiste des jeux vidéos.",
+   "en": "1 host and logistics assistant, a video game specialist."
+  },
+  {
+   "fr": "Espace minimum de 6m² par console choisie",
+   "en": "A minimum of 6 m² per console chosen"
+  },
+  {
+   "fr": "Tables (en fonction du nombre de consoles sélectionnées)",
+   "en": "Tables, according to the number of consoles chosen"
+  },
+  {
+   "fr": "Assises (canapé / fauteuil de préférence pour plus de confort)",
+   "en": "Seating — sofas or armchairs are more comfortable"
+  }
+ ]
+}

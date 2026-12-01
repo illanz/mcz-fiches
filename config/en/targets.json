@@ -1,0 +1,90 @@
+{
+ "_doc": "Traduction en de « TARGETS ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "targets",
+ "segments": [
+  {
+   "fr": "TARGETS",
+   "en": "TARGETS"
+  },
+  {
+   "fr": "Plusieurs jeux interactifs et tactiles, pour animer vos événements d’entreprise !",
+   "en": "A set of interactive, touch-driven games to bring your company events to life!"
+  },
+  {
+   "fr": "Imaginez un environnement spatial intelligent qui comprend et réagit aux comportements et aux interactions des joueurs en temps réel !",
+   "en": "Picture a smart space that reads and reacts to what players do, in real time."
+  },
+  {
+   "fr": "Targets est un jeu en projection interactive qui transforme n’importe quel mur en une zone de jeu tactile . Il utilise un système révolutionnaire constitué d’un capteur laser haute précision et de ballons en mousse ou tout autre projectile.",
+   "en": "Targets is an interactive projection game that turns any wall into a touch-sensitive playing area. It runs on a high-precision laser sensor, played with foam balls or any other soft projectile."
+  },
+  {
+   "fr": "Imaginez des projections d'éléments interactifs sur un des murs du lieu de votre événement pour une immersion totale des participants dans une expérience unique !",
+   "en": "Interactive elements are projected onto one of the walls at your venue, drawing participants fully into the experience."
+  },
+  {
+   "fr": "Vous aurez le choix parmi plusieurs jeux disponibles  :",
+   "en": "Several games are available to choose from:"
+  },
+  {
+   "fr": "Memory : à 2 ou 4 joueurs, travaillez la concentration et la mémoire pour retrouver les mêmes pièces !",
+   "en": "Memory: with 2 or 4 players, put your focus and recall to work matching up the pairs."
+  },
+  {
+   "fr": "Puzzle : à 2 ou 4 joueurs, vous devrez reconstituer votre puzzle avant l’équipe adverse !",
+   "en": "Puzzle: with 2 or 4 players, piece your picture together before the other team does."
+  },
+  {
+   "fr": "Pêche aux canards : à 1 ou 2 joueurs, il faut attraper les bons canards pour faire un maximum de points !",
+   "en": "Hook a Duck: with 1 or 2 players, catch the right ducks to rack up the points."
+  },
+  {
+   "fr": "Football : à 1 ou 2 joueurs, défier la ou le gardien en marquant un maximum de but en un temps défini !",
+   "en": "Football: with 1 or 2 players, take on the keeper and score as many goals as you can against the clock."
+  },
+  {
+   "fr": "Face au mur, défiez votre adversaire et visez chacun les cibles interactives en mouvement avec votre ballon. Chaque cible touchée se réagit sous vos yeux avec des effets sonores en temps réel et vous permet d'accumuler des points. Rapidité et précision vous seront nécessaires pour vivre pleinement l'expérience.",
+   "en": "Facing the wall, you and your opponent each aim your ball at the moving interactive targets. Every hit reacts in front of you with live sound effects and adds to your score. Speed and accuracy are what the game asks of you."
+  },
+  {
+   "fr": "Il est possible de personnaliser l'animation pour votre événement (Bandeau d'introduction, image de fond et cibles interactives) aux couleurs de votre manifestation (Logo, packaging, photo...",
+   "en": "The activity can be branded for your event — opening banner, background image and interactive targets — in your own colours (logo, packaging, photos and so on)."
+  },
+  {
+   "fr": "Le nom et score des joueurs est saisi par notre animateur sur une tablette tactile et permet d’afficher un tableau des meilleurs joueurs.",
+   "en": "Our host enters each player's name and score on a tablet, which feeds a leaderboard of the best players."
+  },
+  {
+   "fr": "Personnalisation des éléments de jeu",
+   "en": "Branded game elements"
+  },
+  {
+   "fr": "30m²",
+   "en": "30 m²"
+  },
+  {
+   "fr": "Salle sombre sans fenêtres (luminosité contrôlable)",
+   "en": "A dark room without windows, where the light level can be controlled"
+  },
+  {
+   "fr": "Capacité de l’animation : 2 personnes maximum par passage",
+   "en": "Capacity: 2 people per turn at most"
+  },
+  {
+   "fr": "1 animateur / technicien logistique",
+   "en": "1 host and logistics technician"
+  },
+  {
+   "fr": "Espace minimum de 30m²",
+   "en": "A minimum of 30 m²"
+  },
+  {
+   "fr": "Surface plane et rigide d'une dimension de 6m x 3m",
+   "en": "A flat, solid surface measuring 6 m × 3 m"
+  },
+  {
+   "fr": "Recul de 5m",
+   "en": "5 m of clearance behind the players"
+  }
+ ]
+}

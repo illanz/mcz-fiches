@@ -1,0 +1,46 @@
+{
+ "_doc": "Traduction en de « ROBOTS BOXE ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "robots-boxe",
+ "segments": [
+  {
+   "fr": "ROBOTS BOXE",
+   "en": "BOXING ROBOTS"
+  },
+  {
+   "fr": "Contrôlez des robots durant un combat de boxe !",
+   "en": "Take control of a robot and fight it out in the ring!"
+  },
+  {
+   "fr": "Après une rapide initiation par notre animateur/arbitre, le coup d'envoi est donné et le combat peut commencer !",
+   "en": "After a quick introduction from our host and referee, the bell goes and the fight is on."
+  },
+  {
+   "fr": "Les 2 joueurs s'affrontent sur un véritable ring et tentent de terrasser leur adversaire.",
+   "en": "Two players face each other in a real ring, each trying to floor the other."
+  },
+  {
+   "fr": "Les participants pourront contrôler les robots, capables de se déplacer en avant, en arrière, latéralement, de pivoter et de porter des coups avec leurs bras et leurs jambes.",
+   "en": "Players steer robots that move forwards, backwards and sideways, pivot on the spot, and strike with both arms and legs."
+  },
+  {
+   "fr": "10m² pour le terrain<br>1,5m² pour la technique",
+   "en": "10 m² for the ring<br>1.5 m² for the technical set-up"
+  },
+  {
+   "fr": "Surface requise : 5m x 5m",
+   "en": "Space required: 5 m × 5 m"
+  },
+  {
+   "fr": "2 robots boxeurs",
+   "en": "2 boxing robots"
+  },
+  {
+   "fr": "Capacité de l’animation : 2 personnes simultané / 3 à 20 minutes de passage en fonction de la densité des participants",
+   "en": "Capacity: 2 people at a time, 3 to 20 minutes per turn depending on how many are waiting"
+  },
+  {
+   "fr": "Espace minimum de 10m² pour le terrain",
+   "en": "A minimum of 10 m² for the ring"
+  }
+ ]
+}

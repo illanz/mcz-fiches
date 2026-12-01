@@ -1,0 +1,78 @@
+{
+ "_doc": "Traduction en de « RÉALITÉ VIRTUELLE ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "realite-virtuelle",
+ "segments": [
+  {
+   "fr": "RÉALITÉ VIRTUELLE",
+   "en": "VIRTUAL REALITY"
+  },
+  {
+   "fr": "Une simulation de la réalité le temps de votre événement !",
+   "en": "A slice of simulated reality for the length of your event!"
+  },
+  {
+   "fr": "Les participants auront la possibilité de découvrir la réalité virtuelle, par le biais de différentes simulations proposées telles que la planche dans la vide en haut d’un building, le tennis digital ou encore la balade dans une ville en jet-pack.",
+   "en": "Participants discover virtual reality through a choice of simulations: the plank over the void at the top of a skyscraper, digital tennis, or a jet-pack flight through a city."
+  },
+  {
+   "fr": "Un stand est installé sur le lieu de votre événement, mettant à disposition deux manettes, un casque de réalité virtuelle.",
+   "en": "A stand is set up at your venue with a virtual reality headset and two controllers."
+  },
+  {
+   "fr": "Vos invités enfilent le casque, se saisissent des deux manettes vibrantes sans fil et se laissent immerger dans des jeux avec un suivi de mouvement précis et un contrôle des gestes naturels.",
+   "en": "Guests put on the headset, take the two wireless haptic controllers and sink into games with precise motion tracking and natural gesture control."
+  },
+  {
+   "fr": "Les jeux en réalité virtuelle seront ceux que vous aurez sélectionnés !",
+   "en": "The VR games are the ones you choose."
+  },
+  {
+   "fr": "Un écran de retour (ordinateur portable) propose aux spectateurs de suivre les parties en temps réel.",
+   "en": "A spectator screen on a laptop lets everyone else follow the game live."
+  },
+  {
+   "fr": "Possibilité d’avoir plusieurs installations simultanément.",
+   "en": "Several set-ups can run at the same time."
+  },
+  {
+   "fr": "Retransmission du jeu sur grand écran à destination des invités",
+   "en": "The game shown on a big screen for your guests"
+  },
+  {
+   "fr": "20m²",
+   "en": "20 m²"
+  },
+  {
+   "fr": "Espace dédié pour l’animation obligatoire",
+   "en": "A dedicated space for the activity is required"
+  },
+  {
+   "fr": "Si possible, dans un endroit sans jeux de lumières (lasers, projecteurs, etc.)",
+   "en": "If possible, away from lighting effects such as lasers and moving heads"
+  },
+  {
+   "fr": "1 casque de réalité virtuelle filaire",
+   "en": "1 tethered virtual reality headset"
+  },
+  {
+   "fr": "2 manettes sans fils",
+   "en": "2 wireless controllers"
+  },
+  {
+   "fr": "2 capteurs infrarouge",
+   "en": "2 infrared sensors"
+  },
+  {
+   "fr": "1 ordinateur régie",
+   "en": "1 control computer"
+  },
+  {
+   "fr": "Capacité de l’animation : 1 personne par casque / 2 à 5 min de passage",
+   "en": "Capacity: 1 person per headset, 2 to 5 minutes per turn"
+  },
+  {
+   "fr": "Espace minimum de 20m² par installation",
+   "en": "A minimum of 20 m² per set-up"
+  }
+ ]
+}

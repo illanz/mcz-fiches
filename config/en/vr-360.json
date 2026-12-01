@@ -1,0 +1,78 @@
+{
+ "_doc": "Traduction en de « VR 360° ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "vr-360",
+ "segments": [
+  {
+   "fr": "VR 360°",
+   "en": "VR 360°"
+  },
+  {
+   "fr": "Vivez des sensations fortes depuis votre chaise de bureau",
+   "en": "A shot of adrenaline without leaving your office chair"
+  },
+  {
+   "fr": "Le client aura à sa disposition un choix de plusieurs expériences immersives :",
+   "en": "You choose from a range of immersive experiences:"
+  },
+  {
+   "fr": "Drift",
+   "en": "Drift"
+  },
+  {
+   "fr": "Freeride",
+   "en": "Freeride"
+  },
+  {
+   "fr": "Motocross",
+   "en": "Motocross"
+  },
+  {
+   "fr": "Motorbike",
+   "en": "Motorbike"
+  },
+  {
+   "fr": "Avion",
+   "en": "Flight"
+  },
+  {
+   "fr": "Rallye",
+   "en": "Rally"
+  },
+  {
+   "fr": "Snowboard",
+   "en": "Snowboard"
+  },
+  {
+   "fr": "Avec l’aide de l’animateur, les participants placeront un masque VR sur leur yeux et un casque audio sur leurs oreilles, afin de pouvoir vivre cette expérience.",
+   "en": "With the host's help, each participant puts on a VR headset and a pair of headphones, and the experience begins."
+  },
+  {
+   "fr": "Pas besoin de bouger dans l’espace, il suffira aux participants de tourner la tête, de regarder autour d’eux le tout assis sur une chaise tournante.",
+   "en": "There is no need to move around: seated on a swivel chair, participants simply turn their head and look about them."
+  },
+  {
+   "fr": "10m²",
+   "en": "10 m²"
+  },
+  {
+   "fr": "Masques VR à disposition pour les participants",
+   "en": "VR headsets provided for the participants"
+  },
+  {
+   "fr": "Capacité de l’animation : 4 personnes en simultané / 2 à 5 minutes par passage",
+   "en": "Capacity: 4 people at a time, 2 to 5 minutes per turn"
+  },
+  {
+   "fr": "1 animateur pour accompagner l’expérience",
+   "en": "1 host to guide the experience"
+  },
+  {
+   "fr": "Espace minimum de 10m²",
+   "en": "A minimum of 10 m²"
+  },
+  {
+   "fr": "Chaises ou tabourets tournants",
+   "en": "Swivel chairs or stools"
+  }
+ ]
+}

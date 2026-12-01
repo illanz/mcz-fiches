@@ -1,0 +1,54 @@
+{
+ "_doc": "Traduction en de « ROBOTS FOOT ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "robots-foot",
+ "segments": [
+  {
+   "fr": "ROBOTS FOOT",
+   "en": "FOOTBALL ROBOTS"
+  },
+  {
+   "fr": "Contrôlez des robots durant un match de football !",
+   "en": "Take control of a robot and play a football match!"
+  },
+  {
+   "fr": "Après une rapide initiation par notre animateur/arbitre, le coup d'envoi est donné et le match peut commencer !",
+   "en": "After a quick introduction from our host and referee, the whistle goes and the match is on."
+  },
+  {
+   "fr": "Les 2 équipes de 2 joueurs s'affrontent sur un véritable terrain de jeu et tentent de marquer face à l'équipe adverse.",
+   "en": "Two teams of two face each other on a real pitch, each trying to score against the other."
+  },
+  {
+   "fr": "Les participants pourront contrôler les robots, capables de se déplacer en avant, en arrière, latéralement, de pivoter et de shooter dans le ballon.",
+   "en": "Players steer robots that move forwards, backwards and sideways, pivot on the spot, and strike the ball."
+  },
+  {
+   "fr": "Personnalisation du terrain",
+   "en": "A branded pitch"
+  },
+  {
+   "fr": "25m² pour le terrain<br>1,5m² pour la technique",
+   "en": "25 m² for the pitch<br>1.5 m² for the technical set-up"
+  },
+  {
+   "fr": "Surface du terrain de jeu : 3m de longueur x 1,80m de largeur",
+   "en": "Pitch size: 3 m long × 1.80 m wide"
+  },
+  {
+   "fr": "Surface requise : 7m de longueur x 6m de largeur",
+   "en": "Space required: 7 m long × 6 m wide"
+  },
+  {
+   "fr": "4 robots footballeurs",
+   "en": "4 footballing robots"
+  },
+  {
+   "fr": "Capacité de l’animation : 4 personnes en simultané / 3 à 30 minutes de passage en fonction de la densité des participants",
+   "en": "Capacity: 4 people at a time, 3 to 30 minutes per turn depending on how many are waiting"
+  },
+  {
+   "fr": "Espace minimum de 25m² pour le terrain",
+   "en": "A minimum of 25 m² for the pitch"
+  }
+ ]
+}

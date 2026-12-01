@@ -1,0 +1,50 @@
+{
+ "_doc": "Traduction en de « TEAM RACE - Course Digitale ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "team-race",
+ "segments": [
+  {
+   "fr": "TEAM RACE - Course Digitale",
+   "en": "TEAM RACE — Digital Race"
+  },
+  {
+   "fr": "Coopérez entre collaborateurs pour franchir la ligne d’arrivée en premiers !",
+   "en": "Pull together with your colleagues and cross the finish line first!"
+  },
+  {
+   "fr": "Cette animation est possible avec des sessions de 5-10 minutes pour briser la glace entre vos collaborateurs. Deux équipes sont constituées pour s’affronter dans un <b>défi digital particulièrement dynamisant. </b>Participez à cette <b>course coopérative en temps réel</b> et faites gagner votre équipe,",
+   "en": "The activity works in 5 to 10 minute sessions, enough to break the ice between colleagues. Two teams are formed and face each other in a <b>fast, high-energy digital challenge.</b> Join this <b>real-time co-operative race</b> and carry your team to victory."
+  },
+  {
+   "fr": "Le principe est simple, grâce à un algorithme de contrôle, c’est l’effort combiné des participants qui fait avancer le véhicule vers la ligne d’arrivée !",
+   "en": "The principle is simple: a control algorithm turns the players' combined effort into forward motion, and that is what carries the vehicle to the finish line."
+  },
+  {
+   "fr": "L’interface du jeu sur le grand écran et le smartphone des participants est <b>personnalisée avec le logo de l’entreprise</b>.",
+   "en": "The game interface, on the big screen and on each player's phone, is <b>branded with your company logo</b>."
+  },
+  {
+   "fr": "A l’aide de votre smartphone vous vous connectez simplement à une web app et rejoignez l’une des deux équipes.",
+   "en": "You connect to a web app from your phone and join one of the two teams."
+  },
+  {
+   "fr": "Vous contrôlez le véhicule de votre équipe en utilisant le joypad qui s’affiche sur votre smartphone et suivez le déplacement du véhicule de votre équipe en temps réel sur l’écran de votre événement.",
+   "en": "You drive your team's vehicle with the joypad on your phone screen and follow its progress live on the screen at your event."
+  },
+  {
+   "fr": "Après un tour de chauffe, la course est lancée. La technologie Team Connect permet au véhicule de se déplacer grâce à la coopération de tous les joueurs. La progression du véhicule se fait en fonction de l’effort combiné de tous les utilisateurs. C’est la performance commune du groupe qui leur permettra de remporter la victoire !",
+   "en": "After a warm-up lap, the race begins. Team Connect technology moves the vehicle on the co-operation of every player: it advances on their combined effort, so only the group's collective performance will win the race."
+  },
+  {
+   "fr": "Franchissez les premiers la ligne d’arrivée et retrouvez le classement des meilleurs joueurs sur le leaderboard final.",
+   "en": "Cross the line first, then see where everyone placed on the final leaderboard."
+  },
+  {
+   "fr": "Personnalisation du jeu avec des éléments propres à l’entreprise (véhicules, produits, objets, etc).",
+   "en": "The game branded with elements of your own (vehicles, products, objects and so on)."
+  },
+  {
+   "fr": "Fait l’objet d’un développement spécifique, nous consulter",
+   "en": "This requires bespoke development — please ask us"
+  }
+ ]
+}
