@@ -1,0 +1,86 @@
+{
+ "_doc": "Traduction en de « BLINDSTORMING ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "blindstorming",
+ "segments": [
+  {
+   "fr": "BLINDSTORMING",
+   "en": "BLINDSTORMING"
+  },
+  {
+   "fr": "L’obscurité va vous permettre de délier les langues !",
+   "en": "In the dark, people say what they really think."
+  },
+  {
+   "fr": "L’animation commencera par la répartition des participants en groupes de 8 à 15 personnes maximum encadrées par notre coach en mélangeant les profils : experts, candides, commerciaux, créatifs …",
+   "en": "The session opens with participants split into groups of 8 to 15 at most, each led by our coach and deliberately mixed: specialists, newcomers, sales people, creatives and so on."
+  },
+  {
+   "fr": "Notre animateur se chargera du briefing de l’animation : réflexion collective organisée sur le modèle de l’association d’idées dans le but de stimuler l’imagination et de donner naissance à de nouvelles idées.",
+   "en": "Our host then runs the briefing: a structured group session built on free association, meant to stir the imagination and bring new ideas to the surface."
+  },
+  {
+   "fr": "Sans oublier la particularité du Blindstorming : <b>bandage des yeux, voix modifiée par une machine, annonce du thème abordé</b>. Dans de telles conditions de réalisation, les langues se délient et les idées fusent.",
+   "en": "And then the twist that makes Blindstorming what it is: <b>blindfolds on, voices altered by a machine, and the theme announced</b>. Under those conditions, inhibitions drop and ideas come thick and fast."
+  },
+  {
+   "fr": "Les idées des participants sont données de manière synthétique sans détail opérationnel. Le coach note toutes les idées proposées par le groupe sur le paperboard afin de pouvoir garder une trace écrite de ce qui se dit.",
+   "en": "Ideas are put forward in brief, without working detail. The coach writes every one of them on the flip chart so that nothing said is lost."
+  },
+  {
+   "fr": "Pour le débriefing, le coach numérote toutes les idées émises par le groupe. Chaque idée est soumise aux participants qui l’évalue alors selon les critères suivants : Originalité - Réponse aux objectifs - Réponse à la problématique - Adéquation avec les valeurs de la marque, de l’entreprise, de la communication - Facilité de mise en œuvre.",
+   "en": "For the debrief, the coach numbers every idea the group produced. Each is put back to the participants, who score it on originality, fit with the objectives, fit with the question asked, consistency with the values of the brand, the company and its communication, and ease of implementation."
+  },
+  {
+   "fr": "À l’issue du Blindstorming, le coach transcrit les idées émises et leur évaluation sous forme de fiches idées. Ces fiches sont transmises à l’entreprise par la suite pour exploiter potentiellement le travail réalisé.",
+   "en": "Afterwards, the coach writes up the ideas and their scores as idea sheets, which are sent on to the company so the work can be taken further."
+  },
+  {
+   "fr": "Team Buildng",
+   "en": "Team building"
+  },
+  {
+   "fr": "Sessions de 20min",
+   "en": "20-minute sessions"
+  },
+  {
+   "fr": "Matériel :",
+   "en": "Equipment:"
+  },
+  {
+   "fr": "Bandeaux opaque (ou salle plongée dans le noir)",
+   "en": "Blackout blindfolds, or a room put into darkness"
+  },
+  {
+   "fr": "Modificateur de voix",
+   "en": "A voice changer"
+  },
+  {
+   "fr": "Micros",
+   "en": "Microphones"
+  },
+  {
+   "fr": "Paperboard",
+   "en": "A flip chart"
+  },
+  {
+   "fr": "Post-it",
+   "en": "Sticky notes"
+  },
+  {
+   "fr": "Feutres",
+   "en": "Marker pens"
+  },
+  {
+   "fr": "Capacité de l’animation : groupe de 15 personnes maximum pour des sessions de 20min environ",
+   "en": "Capacity: groups of 15 people at most, in sessions of about 20 minutes"
+  },
+  {
+   "fr": "1 coach blindstorming",
+   "en": "1 Blindstorming coach"
+  },
+  {
+   "fr": "Une salle en disposition salle de réunion",
+   "en": "A room laid out as a meeting room"
+  }
+ ]
+}

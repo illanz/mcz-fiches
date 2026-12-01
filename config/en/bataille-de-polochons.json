@@ -1,0 +1,66 @@
+{
+ "_doc": "Traduction en de « BATAILLE DE POLOCHONS ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "bataille-de-polochons",
+ "segments": [
+  {
+   "fr": "BATAILLE DE POLOCHONS",
+   "en": "PILLOW FIGHT"
+  },
+  {
+   "fr": "Pillow fight !",
+   "en": "Pillow fight!"
+  },
+  {
+   "fr": "Nous installons sur le lieu de votre événement une zone de jeu délimitée et protégée ou un véritable ring de 5x5m.",
+   "en": "We set up a marked-out, padded playing area at your venue, or a proper 5 × 5 m ring."
+  },
+  {
+   "fr": "Protégés par des casques, les participants se lâchent littéralement, dans une ambiance survoltée, encadrés par un animateur non moins dynamique.",
+   "en": "Helmets on, participants let rip in a thoroughly charged atmosphere, kept in order by a host with energy to match."
+  },
+  {
+   "fr": "Tout au long de la soirée, les rotations s’enchaînent avec la possibilité d’organiser des tournois, éliminatoires et autres affrontements entre les participants dans une ambiance bonne enfant.",
+   "en": "Turns follow one another all evening, and the format lends itself to tournaments, knock-out rounds and other good-natured contests."
+  },
+  {
+   "fr": "Mise en place d’un ring de 5x5m",
+   "en": "A 5 × 5 m ring set up"
+  },
+  {
+   "fr": "captation vidéo de l’animation",
+   "en": "Video coverage of the activity"
+  },
+  {
+   "fr": "25m²",
+   "en": "25 m²"
+  },
+  {
+   "fr": "Installation d’un tapis de sol adapté",
+   "en": "A suitable floor mat laid down"
+  },
+  {
+   "fr": "Coussin, polochons, traversins de différentes tailles",
+   "en": "Cushions, pillows and bolsters in a range of sizes"
+  },
+  {
+   "fr": "Casques de protection pour les participants",
+   "en": "Protective helmets for the participants"
+  },
+  {
+   "fr": "Capacité de l’animation : duel de 4 personnes pendant 90 secondes",
+   "en": "Capacity: bouts of 4 people lasting 90 seconds"
+  },
+  {
+   "fr": "1 animateur arbitre",
+   "en": "1 host and referee"
+  },
+  {
+   "fr": "1 assistant de production",
+   "en": "1 production assistant"
+  },
+  {
+   "fr": "Espace au sol pour accueillir l’animation",
+   "en": "Floor space for the activity"
+  }
+ ]
+}

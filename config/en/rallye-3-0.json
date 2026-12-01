@@ -1,0 +1,70 @@
+{
+ "_doc": "Traduction en de « RALLYE 3.0 ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "rallye-3-0",
+ "segments": [
+  {
+   "fr": "RALLYE 3.0",
+   "en": "RALLY 3.0"
+  },
+  {
+   "fr": "Visitez le monde sans bouger de chez vous !",
+   "en": "See the world without leaving home!"
+  },
+  {
+   "fr": "Jouez à distance avec notre application MobExplore (disponible sur Google Play et App Store) et rejoignez l'activité via une plateforme de visioconférence que nous vous enverrons avant l'événement. Notre animateur vous guidera pour vous connecter et animer l'événement.",
+   "en": "Play remotely with our MobExplore app, available on Google Play and the App Store, and join the activity through the video platform we send you beforehand. Our host walks everyone through connecting and then leads the session."
+  },
+  {
+   "fr": "Organisés en équipes de 4 à 5 joueurs, les participants vivent des expériences inédites et innovantes sur une durée d’1h30 d’activité.",
+   "en": "In teams of four or five, participants spend an hour and a half on a run of fresh, inventive challenges."
+  },
+  {
+   "fr": "Nous proposons 2 types d’étapes :",
+   "en": "There are two kinds of stage:"
+  },
+  {
+   "fr": "Les étapes de photo",
+   "en": "Photo stages"
+  },
+  {
+   "fr": "Les étapes de question",
+   "en": "Question stages"
+  },
+  {
+   "fr": "Une fois les participants connectés à la visioconférence. Un animateur leur fait un rapide briefing sur l’utilisation de l’application et les étapes à venir.",
+   "en": "Once everyone has joined the call, a host gives a quick briefing on how to use the app and what the stages involve."
+  },
+  {
+   "fr": "Lorsque le jeu a débuté, les participants sont envoyés dans des salles de réunions propres à leur groupe.",
+   "en": "When the game starts, each group is sent to its own breakout room."
+  },
+  {
+   "fr": "Les équipes font un périple pour gagner des points en réussissant les étapes. A la fin, les participants sont rapatriés dans la salle principal et l'animateur annonce les résultats.",
+   "en": "The teams set off on their journey, scoring points as they clear the stages. At the end everyone comes back to the main room and the host announces the results."
+  },
+  {
+   "fr": "Création d’un parcours sur mesure",
+   "en": "A bespoke route created for you"
+  },
+  {
+   "fr": "Notre parcours proposé :",
+   "en": "The route we offer:"
+  },
+  {
+   "fr": "Le Tour du Monde en 50 Etapes",
+   "en": "Around the World in 50 Stages"
+  },
+  {
+   "fr": "Capacité de l’animation : Minimum 10 participants",
+   "en": "Capacity: 10 participants minimum"
+  },
+  {
+   "fr": "1 animateur pour 5 équipes",
+   "en": "1 host for every 5 teams"
+  },
+  {
+   "fr": "<b>[Facultatif]</b> : 5 questions personnalisées",
+   "en": "<b>[Optional]</b>: 5 questions of your own"
+  }
+ ]
+}

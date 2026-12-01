@@ -1,0 +1,74 @@
+{
+ "_doc": "Traduction en de « OFFICE BATTLEFIELD ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "office-battlefield",
+ "segments": [
+  {
+   "fr": "OFFICE BATTLEFIELD",
+   "en": "OFFICE BATTLEFIELD"
+  },
+  {
+   "fr": "À vos armes, soldat !",
+   "en": "To arms, soldier!"
+  },
+  {
+   "fr": "Nous installerons l’animation dans vos locaux, formerons les équipes, leur fournirons les équipements de protection et les fusils NERF.",
+   "en": "We set the activity up in your offices, put the teams together and hand out the protective gear and the NERF blasters."
+  },
+  {
+   "fr": "Notre animateur expliquera ensuite à travers un bref briefing de l’animation, ses aspects techniques et le mode de jeu sélectionné.",
+   "en": "Our host then gives a short briefing: how the activity works, the practical points, and the game mode chosen."
+  },
+  {
+   "fr": "<b><u>Mode Deathmatch :</u></b> l’équipe gagnante doit éliminer tous les membres de l’équipe adverse.",
+   "en": "<b><u>Deathmatch:</u></b> to win, a team must eliminate every member of the opposing side."
+  },
+  {
+   "fr": "<b><u>Mode Capture the Flag :</u></b> l’équipe gagnante est la première à avoir capturé le drapeau adverse et l’avoir ramené dans sa base.",
+   "en": "<b><u>Capture the Flag:</u></b> the winning team is the first to take the other side's flag and carry it back to its own base."
+  },
+  {
+   "fr": "Notre animateur arbitrera la partie tout long et saura accompagner les participants sur quelconque demande.",
+   "en": "Our host referees throughout and is there for whatever the players need."
+  },
+  {
+   "fr": "Une fois la partie terminé, notre animateur réalisera un débriefing de l’animation et notre équipe s’occupera de démonter l’animation.",
+   "en": "Once the game is over, our host leads a debrief and our team takes everything down."
+  },
+  {
+   "fr": "Adaptable",
+   "en": "Flexible"
+  },
+  {
+   "fr": "De 12 à 40",
+   "en": "12 to 40"
+  },
+  {
+   "fr": "3m²/participant",
+   "en": "3 m² per participant"
+  },
+  {
+   "fr": "Pistolets et fusils NERF",
+   "en": "NERF pistols and blasters"
+  },
+  {
+   "fr": "Equipements et accessoires de protection",
+   "en": "Protective equipment and accessories"
+  },
+  {
+   "fr": "1 animateur arbitre du match",
+   "en": "1 host to referee the match"
+  },
+  {
+   "fr": "Espace assez grand pour l’animation (en fonction du nombre de px)",
+   "en": "A space large enough for the activity, depending on the number of participants"
+  },
+  {
+   "fr": "Du mobilier en con séquences pour créer les obstacles",
+   "en": "Enough furniture to build the obstacles"
+  },
+  {
+   "fr": "<b>[Facultatif] :</b> Récompense pour l’équipe gagnante",
+   "en": "<b>[Optional]:</b> a prize for the winning team"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "_doc": "Traduction en de « ESCAPE GAME VISIO - Escape Game Virtuel ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "escape-game-visio",
+ "segments": [
+  {
+   "fr": "ESCAPE GAME VISIO - Escape Game Virtuel",
+   "en": "ESCAPE GAME VISIO — Virtual Escape Game"
+  },
+  {
+   "fr": "Arriverez vous à déjouer les plans de El Professor à temps ?",
+   "en": "Can you foil El Profesor's plans before time runs out?"
+  },
+  {
+   "fr": "Cet Escape Game en distanciel est basé sur l’univers de la Casa de Papel. Il est jouable en français mais également en anglais.",
+   "en": "This remote escape game is set in the world of Money Heist. It can be played in French or in English."
+  },
+  {
+   "fr": "Une fois arrivés sur la plateforme de visioconférence, les participants sont briefés par notre Lieutenant de police.",
+   "en": "Once everyone has joined the video call, our police lieutenant briefs the group."
+  },
+  {
+   "fr": "Ensuite, ils sont répartis par groupe de 4, 5 ou 6 dans des salles de discussions différentes.",
+   "en": "Participants are then split into groups of four, five or six, each in its own breakout room."
+  },
+  {
+   "fr": "Ils auront 75 minutes pour résoudre les 4 énigmes de notre jeu. Nos Lieutenants et Capitaines de police navigueront entre chaque salle durant le temps imparti afin de vérifier que tout se passe bien pour les participants.",
+   "en": "They have 75 minutes to crack the game's four puzzles. Our lieutenants and captains move from room to room throughout, making sure everyone is getting on well."
+  },
+  {
+   "fr": "Lorsque le temps sera écoulé, tous les participants reviendront dans la salle principal de la visioconférence afin de participer au débriefing. Cela sonnera la fin de notre animation.",
+   "en": "When time is up, everyone returns to the main room for the debrief, which closes the session."
+  },
+  {
+   "fr": "Un ordinateur par personne",
+   "en": "One computer per person"
+  },
+  {
+   "fr": "Capacité de l’animation : Minimum 10 participants",
+   "en": "Capacity: 10 participants minimum"
+  },
+  {
+   "fr": "1 animateur pour 5 groupes",
+   "en": "1 host for every 5 groups"
+  },
+  {
+   "fr": "Photos & Vidéo",
+   "en": "Photos & Video"
+  }
+ ]
+}

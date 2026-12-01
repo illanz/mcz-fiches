@@ -1,0 +1,110 @@
+{
+ "_doc": "Traduction en de « MURDER PARTY - L'Affaire Watson ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "murder-party",
+ "segments": [
+  {
+   "fr": "MURDER PARTY - L'Affaire Watson",
+   "en": "MURDER PARTY — The Watson Case"
+  },
+  {
+   "fr": "Un meurtre, des suspects célèbres, une équipe pour démasquer le coupable.",
+   "en": "A murder, a cast of famous suspects, and a team to unmask the culprit."
+  },
+  {
+   "fr": "Au manoir du Dr Watson a lieu un dîner entre célébrités. Soudain, la pièce est plongée dans le noir. Quand la lumière revient, un meurtre a été commis ! Mais par qui, comment et pourquoi ?",
+   "en": "A dinner of celebrities is under way at Dr Watson's manor. The room is suddenly plunged into darkness, and when the lights come back a murder has been committed. But by whom, how and why?"
+  },
+  {
+   "fr": "Réunis en équipes, les participants vont enquêter au travers d’une histoire au parfum mystérieux. Au menu : suspects célèbres (Einstein, Buffalo Bill, Holmes…), manoir victorien, musique, film d’animation… mais aussi réalité augmentée et enquête sonore !",
+   "en": "In teams, participants investigate their way through a story thick with mystery. On the menu: famous suspects (Einstein, Buffalo Bill, Holmes and others), a Victorian manor, music, an animated film — and augmented reality and a sound investigation besides."
+  },
+  {
+   "fr": "Réunis en table-équipes de 4 à 8 participants, les collaborateurs vivent l’animation au rythme d’un film d’animation en théâtre d’ombres qui apporte cohérence et ambiance.",
+   "en": "Seated at team tables of four to eight, colleagues follow the session to the rhythm of a shadow-theatre animation that holds the story together and sets the mood."
+  },
+  {
+   "fr": "Le jeu est découpé en 3 parties, comme un dîner, que les équipes franchissent ensemble, validant chaque étape de leur enquête jusqu’au sprint final, conclusion de leurs investigations.",
+   "en": "The game comes in three courses, like a dinner. Teams work through them together, clearing each stage of the investigation up to the closing sprint."
+  },
+  {
+   "fr": "Grâce aux jeux proposés, les participants acquièrent des jetons Sherlock qui leur permettront d’obtenir de précieux témoignages des suspects… qu’il sera possible d’échanger avec ceux d’autres équipes !",
+   "en": "The games earn participants Sherlock tokens, which buy valuable statements from the suspects — and those statements can be traded with other teams."
+  },
+  {
+   "fr": "Armées de leur sagacité, d’un iPad et de documents illustrés, les équipes vont vivre des expériences immersives telles que :",
+   "en": "Armed with their wits, an iPad and a set of illustrated documents, teams take on immersive challenges such as:"
+  },
+  {
+   "fr": "<b>La réalité augmentée</b> : les joueurs vont fouiller « pour de vrai » un corps allongé devant eux. Tout autour de lui, des objets, qui sont autant d’indices interactifs à assembler (photo déchirée), manipuler (téléphone)… pour trouver la cause de sa mort",
+   "en": "<b>Augmented reality</b>: players search a body lying in front of them, for real. Around it lie objects, each an interactive clue to piece together (a torn photograph) or handle (a phone), in order to establish the cause of death"
+  },
+  {
+   "fr": "<b>Le plan du manoir</b> : retrouver la position des suspects grâce à leur témoignages",
+   "en": "<b>The floor plan of the manor</b>: work out where each suspect was from their statements"
+  },
+  {
+   "fr": "<b>La bande-son</b> : la pièce où a eu lieu le crime ayant été plongée dans le noir, ils vont devoir prêter attention au moindre indice sonore qui pourrait trahir le passage du meurtrier !",
+   "en": "<b>The soundtrack</b>: the room was dark when the crime took place, so every faint sound that might betray the murderer's movements counts"
+  },
+  {
+   "fr": "<b>Un lecteur de spectre sonore</b> : l’iPad leur permet d’entendre des voix en parcourant des images",
+   "en": "<b>A sound-spectrum reader</b>: the iPad plays back voices as players move across the images"
+  },
+  {
+   "fr": "<b>Le cours de violon</b> : deviner des morceaux actuels est facile… mais ça l’est moins quand ils sont joués au violon, la passion de Holmes !",
+   "en": "<b>The violin lesson</b>: naming today's hits is easy enough — rather less so when they are played on the violin, Holmes's own passion"
+  },
+  {
+   "fr": "<b>Favoriser l’esprit d’équipe</b> : les jeux sont accessibles à tous et font appel aux compétences les plus diverses, permettant à chacun de s’exprimer dans le groupe.",
+   "en": "<b>Team spirit above all</b>: the games are open to everyone and draw on a wide range of skills, so each person has their part to play in the group."
+  },
+  {
+   "fr": "Indoor",
+   "en": "Indoor"
+  },
+  {
+   "fr": "5 à 200 joueurs",
+   "en": "5 to 200 players"
+  },
+  {
+   "fr": "1 table par équipe de 4 à 8",
+   "en": "1 table per team of 4 to 8"
+  },
+  {
+   "fr": "Format déjeuner, dîner ou cocktail dînatoire : 3 sessions de 20 min pendant les inter-plats",
+   "en": "A lunch, dinner or standing-dinner format: three 20-minute sessions between courses"
+  },
+  {
+   "fr": "Version disponible en anglais",
+   "en": "An English-language version is available"
+  },
+  {
+   "fr": "Le matériel et les supports de jeu personnalisés avec votre logo",
+   "en": "The kit and the game materials, branded with your logo"
+  },
+  {
+   "fr": "Par équipe : monnaie, cartes indices, journal d’époque, liste de suspects, plan du manoir, tablette",
+   "en": "Per team: currency, clue cards, a period newspaper, a list of suspects, the floor plan of the manor and a tablet"
+  },
+  {
+   "fr": "Le système de vidéo-projection et la sonorisation jusqu’à 150 personnes",
+   "en": "Video projection and sound for groups of up to 150"
+  },
+  {
+   "fr": "Capacité de l’animation : table-équipes de 4 à 8 participants, de 5 à 200 joueurs",
+   "en": "Capacity: team tables of 4 to 8 participants, from 5 to 200 players"
+  },
+  {
+   "fr": "1 Responsable d’animation, 1 technicien-son et des animateurs en fonction de la taille du groupe",
+   "en": "1 activity manager, 1 sound technician and further hosts according to the size of the group"
+  },
+  {
+   "fr": "Tables et chaises pour les participants (une table par équipe)",
+   "en": "Tables and chairs for the participants, one table per team"
+  },
+  {
+   "fr": "Au-delà de 150 personnes : vidéo-projection et sonorisation à prévoir",
+   "en": "Above 150 people: video projection and sound to be provided"
+  }
+ ]
+}
