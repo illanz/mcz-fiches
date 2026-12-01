@@ -97,6 +97,10 @@
   {
    "fr": "Logo, phrase d’introduction et de conclusion pour les différentes vidéo",
    "en": "A logo, plus an opening and closing line for the videos"
+  },
+  {
+   "fr": "<strong>Trou Story :</strong> J’ai un(e) ______ posé sur min bureau, ce qui me fait penser à _______ lorsque je travaille.<br>Mon/Ma responsable s’appelle_____, et je suis_____ de travailler avec elle/lui.",
+   "en": "<strong>Fill in the blanks:</strong> I keep a ______ on my desk, which makes me think of _______ while I work.<br>My manager is called _____, and working with them makes me _____."
   }
  ]
 }
