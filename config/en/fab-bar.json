@@ -1,0 +1,78 @@
+{
+ "_doc": "Traduction en de « FAB BAR - Atelier Fab Lab ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "fab-bar",
+ "segments": [
+  {
+   "fr": "FAB BAR - Atelier Fab Lab",
+   "en": "FAB BAR - Fab Lab Workshop"
+  },
+  {
+   "fr": "Offrez à vos invités un souvenir marquant et unique de votre soirée; grâce à l’impression 3D !",
+   "en": "Send your guests home with a one-off keepsake of the evening, straight off a 3D printer!"
+  },
+  {
+   "fr": "Un stand est installé sur le lieu de votre événement où chaque invité peut s’arrêter. Selon votre choix, entre une et 6 imprimantes 3D sont installées.",
+   "en": "A stand is set up at your venue for guests to drop by, with anything from one to six 3D printers, as you prefer."
+  },
+  {
+   "fr": "Particulièrement visuelles et munies de lumières, les imprimantes sont en activité et impriment toutes sortes d’objets à la demande de vos invités. Chaque imprimante est munie d’un rouleau de filament d’une couleur différente.",
+   "en": "Lit up and good to watch, the printers run throughout, turning out all sorts of objects on request. Each one is loaded with filament in a different colour."
+  },
+  {
+   "fr": "Chaque participant choisit la couleur et le goodie de son choix dans un catalogue (porte clé, porte stylo, objet personnalisé…)",
+   "en": "Each guest picks a colour and an item from a catalogue: keyring, pen holder, custom object and more."
+  },
+  {
+   "fr": "L’impression est lancé sous vos yeux et en quelques minutes, le goodie est imprimé !",
+   "en": "The print starts in front of them, and within minutes the object is done."
+  },
+  {
+   "fr": "Les invités peuvent directement repartir avec un souvenir insolite de votre événement.",
+   "en": "Guests leave straight away with an unusual keepsake of your event."
+  },
+  {
+   "fr": "Préproduction d’une quantité de goodies en amont de l’événement",
+   "en": "A batch of items printed in advance of the event"
+  },
+  {
+   "fr": "Création d’un goodie personnalisé (logo, produit de l’entreprise, etc..)",
+   "en": "A bespoke item designed for you (logo, company product and so on)"
+  },
+  {
+   "fr": "Nombre d’imprimantes (jusqu’à 6 imprimantes)",
+   "en": "The number of printers, up to six"
+  },
+  {
+   "fr": "12 participants minimum",
+   "en": "12 participants minimum"
+  },
+  {
+   "fr": "12m²",
+   "en": "12 m²"
+  },
+  {
+   "fr": "Temps d’impression : 10min maximum",
+   "en": "Print time: 10min maximum"
+  },
+  {
+   "fr": "De 1 à 6 imprimantes possible",
+   "en": "From 1 to 6 printers"
+  },
+  {
+   "fr": "1 imprimante = 10-15 impressions / heure selon le type d’objet",
+   "en": "1 printer produces 10 to 15 items per hour, depending on the object"
+  },
+  {
+   "fr": "Capacité de l’animation : 10 personnes / imprimante / heure",
+   "en": "Capacity: 10 people per printer per hour"
+  },
+  {
+   "fr": "1 animateur spécialisé",
+   "en": "1 specialist host"
+  },
+  {
+   "fr": "Espace minimum de 12m²",
+   "en": "A minimum of 12 m² of space"
+  }
+ ]
+}

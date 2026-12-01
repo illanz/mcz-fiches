@@ -1,0 +1,74 @@
+{
+ "_doc": "Traduction en de « DRONES VOLANTS ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "drones-volants",
+ "segments": [
+  {
+   "fr": "DRONES VOLANTS",
+   "en": "FLYING DRONES"
+  },
+  {
+   "fr": "Pilotez votre drone pour remporter la victoire !",
+   "en": "Fly your drone and take the win!"
+  },
+  {
+   "fr": "Un espace de vol comprenant différents accessoires et signalétique est installé sur le lieu de votre événement",
+   "en": "A flight area, with props and markings, is set up at your venue"
+  },
+  {
+   "fr": "A l’aide de notre animateur professionnel, les invités apprennent à prendre en main les drones volants télécommandés.",
+   "en": "With our professional host, guests learn to handle the radio-controlled drones."
+  },
+  {
+   "fr": "Ils peuvent visualiser, sur l’écran de la tablette, les images captées par la caméra du drone",
+   "en": "A tablet screen shows them what the drone's camera sees"
+  },
+  {
+   "fr": "Ils peuvent ensuite s’affronter sur un parcours de vol semé d’obstacles. À eux d‘allier vitesse et maîtrise pour gagner la course de drones !",
+   "en": "They then race each other around a course strewn with obstacles, where speed has to be matched with control to win."
+  },
+  {
+   "fr": "Les drones proposés sont régulièrement entretenus et remplacés afin de proposer une expérience de jeu intacte.",
+   "en": "The drones are serviced and replaced regularly, so the experience is never diminished."
+  },
+  {
+   "fr": "Animation possible en intérieur / extérieur",
+   "en": "Can be run indoors or outdoors"
+  },
+  {
+   "fr": "25m²",
+   "en": "25 m²"
+  },
+  {
+   "fr": "Si intérieur : hauteur sous plafond minimum 2m50",
+   "en": "Indoors: 2.50 m of headroom minimum"
+  },
+  {
+   "fr": "Zone bien éclairée",
+   "en": "A well-lit area"
+  },
+  {
+   "fr": "Obstacles gonflables mis à disposition",
+   "en": "Inflatable obstacles provided"
+  },
+  {
+   "fr": "Pas de zone sensible à proximité (buffet, câblage, tableaux, statues)",
+   "en": "Nothing delicate nearby: buffet, cabling, paintings or statues"
+  },
+  {
+   "fr": "Capacité de l’animation : 2 à 3 participants en simultané / 10 min par passage",
+   "en": "Capacity: 2 to 3 participants at a time, 10 minutes per turn"
+  },
+  {
+   "fr": "1 animateur pilote de drone en fonction du nombre de participants",
+   "en": "1 drone pilot and host, scaled to the number of participants"
+  },
+  {
+   "fr": "Espace minimum de 25 m²",
+   "en": "A minimum of 25 m² of space"
+  },
+  {
+   "fr": "Prise électrique",
+   "en": "A mains socket"
+  }
+ ]
+}
