@@ -1,0 +1,82 @@
+{
+ "_doc": "Traduction en de « 4D SIMULATEUR ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "4d-simulateur",
+ "segments": [
+  {
+   "fr": "4D SIMULATEUR",
+   "en": "4D SIMULATOR"
+  },
+  {
+   "fr": "Offrez des sensations fortes à vos collaborateurs avec notre simulateur 4D !",
+   "en": "Give your teams a proper thrill with our 4D simulator!"
+  },
+  {
+   "fr": "Nos simulateurs ont été conçus et développés en France en collaboration avec plusieurs entreprises spécialisées. L’expérience proposée se déroule en vidéo pour une immersion maximale et des sensations plus vraies que nature.",
+   "en": "Our simulators were designed and built in France with several specialist firms. The experience runs on video for maximum immersion and sensations that feel more real than life."
+  },
+  {
+   "fr": "Sur le lieu de votre événement nos animateurs se chargeront d’installer l’un de nos simulateurs 4D constitués d’une plateforme (base) et d’un décor (wingsuit, moto, etc)",
+   "en": "Our hosts install one of our 4D simulators at your venue: a motion platform with a set around it — wingsuit, motorbike and so on"
+  },
+  {
+   "fr": "Les invités prennent place sur notre simulateur et s’équipent d’un casque de réalité virtuelle. La vidéo présentée dans le casque est parfaitement synchronisée avec les mouvements de la plateforme. Les sensations sont réelles !",
+   "en": "Guests climb onto the simulator and put on a virtual reality headset. What they see is perfectly synchronised with the movement of the platform, and the sensations are entirely real."
+  },
+  {
+   "fr": "Ils se retrouveront plongés au cœur de sports à sensation tels que le snowboard, la motocross ou encore le wingsuit en fonction de votre choix.",
+   "en": "They find themselves in the middle of an extreme sport — snowboarding, motocross or wingsuit flying, as you prefer."
+  },
+  {
+   "fr": "10m²",
+   "en": "10 m²"
+  },
+  {
+   "fr": "Taille simulateur : 120cm de longueur x 40cm de largeur x 55cm de hauteur",
+   "en": "Simulator size: 120 cm long × 40 cm wide × 55 cm high"
+  },
+  {
+   "fr": "Taille flight case : 120cm de longueur x 50cm de largeur x 55cm de hauteur",
+   "en": "Flight case size: 120 cm long × 50 cm wide × 55 cm high"
+  },
+  {
+   "fr": "Poids flight case : 100kg",
+   "en": "Flight case weight: 100 kg"
+  },
+  {
+   "fr": "Puissance électrique : 2000 watts",
+   "en": "Power draw: 2000 watts"
+  },
+  {
+   "fr": "Hauteur sous plafond : minimum 2,50m",
+   "en": "Headroom: 2.50 m minimum"
+  },
+  {
+   "fr": "Temps de montage : minimum 1h30",
+   "en": "Set-up time: 1 hour 30 minimum"
+  },
+  {
+   "fr": "Temps de démontage : minimum 1h00",
+   "en": "Take-down time: 1 hour minimum"
+  },
+  {
+   "fr": "1 personne par passage",
+   "en": "1 person per go"
+  },
+  {
+   "fr": "2 à 5 min de passage",
+   "en": "2 to 5 minutes per go"
+  },
+  {
+   "fr": "1 animateur VR",
+   "en": "1 VR host"
+  },
+  {
+   "fr": "Espace minimum de 10m²",
+   "en": "A minimum of 10 m² of space"
+  },
+  {
+   "fr": "Un accès de plain pied obligatoire (ou monte-charge)",
+   "en": "Step-free access is required, or a goods lift"
+  }
+ ]
+}

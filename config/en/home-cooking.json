@@ -1,0 +1,46 @@
+{
+ "_doc": "Traduction en de « HOME COOKING - Atelier Cuisine en Ligne ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "home-cooking",
+ "segments": [
+  {
+   "fr": "HOME COOKING - Atelier Cuisine en Ligne",
+   "en": "HOME COOKING - Online Cookery Workshop"
+  },
+  {
+   "fr": "Place à la cuisine !",
+   "en": "Into the kitchen!"
+  },
+  {
+   "fr": "Nos meilleur(e)s chef(fe)s cuisinier accompagneront vos collaborateurs tout au long d’une session de cuisine en ligne.",
+   "en": "Our finest chefs guide your teams through a cookery session online, from start to finish."
+  },
+  {
+   "fr": "L’animation débutera par une réunion de tous les participants sur une plateforme de visioconférence.",
+   "en": "The session opens with everyone gathering on a video conferencing platform."
+  },
+  {
+   "fr": "Après un briefing, chaque groupe sera envoyé auprès de son chef et une fois le cours de cuisine terminé, un bref debriefing sera effectué, puis les participants pourront déguster leur plat.",
+   "en": "After the briefing, each group goes off with its own chef. Once the class is over there is a short debrief, and then everyone gets to eat what they cooked."
+  },
+  {
+   "fr": "Distanciel",
+   "en": "Remote"
+  },
+  {
+   "fr": "Capacité de l’animation : Minimum 10 participants",
+   "en": "Capacity: 10 participants minimum"
+  },
+  {
+   "fr": "1 régisseur visioconférence",
+   "en": "1 video conferencing stage manager"
+  },
+  {
+   "fr": "1 animateur chef cuisinier par groupe",
+   "en": "1 chef and host per group"
+  },
+  {
+   "fr": "Le nombre d’équipe souhaité",
+   "en": "The number of teams you want"
+  }
+ ]
+}

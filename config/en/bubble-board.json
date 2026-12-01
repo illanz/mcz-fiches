@@ -1,0 +1,106 @@
+{
+ "_doc": "Traduction en de « BUBBLE BOARD - Mur digital collectif ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "bubble-board",
+ "segments": [
+  {
+   "fr": "BUBBLE BOARD - Mur digital collectif",
+   "en": "BUBBLE BOARD - Collective Digital Wall"
+  },
+  {
+   "fr": "Explosez le mur de bulle pour y découvrir le message caché !",
+   "en": "Burst the wall of bubbles to uncover the message behind it!"
+  },
+  {
+   "fr": "Une fois le matériel et les participants installés en présentiel et/ou les participants connectés sur la visioconférence en distanciel, l’animation peut commencer.",
+   "en": "Once the kit and the participants are in place on site, or everyone has joined the video call, the session can begin."
+  },
+  {
+   "fr": "Notre animateur débutera par une présentation de l’animation et des spécificités techniques telles que le scan du QR Code ou l’utilisation du téléphone portable comme télécommande.",
+   "en": "Our host opens by explaining the activity and the practical points: scanning the QR code, and using a phone as the controller."
+  },
+  {
+   "fr": "Nous partagerons, ensuite, le QR Code ou le lien internet qui permettra aux participants de rejoindre notre page web en ligne (cela nécessite donc une connexion internet stable). Ils pourront personnaliser leur ballon virtuel avec leur nom, une couleur et un message personnel.",
+   "en": "We then share the QR code or the web link that takes everyone to our online page — a stable internet connection is needed. Each person can personalise their virtual balloon with their name, a colour and a message of their own."
+  },
+  {
+   "fr": "Dès lors que le briefing de notre animateur sera terminé et que les participants seront connectés sur notre page web, le jeu commencera directement.",
+   "en": "As soon as the briefing is over and everyone is connected, the game starts."
+  },
+  {
+   "fr": "Les participants devront, alors, éclater les ballons en tapotant leur portable pour révéler le message qui s’y cache derrière.",
+   "en": "Participants burst the balloons by tapping their phones, revealing the message hidden behind them."
+  },
+  {
+   "fr": "Notre animateur sera présent tout le long afin de communiquer avec les participants aussi bien sur le fond de l’animation que sur les aspects techniques en cas de problèmes.",
+   "en": "Our host stays with the group throughout, both to carry the session and to sort out any technical hitches."
+  },
+  {
+   "fr": "Puis, lorsque le jeu se terminera, notre animateur effectuera un débriefing.",
+   "en": "When the game ends, our host leads a debrief."
+  },
+  {
+   "fr": "5 min",
+   "en": "5 min"
+  },
+  {
+   "fr": "2m²/participant",
+   "en": "2 m² per participant"
+  },
+  {
+   "fr": "Lien vers la page de l’animation présentielle sur le site www.madcityzen.fr",
+   "en": "See the on-site version on www.madcityzen.fr"
+  },
+  {
+   "fr": "Lien vers la page de l’animation distancielle sur le site www.madcityzen.fr",
+   "en": "See the remote version on www.madcityzen.fr"
+  },
+  {
+   "fr": "<strong>Distanciel</strong> : Compatible avec toutes les plateformes visioconférences (Zoom, Teams, Google Meet, Webex, etc…)",
+   "en": "<strong>Remote</strong>: works with every video conferencing platform (Zoom, Teams, Google Meet, Webex and the rest)"
+  },
+  {
+   "fr": "<strong>Présentiel </strong>:",
+   "en": "<strong>On site</strong>:"
+  },
+  {
+   "fr": "La quiz est personnalisable sur le fond comme sur la forme.",
+   "en": "The quiz can be customised in both content and look."
+  },
+  {
+   "fr": "Minimum 10 participants",
+   "en": "10 participants minimum"
+  },
+  {
+   "fr": "Un ordinateur",
+   "en": "A computer"
+  },
+  {
+   "fr": "Un équipemet d’effets sonores",
+   "en": "Sound effects equipment"
+  },
+  {
+   "fr": "Un système de sonorisation",
+   "en": "A sound system"
+  },
+  {
+   "fr": "<strong>Bubble Board Présentiel</strong> :",
+   "en": "<strong>Bubble Board on site</strong>:"
+  },
+  {
+   "fr": "Des assises pour les participants",
+   "en": "Seating for the participants"
+  },
+  {
+   "fr": "Une table et une chaise pour notre staff",
+   "en": "A table and a chair for our team"
+  },
+  {
+   "fr": "Une connexion internet stable",
+   "en": "A stable internet connection"
+  },
+  {
+   "fr": "<strong>[Facultatif]</strong> : Une récompense pour l’équipe gagnante.",
+   "en": "<strong>[Optional]</strong>: a prize for the winning team."
+  }
+ ]
+}

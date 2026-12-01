@@ -1,0 +1,78 @@
+{
+ "_doc": "Traduction en de « BREAK WALL ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "break-wall",
+ "segments": [
+  {
+   "fr": "BREAK WALL",
+   "en": "BREAK WALL"
+  },
+  {
+   "fr": "Devenez un véritable joystick pour détruire le mur de brique !",
+   "en": "Become the joystick yourself and bring the brick wall down!"
+  },
+  {
+   "fr": "Découvrez une version revisitée d’un jeu culte totalement personnalisable à l’image de votre événement ou de votre marque.",
+   "en": "A fresh take on a cult arcade game, fully customisable to your event or your brand."
+  },
+  {
+   "fr": "L’animation est installée sur le lieu de votre événement.",
+   "en": "The activity is set up at your venue."
+  },
+  {
+   "fr": "Les invités constituent une équipe jusqu’à 4 joueurs et se présentent devant l’écran géant.",
+   "en": "Guests form teams of up to 4 players and step in front of the giant screen."
+  },
+  {
+   "fr": "Ils contrôlent leur barre avec les mouvements de leurs corps pour détruire le mur de brique.",
+   "en": "They control the paddle with their own body movements to break the wall."
+  },
+  {
+   "fr": "Au fur et à mesure, ils découvrent le visuel que vous aurez choisis, caché derrière les briques.",
+   "en": "Brick by brick, the image you chose appears from behind the wall."
+  },
+  {
+   "fr": "Les points sont comptabilisés afin de réaliser un tableau des scores avec le nom des différents participants.",
+   "en": "Points are tallied into a leaderboard with everyone's name on it."
+  },
+  {
+   "fr": "Personnalisation des éléments de jeu (fond, brique, bannière, etc.)",
+   "en": "Custom game elements (background, bricks, banner and so on)"
+  },
+  {
+   "fr": "Création d’un visuel de jeu totalement personnalisé",
+   "en": "A fully bespoke game design"
+  },
+  {
+   "fr": "20m²",
+   "en": "20 m²"
+  },
+  {
+   "fr": "Dimension de l’écran : 3,53m de largeur x 2,44m de hauteur",
+   "en": "Screen size: 3.53 m wide × 2.44 m high"
+  },
+  {
+   "fr": "Temps de montage : minimum 1h30",
+   "en": "Set-up time: 1 hour 30 minimum"
+  },
+  {
+   "fr": "Temps de démontage : minimum 1h00",
+   "en": "Take-down time: 1 hour minimum"
+  },
+  {
+   "fr": "Capacité de l’animation : groupe de 4 sur des passages de 1m30 environ",
+   "en": "Capacity: teams of 4, in turns of about 1min30"
+  },
+  {
+   "fr": "1 animateur et technicien logistique",
+   "en": "1 host and logistics technician"
+  },
+  {
+   "fr": "Espace minimum de 20m²",
+   "en": "A minimum of 20 m² of space"
+  },
+  {
+   "fr": "Hauteur sous plafond : 3,00m minimum",
+   "en": "Headroom: 3.00 m minimum"
+  }
+ ]
+}

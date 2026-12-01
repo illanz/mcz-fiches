@@ -1,0 +1,170 @@
+{
+ "_doc": "Traduction en de « COOKING CHALLENGE - Atelier Culinaire ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "cooking-challenge",
+ "segments": [
+  {
+   "fr": "COOKING CHALLENGE - Atelier Culinaire",
+   "en": "COOKING CHALLENGE - Culinary Workshop"
+  },
+  {
+   "fr": "Véritable temps fort de cohésion : vos équipes plongent dans l'ambiance d'une brigade professionnelle, alliant créativité, partage et gourmandise.",
+   "en": "A real high point for team spirit: your teams step into the atmosphere of a professional kitchen brigade, where creativity, sharing and good food come together."
+  },
+  {
+   "fr": "L'installation & le garde-manger",
+   "en": "Setting up and the pantry"
+  },
+  {
+   "fr": "À leur arrivée, les participants sont répartis en plusieurs équipes (généralement 3 à 4 équipes pour un groupe de 30) et installés sur leurs postes de travail, équipés de tout le matériel et des ustensiles nécessaires.",
+   "en": "On arrival, participants are split into teams — usually 3 or 4 for a group of 30 — and settled at their work stations, equipped with all the kit and utensils they need."
+  },
+  {
+   "fr": "Pour inspirer les brigades, nous installons un vaste <strong>garde-manger</strong> garni de produits frais, de saison et de qualité :",
+   "en": "To inspire the brigades, we lay out a generous <strong>pantry</strong> of fresh, seasonal, quality produce:"
+  },
+  {
+   "fr": "Fruits de saison pour apporter de la fraîcheur",
+   "en": "Seasonal fruit, for freshness"
+  },
+  {
+   "fr": "Herbes aromatiques & œufs frais",
+   "en": "Herbs and fresh eggs"
+  },
+  {
+   "fr": "Produits de crémerie (mascarpone, philadelphia, fromage blanc, crème liquide…)",
+   "en": "Dairy (mascarpone, cream cheese, fromage blanc, single cream…)"
+  },
+  {
+   "fr": "Biscuiterie (spéculoos, petits beurre, biscuits cuillère, palets bretons, fonds de tartes…)",
+   "en": "Biscuits (speculoos, petits beurre, sponge fingers, Breton shortbread, tart bases…)"
+  },
+  {
+   "fr": "Épicerie fine & gourmandises (chocolat, pâtes à tartiner, sucres, pépites, toppings variés, sirops…)",
+   "en": "Fine groceries and treats (chocolate, spreads, sugars, chips, assorted toppings, syrups…)"
+  },
+  {
+   "fr": "Fruits secs (amandes, noisettes, pistaches, noix…)",
+   "en": "Nuts (almonds, hazelnuts, pistachios, walnuts…)"
+  },
+  {
+   "fr": "Le challenge culinaire (env. 1h)",
+   "en": "The cooking challenge (about 1h)"
+  },
+  {
+   "fr": "Pas de recette figée ici : place à l'imagination et à l'esprit d'équipe !",
+   "en": "No set recipe here: imagination and team spirit take over."
+  },
+  {
+   "fr": "Chaque équipe doit concevoir plusieurs <strong>mini-recettes sucrées</strong> (généralement 4 créations originales), chacune dupliquée en plusieurs exemplaires pour régaler l'ensemble du groupe.",
+   "en": "Each team devises several <strong>sweet mini-recipes</strong> — usually 4 original creations — each made in enough portions for the whole group to enjoy."
+  },
+  {
+   "fr": "<strong>Le rôle des Chefs animateurs</strong> : nos chefs ne cuisinent pas à la place des participants. Ce sont de véritables coachs et guides qui circulent de poste en poste pour donner des astuces techniques, aider à la gestion du temps et conseiller sur les associations de saveurs.",
+   "en": "<strong>What the chef hosts do</strong>: our chefs do not cook in the participants' place. They are coaches and guides, moving from station to station to pass on technique, help with timing and advise on pairing flavours."
+  },
+  {
+   "fr": "L'évaluation & le tirage des couteaux façon Top Chef",
+   "en": "Judging, and the Top Chef knife draw"
+  },
+  {
+   "fr": "À l'issue du temps imparti, nos chefs endossent le rôle de jury. Ils notent les réalisations à l'aide d'une grille multicritères :",
+   "en": "When time is up, our chefs become the jury and score the creations against a set of criteria:"
+  },
+  {
+   "fr": "L'organisation, la propreté du poste et la répartition des tâches au sein de l'équipe",
+   "en": "Organisation, a clean station, and how the team shared out the work"
+  },
+  {
+   "fr": "L'esprit d'équipe et l'ambiance",
+   "en": "Team spirit and atmosphere"
+  },
+  {
+   "fr": "L'originalité des créations, l'assaisonnement et le dressage",
+   "en": "Originality, seasoning and presentation"
+  },
+  {
+   "fr": "<strong>Le moment fort des résultats</strong> : pour désigner l'équipe gagnante, nous organisons un tirage de couteaux façon Top Chef !",
+   "en": "<strong>The big moment</strong>: the winning team is revealed with a Top Chef style knife draw."
+  },
+  {
+   "fr": "Chaque participant de l'équipe gagnante remporte un <strong>tube à épices artisanal produit en Bretagne</strong> (parfait pour assaisonner salades, viandes ou poissons), accompagné de sa petite fiche-recette.",
+   "en": "Everyone in the winning team takes home an <strong>artisan spice tube made in Brittany</strong> — ideal for salads, meat or fish — with its own recipe card."
+  },
+  {
+   "fr": "La dégustation conviviale",
+   "en": "Tasting together"
+  },
+  {
+   "fr": "L'animation se clôture par un moment chaleureux où les participants partagent et dégustent l'ensemble des créations réalisées.",
+   "en": "The workshop closes with a warm moment where everyone shares and tastes all of the creations."
+  },
+  {
+   "fr": "Indoor",
+   "en": "Indoor"
+  },
+  {
+   "fr": "À partir de 8 participants",
+   "en": "From 8 participants"
+  },
+  {
+   "fr": "Version salée (apéritif) ou sucrée (goûter)",
+   "en": "A savoury version (drinks and canapés) or a sweet one (afternoon tea)"
+  },
+  {
+   "fr": "Animation disponible en français ou en anglais",
+   "en": "The workshop can be run in French or in English"
+  },
+  {
+   "fr": "Postes de travail équipés : matériel de cuisine et ustensiles",
+   "en": "Fully equipped work stations: cooking equipment and utensils"
+  },
+  {
+   "fr": "Garde-manger de produits frais, de saison et de qualité",
+   "en": "A pantry of fresh, seasonal, quality produce"
+  },
+  {
+   "fr": "Un tablier et une toque par participant",
+   "en": "An apron and a chef's hat for each participant"
+  },
+  {
+   "fr": "Grille d'évaluation multicritères et tirage des couteaux façon Top Chef",
+   "en": "A multi-criteria scoring grid and the Top Chef style knife draw"
+  },
+  {
+   "fr": "1 tube à épices artisanal par participant de l'équipe gagnante",
+   "en": "1 artisan spice tube for each member of the winning team"
+  },
+  {
+   "fr": "Capacité de l'animation : 3 à 4 équipes pour un groupe de 30 participants",
+   "en": "Capacity: 3 to 4 teams for a group of 30 participants"
+  },
+  {
+   "fr": "Temps d'installation : espace accessible 2h avant le début de l'animation",
+   "en": "Set-up: the space must be available 2 hours before the workshop starts"
+  },
+  {
+   "fr": "2 Chefs animateurs (coachs et jury) Exemple pour un groupe de 30 participants",
+   "en": "2 chef hosts, as coaches and jury — the figure for a group of 30 participants"
+  },
+  {
+   "fr": "Un espace d'environ 2 m² par personne, accessible 2h avant le début de l'animation",
+   "en": "About 2 m² per person, available 2 hours before the workshop starts"
+  },
+  {
+   "fr": "Un poste de travail / une table par équipe",
+   "en": "One work station or table per team"
+  },
+  {
+   "fr": "Les tables et les boissons pour la dégustation",
+   "en": "The tables and the drinks for the tasting"
+  },
+  {
+   "fr": "Un point d'eau à proximité de la salle",
+   "en": "A water point near the room"
+  },
+  {
+   "fr": "Un accès facile pour le matériel : RDC, monte-charge, grand ascenseur, rampe…",
+   "en": "Easy access for the equipment: ground floor, goods lift, large lift or ramp"
+  }
+ ]
+}

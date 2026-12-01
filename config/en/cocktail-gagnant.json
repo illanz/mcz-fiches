@@ -1,0 +1,70 @@
+{
+ "_doc": "Traduction en de « COCKTAIL GAGNANT - Atelier Cocktail ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "cocktail-gagnant",
+ "segments": [
+  {
+   "fr": "COCKTAIL GAGNANT - Atelier Cocktail",
+   "en": "WINNING COCKTAIL - Cocktail Workshop"
+  },
+  {
+   "fr": "Happy Hour !",
+   "en": "Happy hour!"
+  },
+  {
+   "fr": "Sur place, notre équipe installe l’animation avec tout le matériel nécessaire à la création de cocktail : nappes, shakers, passoires, pilons, couteaux, fruits frais, glaces pilées, alcool et sirops.",
+   "en": "Our team sets everything up on site with all the kit cocktail making needs: table covers, shakers, strainers, muddlers, knives, fresh fruit, crushed ice, spirits and syrups."
+  },
+  {
+   "fr": "Ensuite, notre barman fera une démonstration de la création des cocktails de l’animation (2 à 3 cocktails en fonction du temps pour l’animation).",
+   "en": "Our bartender then demonstrates the cocktails of the day — two or three, depending on how long the session runs."
+  },
+  {
+   "fr": "Une fois la démonstration effectuée, c’est aux participants de s’y mettre ! Le barman passera noter les groupes après chaque concoctation de cocktail.",
+   "en": "Then it is the participants' turn. The bartender comes round to score each team after every cocktail they mix."
+  },
+  {
+   "fr": "Les participants auront la possibilité d’assister à un show de <em>flair bartending.</em>",
+   "en": "Participants can also watch a <em>flair bartending</em> show."
+  },
+  {
+   "fr": "Tout le long de l’animation, les participants seront accompagnés de notre barman.",
+   "en": "Our bartender stays with the group from start to finish."
+  },
+  {
+   "fr": "Bouteilles d’alcool + Soft (liqueur, sirop et jus de fruits)",
+   "en": "Spirits and soft drinks (liqueurs, syrups and fruit juices)"
+  },
+  {
+   "fr": "Fruits frais, agrumes, menthe fraiche et glace pillée",
+   "en": "Fresh fruit, citrus, fresh mint and crushed ice"
+  },
+  {
+   "fr": "Ustensiles (shakers, passoires, planches à découper, couteaux) et nappes",
+   "en": "Tools (shakers, strainers, chopping boards, knives) and table covers"
+  },
+  {
+   "fr": "Verrerie et assiettes",
+   "en": "Glassware and plates"
+  },
+  {
+   "fr": "Temps de montage : 1h00 à 1h30",
+   "en": "Set-up time: 1h00 to 1h30"
+  },
+  {
+   "fr": "Temps de démontage : 30min à 1h00",
+   "en": "Take-down time: 30min to 1h00"
+  },
+  {
+   "fr": "Capacité de l’animation : Constitution d’équipes de 4-5 personnes",
+   "en": "Capacity: teams of 4 to 5 people"
+  },
+  {
+   "fr": "1 animateur barman",
+   "en": "1 bartender host"
+  },
+  {
+   "fr": "Tables pour les participants et l’installation de l’animation",
+   "en": "Tables for the participants and for setting the activity up"
+  }
+ ]
+}
