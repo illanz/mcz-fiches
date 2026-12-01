@@ -164,13 +164,26 @@ def cle(s):
     return re.sub(r"\s+", " ", s).strip().casefold()
 
 
-class Dico:
-    """Traductions d'une fiche, chargées depuis config/<langue>/<slug>.json."""
+def glossaire(chemin, lang="en"):
+    """Traductions communes à toutes les fiches : {clé : traduction}.
 
-    def __init__(self, paires=(), lang="en"):
+    Le texte d'ossature (en-têtes de tableau, « Temps de montage », « Le client doit fournir »…)
+    revient à l'identique sur des dizaines de fiches. Le ranger une fois ici évite de le répéter
+    dans chaque fichier, et une correction de formulation ne se fait qu'à un seul endroit."""
+    if not chemin.exists():
+        return {}
+    doc = json.loads(chemin.read_text(encoding="utf-8"))
+    return {cle(p["fr"]): p[lang] for p in doc.get("segments", []) if p.get("fr") and p.get(lang)}
+
+
+class Dico:
+    """Traductions d'une fiche : son propre fichier d'abord, le glossaire commun ensuite."""
+
+    def __init__(self, paires=(), lang="en", commun=None):
         self.lang = lang
         self.par_cle = {}
         self.ordre = []
+        self.commun = commun or {}
         for p in paires:
             fr, en = p.get("fr", ""), p.get(lang, "")
             self.ordre.append(p)
@@ -180,9 +193,15 @@ class Dico:
         self.utilises = set()
 
     @classmethod
-    def charger(cls, chemin, lang="en"):
+    def charger(cls, chemin, lang="en", commun=None):
         doc = json.loads(chemin.read_text(encoding="utf-8"))
-        return cls(doc.get("segments", []), lang)
+        return cls(doc.get("segments", []), lang, commun)
+
+    def connu(self, fr):
+        """Le passage a-t-il une traduction ? À ne pas deviner en comparant les textes : une
+        traduction correcte est souvent identique au français (« Staff », « Format », « Photos »)."""
+        k = cle(fr)
+        return k in self.par_cle or k in self.commun
 
     def __call__(self, fr):
         """Traduction d'un passage, ou le français tel quel s'il n'y en a pas."""
@@ -192,6 +211,8 @@ class Dico:
         if k in self.par_cle:
             self.utilises.add(k)
             return self.par_cle[k]
+        if k in self.commun:
+            return self.commun[k]
         if fr not in self.manquants:
             self.manquants.append(fr)
         return fr
@@ -221,22 +242,18 @@ def traduire(fiche, tr, lang="en"):
         f["callout"] = tr(f["callout"])
     repli = UI.get(lang, {}).get("sections", {})
     for s in f.get("sections", []):
-        traduit = tr(s["title"])
         # section standard dont le titre Notion n'est pas traduit : libellé de repli
-        if traduit == s["title"] and s.get("key") in repli and s["title"]:
-            traduit = repli[s["key"]]
-            if s["title"] in tr.manquants:
-                tr.manquants.remove(s["title"])
-        s["title"] = traduit
+        if s["title"] and not tr.connu(s["title"]) and s.get("key") in repli:
+            s["title"] = repli[s["key"]]
+        else:
+            s["title"] = tr(s["title"])
         _noeuds(s.get("nodes", []), tr)
     _noeuds(f.get("media_nodes", []), tr)
     if f.get("media_title"):
-        mt = tr(f["media_title"])
-        if mt == f["media_title"] and repli.get("media"):
-            mt = repli["media"]
-            if f["media_title"] in tr.manquants:
-                tr.manquants.remove(f["media_title"])
-        f["media_title"] = mt
+        if not tr.connu(f["media_title"]) and repli.get("media"):
+            f["media_title"] = repli["media"]
+        else:
+            f["media_title"] = tr(f["media_title"])
     for tb in f.get("tables", []):
         tb["headers"] = [tr(h) for h in tb["headers"]]
         tb["rows"] = [[tr(c) for c in r] for r in tb["rows"]]

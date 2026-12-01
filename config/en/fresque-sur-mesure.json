@@ -1,0 +1,66 @@
+{
+ "_doc": "Traduction en de « FRESQUE SUR MESURE ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "fresque-sur-mesure",
+ "segments": [
+  {
+   "fr": "FRESQUE SUR MESURE",
+   "en": "CUSTOM MURAL"
+  },
+  {
+   "fr": "Reproduisez un équipe un visuel format XXL prédéfini à l’avance",
+   "en": "Recreate an XXL design as a team, agreed in advance"
+  },
+  {
+   "fr": "En amont de l’événement nous définissons ensemble un visuel qui devra être reproduit par les participants lors de l’animation. Notre directeur artistique réalise une proposition de visuel qui vous est envoyée pour validation. (1 aller-retour de possible)",
+   "en": "Before the event we agree together on the design the participants will recreate. Our art director draws up a proposal and sends it to you for approval (one round of changes included)."
+  },
+  {
+   "fr": "Le jour J, plusieurs sous-groupes de 5 personnes sont constitués afin que les participants puissent réaliser chacun leurs propres toiles avec pour objectif final de rassembler toutes les toiles pour n’en faire plus qu’une seule au format XXL.",
+   "en": "On the day, the group is split into sub-groups of 5, each painting its own canvas, with one goal: bringing every canvas together into a single XXL piece."
+  },
+  {
+   "fr": "Chaque groupe disposera d’une toile, une pré-esquissée ou une vierge. Grâce à notre méthode, les participants vont devoir naviguer entre les différents groupes afin d’échanger des informations afin de s’harmoniser et prendre des décisions pour réussir ce challenge créatif et finaliser une œuvre impressionnante. La collaboration et le partage sont au cœur de cette animation.",
+   "en": "Each group gets a canvas, either lightly sketched or blank. Our method has participants moving between groups to share information, line up their choices and make the decisions that will carry this creative challenge through to one striking piece. Collaboration and sharing are at the heart of the activity."
+  },
+  {
+   "fr": "Chaque table représente une toile située à un endroit de l’oeuvre finale, Grâce à une grille de position, les participants vont devoir faire des recherches et collaborer avec les tables environnantes afin de produire le résultat attendu.",
+   "en": "Each table holds one canvas, which has its own place in the finished piece. Working from a position grid, participants have to investigate and co-operate with the neighbouring tables to get the result right."
+  },
+  {
+   "fr": "Nos coachs artistiques confirmés prendront en charge votre groupe afin de les aider à réussir ce défi incroyable. Ils expliqueront des techniques picturales simples permettant aux participants de créer eux-mêmes une œuvre véritablement artistique.",
+   "en": "Our experienced art coaches look after your group and help them rise to the challenge. They teach simple painting techniques so that participants genuinely create the artwork themselves."
+  },
+  {
+   "fr": "Les thèmes développés sur la fresque sont choisis en concertation avec le client, en fonction des objectifs de l’opération autour de grandes thématiques généralistes telles que le partage, la transversalité, l'audace, la performance, la solidarité, la responsabilité, l'écologie, etc.",
+   "en": "The themes painted on the mural are chosen together with the client, according to the goals of the event, around broad topics such as sharing, cross-functional work, boldness, performance, solidarity, responsibility or sustainability."
+  },
+  {
+   "fr": "1 Aller/Retour supplémentaire pour la personnalisation de la Fresque",
+   "en": "One extra round of changes on the mural design"
+  },
+  {
+   "fr": "Toiles sur chassis de 40x50cm",
+   "en": "Canvases on 40 × 50 cm frames"
+  },
+  {
+   "fr": "Peintures acryliques et accesoires",
+   "en": "Acrylic paints and accessories"
+  },
+  {
+   "fr": "Pinceaux de différentes tailles",
+   "en": "Brushes in various sizes"
+  },
+  {
+   "fr": "Protection pour les participants et les tables",
+   "en": "Protective covers for participants and tables"
+  },
+  {
+   "fr": "L’animation peut se dérouler en intérieur ou en extérieur",
+   "en": "The activity can be held indoors or outdoors"
+  },
+  {
+   "fr": "Capacité de l’animation : groupe de 5 personnes par toile",
+   "en": "Capacity: groups of 5 people per canvas"
+  }
+ ]
+}

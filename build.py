@@ -300,6 +300,7 @@ def ecrire_segments(fiches, lang):
     normalisé) ; les passages disparus de la fiche sortent du fichier."""
     dossier = ROOT / "config" / lang
     dossier.mkdir(parents=True, exist_ok=True)
+    commun = i18n.glossaire(dossier / "_commun.json", lang)
     for f in fiches:
         chemin = dossier / f"{f['slug']}.json"
         connus = {}
@@ -307,7 +308,9 @@ def ecrire_segments(fiches, lang):
             for p in json.loads(chemin.read_text(encoding="utf-8")).get("segments", []):
                 if p.get("fr") and p.get(lang):
                     connus[i18n.cle(p["fr"])] = p[lang]
-        segs = [{"fr": s, lang: connus.get(i18n.cle(s), "")} for s in i18n.segments(f)]
+        # les passages déjà couverts par le glossaire commun n'ont pas à être répétés ici
+        segs = [{"fr": s, lang: connus.get(i18n.cle(s), "")} for s in i18n.segments(f)
+                if i18n.cle(s) in connus or i18n.cle(s) not in commun]
         chemin.write_text(json.dumps({
             "_doc": f"Traduction {lang} de « {f['title']} ». Remplir le champ \"{lang}\" de chaque passage"
                     f" en gardant les balises HTML du français ; un passage laissé vide est publié en"
@@ -424,13 +427,14 @@ def main():
     for lang in i18n.LANGS:
         if lang == "fr" or not (ROOT / "config" / lang).is_dir():
             continue
+        commun = i18n.glossaire(ROOT / "config" / lang / "_commun.json", lang)
         traduites = []
         for f in fiches:
             chemin = ROOT / "config" / lang / f"{f['slug']}.json"
             if not chemin.exists():
                 continue
             try:
-                dico = i18n.Dico.charger(chemin, lang)
+                dico = i18n.Dico.charger(chemin, lang, commun)
             except Exception as e:
                 warn(f"{f['slug']} : traduction {lang} illisible, fiche non publiée dans cette langue ({e})")
                 continue

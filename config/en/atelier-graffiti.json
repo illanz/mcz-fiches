@@ -1,0 +1,90 @@
+{
+ "_doc": "Traduction en de « ATELIER GRAFFITI ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "atelier-graffiti",
+ "segments": [
+  {
+   "fr": "ATELIER GRAFFITI",
+   "en": "GRAFFITI WORKSHOP"
+  },
+  {
+   "fr": "Initiation à l’art de la rue qu’est le graffiti, encadrée par des artistes graffeurs expérimentés !",
+   "en": "An introduction to the street art of graffiti, led by experienced graffiti artists!"
+  },
+  {
+   "fr": "Les participants s’équipent de protection (blouse, gant, masque, sur-chaussures) afin de ne pas se salir.",
+   "en": "Participants put on protective gear — overall, gloves, mask and overshoes — so that nobody gets paint on their clothes."
+  },
+  {
+   "fr": "Après quelques explication sur le contenu de l’animation, les participants auront la liberté de s’entrainer et se familiariser avec les bombes de peinture sur un mur de cellophane installé par nos soins.",
+   "en": "After a short introduction to the activity, participants are free to practise and get the feel of the spray cans on a cellophane wall that we put up."
+  },
+  {
+   "fr": "Les artistes graffeurs donneront des petits conseils, exercices et autres challenges pour compléter la découverte du graffiti sur le mur de cellophane.",
+   "en": "The graffiti artists offer tips, exercises and small challenges to round off the discovery of graffiti on the cellophane wall."
+  },
+  {
+   "fr": "Une fois l’initiation terminée, les participants pourront mettre à l’épreuve leur talent sur des toiles, afin de créer une œuvre globale réunissant toutes les toiles.",
+   "en": "Once the introduction is over, participants put their new skills to the test on canvases, which come together into a single overall artwork."
+  },
+  {
+   "fr": "Les artistes graffeurs restent à disposition des participants pour les accompagner dans leur activité, et leur donner les meilleurs conseils.",
+   "en": "The graffiti artists stay with the group throughout, guiding participants and giving them the best advice."
+  },
+  {
+   "fr": "L’ensemble des toiles pourra être affiché dans vos locaux ou à l’endroit de votre choix !",
+   "en": "The finished canvases can then be hung in your offices, or anywhere else you like."
+  },
+  {
+   "fr": "Réalisation de l’animation en intérieur (utilisation de bombes spécifiques)",
+   "en": "Running the activity indoors (using special spray paint)"
+  },
+  {
+   "fr": "Personnalisation complexe avec un visuel travaillé en amont",
+   "en": "Detailed customisation, with the artwork prepared in advance"
+  },
+  {
+   "fr": "Activité possible en intérieur et extérieur",
+   "en": "Can be held indoors or outdoors"
+  },
+  {
+   "fr": "Installation d’un ou plusieurs murs en cellophane par nos soins",
+   "en": "We put up one or more cellophane walls"
+  },
+  {
+   "fr": "Toiles coton sur chassis bois 60x80cm",
+   "en": "Cotton canvases on 60 × 80 cm wooden frames"
+  },
+  {
+   "fr": "Bombe Water-based (sans odeur) pour une animation en intérieur",
+   "en": "Water-based, odourless spray paint for indoor sessions"
+  },
+  {
+   "fr": "Protections (blouse, gant, masque) mis à disposition",
+   "en": "Protective gear provided (overall, gloves, mask)"
+  },
+  {
+   "fr": "Temps de montage : minimum 1h selon le nombre de participant",
+   "en": "Set-up time: 1 hour minimum, depending on the number of participants"
+  },
+  {
+   "fr": "Temps de démontage : minimum 1h selon le nombre de participant",
+   "en": "Take-down time: 1 hour minimum, depending on the number of participants"
+  },
+  {
+   "fr": "Capacité de l’animation : groupe de 4-5 personnes par toile",
+   "en": "Capacity: groups of 4 to 5 people per canvas"
+  },
+  {
+   "fr": "1 artiste graffeur pour 30 personnes",
+   "en": "1 graffiti artist for every 30 people"
+  },
+  {
+   "fr": "1 logisticien pour la gestion du matériel",
+   "en": "1 logistics assistant to manage the equipment"
+  },
+  {
+   "fr": "Une salle avec fenêtres (si animation en intérieur)",
+   "en": "A room with windows (for indoor sessions)"
+  }
+ ]
+}

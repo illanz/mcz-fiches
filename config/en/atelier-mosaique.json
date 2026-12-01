@@ -1,0 +1,78 @@
+{
+ "_doc": "Traduction en de « ATELIER MOSAÏQUE ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "atelier-mosaique",
+ "segments": [
+  {
+   "fr": "ATELIER MOSAÏQUE",
+   "en": "MOSAIC WORKSHOP"
+  },
+  {
+   "fr": "Une initiation à l’art de la mosaïque, encadrée par notre équipe d’artistes Mosaïstes !",
+   "en": "An introduction to the art of mosaic, led by our team of mosaic artists!"
+  },
+  {
+   "fr": "Pour l’atelier mosaïque, nous proposons de réaliser au choix une création libre ou une oeuvre conçue à l’avance par notre artiste.",
+   "en": "For the mosaic workshop you can choose between a free creation and a piece designed in advance by our artist."
+  },
+  {
+   "fr": "Nous mettons à disposition une ou plusieurs planches de bois vierge (selon le nombre de participants), où les invités pourront décider d’un ou plusieurs visuels communs.",
+   "en": "We provide one or more blank wooden boards, depending on the size of the group, on which the participants agree on one or more shared designs."
+  },
+  {
+   "fr": "Les participants auront pour tâches de déterminer le ou les visuels ainsi les couleurs nécessaires, couper les carreaux de faïences, coller les morceaux de faïences sur la planche pour constituer le visuel. Ces tâches seront réparties en autant d’ateliers ou de tables.",
+   "en": "Participants decide on the designs and the colours needed, cut the ceramic tiles, then glue the pieces onto the board to build up the image. These tasks are split across as many work stations, or tables, as the group needs."
+  },
+  {
+   "fr": "Les participants tour à tour dessinent, découpent et collent les faiences afin que peu à peu l’oeuvre commune prenne forme.",
+   "en": "Taking turns, participants draw, cut and glue the tiles, and the shared artwork gradually takes shape."
+  },
+  {
+   "fr": "À la fin de l’atelier, les finitions (retouches, joints, mise en place d’un système d’accroche) sont faites directement sur place par nos artistes, avec un temps de séchage optimal de 24h.",
+   "en": "At the end of the workshop our artists do the finishing on site — touch-ups, grouting and fitting a hanging system — with an ideal drying time of 24 hours."
+  },
+  {
+   "fr": "Modelage et émaillage d’éléments complexes du logo, réalisation de couleurs sur mesure (nuancier de plus de 600 couleurs).",
+   "en": "Modelling and glazing of intricate parts of your logo, and custom colours from a range of more than 600 shades."
+  },
+  {
+   "fr": "Confection de petites pièces sur mesure, souvenirs en céramique à distribuer à chaque participants",
+   "en": "Small bespoke pieces: ceramic keepsakes to hand out to every participant"
+  },
+  {
+   "fr": "Finitions réalisées dans nos ateliers et livrée à l’adresse demandée",
+   "en": "Finishing done in our own workshop, with delivery to the address of your choice"
+  },
+  {
+   "fr": "La dimension des panneaux est de 80x40cm ou 2 panneaux de 40x40 par groupe de 25/30 personnes selon le visuel à créer.",
+   "en": "Boards measure 80 × 40 cm, or two 40 × 40 cm boards per group of 25 to 30 people, depending on the design."
+  },
+  {
+   "fr": "Carreaux de faïences de différents coloris.",
+   "en": "Ceramic tiles in a range of colours."
+  },
+  {
+   "fr": "Pinces coupantes et ustensiles",
+   "en": "Tile nippers and tools"
+  },
+  {
+   "fr": "Colle et accesoires",
+   "en": "Adhesive and accessories"
+  },
+  {
+   "fr": "Protection pour tables",
+   "en": "Table covers"
+  },
+  {
+   "fr": "Capacité de l’animation : 5 à 10 personnes par atelier (découpe, collage, dessin)",
+   "en": "Capacity: 5 to 10 people per station (cutting, gluing, drawing)"
+  },
+  {
+   "fr": "1 artiste mosaïste diplômée",
+   "en": "1 qualified mosaic artist"
+  },
+  {
+   "fr": "Grandes tables (carrées ou rectangulaire) qui seront protégées par nos soins",
+   "en": "Large tables (square or rectangular), which we cover ourselves"
+  }
+ ]
+}

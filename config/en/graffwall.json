@@ -1,0 +1,82 @@
+{
+ "_doc": "Traduction en de « GRAFFWALL - Street Art Corporate ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "graffwall",
+ "segments": [
+  {
+   "fr": "GRAFFWALL - Street Art Corporate",
+   "en": "GRAFFWALL - Corporate Street Art"
+  },
+  {
+   "fr": "De grands panneaux où vous pourrez laisser libre court à votre imagination, avec un reveal final surprise !",
+   "en": "Large panels to let your imagination run free, with a surprise reveal at the end!"
+  },
+  {
+   "fr": "Les participants vont pouvoir accéder aux panneaux librement tout au long de la soirée, pour écrire le message ou dessiner le motif de leur choix, accompagnés par un animateur.",
+   "en": "Guests can come to the panels whenever they like through the evening, to write a message or draw whatever they please, with a host on hand."
+  },
+  {
+   "fr": "Grâce à un découpage laser, le visuel est rendu invisible à l’œil nu pour garder l’effet de surprise lors du reveal.",
+   "en": "The design is laser-cut into the panels and stays invisible to the naked eye, which keeps the surprise intact until the reveal."
+  },
+  {
+   "fr": "Nos équipes se chargent d’installer les panneaux sur le mur ou une surface plane (baie vitrée, mur, etc). Le mur est protégé par des adhésifs. Dans le cas où aucune surface ne serait adaptée, nous mettons en option notre structure en bois habillées de coton gratté noir permettant d’accueillir les panneaux.",
+   "en": "Our team fixes the panels to a wall or any flat surface such as a glass front, protecting it with adhesive film. Where no surface is suitable, we can supply our own wooden frame dressed in black molton to hold the panels."
+  },
+  {
+   "fr": "Les participants devront remplir les panneaux au maximum de messages ou autres dessins afin que le contraste soit maximal. Plus le panneau est rempli, plus l’impact visuel sera important.",
+   "en": "The aim is to cover the panels with as many messages and drawings as possible, for maximum contrast: the fuller the panel, the stronger the final effect."
+  },
+  {
+   "fr": "À la fin de l’animation, notre animateur se charge de décoller l’une des parties du visuel, pour faire apparaitre le visuel final. Il est possible au choix du client de décoller l’intérieur ou l’extérieur des lettres.",
+   "en": "At the end, our host peels away one part of the design to reveal the finished artwork. You choose whether the inside or the outside of the lettering comes away."
+  },
+  {
+   "fr": "Support mis à disposition si pas de mur ou de surface plane",
+   "en": "A free-standing frame provided where there is no wall or flat surface"
+  },
+  {
+   "fr": "Captation vidéo de l’animation",
+   "en": "Video recording of the activity"
+  },
+  {
+   "fr": "format final : 240 x 180 cm",
+   "en": "finished size: 240 × 180 cm"
+  },
+  {
+   "fr": "Format standard : 2,40m de largeur x 1,80m de hauteur (divisé en 2 panneaux)",
+   "en": "Standard size: 2.40 m wide × 1.80 m high (in 2 panels)"
+  },
+  {
+   "fr": "Format supérieur : 3,60m de largeur x 1,80m de hauteur (divisé en 3 panneaux)",
+   "en": "Large size: 3.60 m wide × 1.80 m high (in 3 panels)"
+  },
+  {
+   "fr": "Utilisation de scotch protecteur pour ne pas abimer les murs",
+   "en": "Protective tape is used so the walls are not damaged"
+  },
+  {
+   "fr": "Temps de montage : minimum 1h00 selon accessibilité",
+   "en": "Set-up time: 1 hour minimum, depending on access"
+  },
+  {
+   "fr": "Temps de démontage : minimum 30 min selon accessibilité",
+   "en": "Take-down time: 30 minutes minimum, depending on access"
+  },
+  {
+   "fr": "Capacité de l’animation : variable selon fréquentation et inspiration des participants",
+   "en": "Capacity: varies with the number of guests and how inspired they feel"
+  },
+  {
+   "fr": "Visuel a faire apparaître (forme simple ou mot) 14 jours avant l’événement",
+   "en": "The design to be revealed (a simple shape or a word), 14 days before the event"
+  },
+  {
+   "fr": "Mur ou surface plane pour fixer les panneaux",
+   "en": "A wall or flat surface to fix the panels to"
+  },
+  {
+   "fr": "Table haute (type mange-debout) pour disposer les feutres de peinture",
+   "en": "A high table (standing-height) for the paint markers"
+  }
+ ]
+}

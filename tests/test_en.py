@@ -3,6 +3,7 @@
 Vérifie qu'une fiche traduite se publie en anglais, qu'un passage sans traduction reste en
 français et est signalé, et que la page française n'est pas modifiée au passage.
 """
+import copy
 import json
 import shutil
 import sys
@@ -139,6 +140,25 @@ def main():
     idx = render.index([fe], "media/logo.svg", build.BASE_URL, lang="en", alt="/")
     check("accueil anglais", "Activity technical sheets" in idx and '<html lang="en">' in idx)
     check("l'accueil anglais pointe vers les fiches anglaises", 'href="/en/atelier-fresque"' in idx)
+
+    # --- glossaire commun
+    gloss = {i18n.cle("Section inconnue conservée telle quelle"): "Boilerplate from the glossary",
+             i18n.cle("Déroulé"): "GLOSSAIRE", i18n.cle("Photos"): "Photos"}
+    d2 = i18n.Dico(PAIRES, "en", gloss)
+    f2 = i18n.traduire(f, d2, "en")
+    html2 = render.page(f2, "media/logo.svg", lang="en")
+    check("le glossaire traduit un passage absent du fichier de la fiche",
+          "Boilerplate from the glossary" in html2)
+    check("le fichier de la fiche l'emporte sur le glossaire",
+          "How it works" in html2 and "GLOSSAIRE" not in html2)
+    check("un passage du glossaire n'est pas compté comme manquant",
+          "Section inconnue conservée telle quelle" not in d2.manquants, d2.manquants)
+    # une traduction identique au français ne doit pas être prise pour une absence de traduction
+    f3 = copy.deepcopy(f)
+    f3["media_title"] = "Photos"
+    t3 = i18n.traduire(f3, i18n.Dico([], "en", gloss), "en")
+    check("une section « Photos » reste « Photos » et ne devient pas « Photos & Videos »",
+          t3["media_title"] == "Photos", t3["media_title"])
 
     # --- écriture des passages à traduire
     faux = Path(tempfile.mkdtemp())
