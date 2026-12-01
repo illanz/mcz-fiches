@@ -1,0 +1,90 @@
+{
+ "_doc": "Traduction en de « ATELIER D-TOX ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "atelier-d-tox",
+ "segments": [
+  {
+   "fr": "ATELIER D-TOX",
+   "en": "D-TOX WORKSHOP"
+  },
+  {
+   "fr": "Cool & Calm",
+   "en": "Cool & Calm"
+  },
+  {
+   "fr": "Dans le calme et la quiétude de cet espace bien-être, les participants pourront lâcher prise le temps d’une pause vivifiante et se ressourcer auprès d’une équipe de professionnels dévoués à leur relaxation",
+   "en": "In the quiet of this wellbeing area, participants can let go for the length of a restoring break, in the hands of a team devoted to their relaxation"
+  },
+  {
+   "fr": "<strong>Les activités qui composent votre atelier D-TOX :</strong>",
+   "en": "<strong>What your D-TOX workshop is made of:</strong>"
+  },
+  {
+   "fr": "Zone de détente avec poufs géants",
+   "en": "A relaxation area with giant cushions"
+  },
+  {
+   "fr": "Coussin gonflable ergonomique conçu à partir des technologies 3D pour s’adapter au mieux à l’anatomie, le Waff offre une détente neuromusculaire totale. Grâce à la chaleur du corps, quelques minutes suffisent pour que l’on s’y sente comme dans un cocon ! Ces réactions participent efficacement à l’élimination du stress physique et psychique, permettant ainsi de prévenir le burn- out.",
+   "en": "An ergonomic inflatable cushion built with 3D technology to follow the body's shape, the Waff allows complete neuromuscular release. Body heat does the rest: a few minutes are enough to feel cocooned. The effect helps clear away physical and mental stress, and so helps guard against burnout."
+  },
+  {
+   "fr": "Massages assis",
+   "en": "Seated massage"
+  },
+  {
+   "fr": "Ce massage habillé en position assise se reçoit sur une chaise ergonomique spécialement conçue à cet effet. Il consiste en un ensemble de pressions, d’étirements, de frictions et de percussions qui visent aussi bien à faire circuler l’énergie bloquée dans les méridiens, qu’à détendre les groupes musculaires.",
+   "en": "Given fully clothed and seated on a purpose-built ergonomic chair, this massage combines pressure, stretching, friction and percussion, both to release energy held in the meridians and to relax the muscle groups."
+  },
+  {
+   "fr": "Initiation au Yoga",
+   "en": "Introduction to yoga"
+  },
+  {
+   "fr": "L’Ashtanga yoga est la forme de yoga la plus physique et dynamique. Sa pratique régulière soulage certains symptômes tels que le mal de dos, les problèmes de digestion, elle atténue le stress, reconnecte le corps et l’esprit, raffermit et assouplit le corps.",
+   "en": "Ashtanga is the most physical and dynamic form of yoga. Practised regularly it eases complaints such as back pain and digestive trouble, lowers stress, reconnects body and mind, and leaves the body firmer and more supple."
+  },
+  {
+   "fr": "La respiration rythme la séance en permettant de lâcher le mental et le Vinyasa (alliance dynamique du mouvement et de la respiration) sert de transition entre les postures.",
+   "en": "The breath sets the rhythm of the session and helps quiet the mind, while the Vinyasa — the dynamic pairing of movement and breath — carries you from one posture to the next."
+  },
+  {
+   "fr": "Jusqu’à 50 personnes en simultané",
+   "en": "Up to 50 people at a time"
+  },
+  {
+   "fr": "Pour 12 personnes en simultané",
+   "en": "For 12 people at a time"
+  },
+  {
+   "fr": "8 poufs gonflables géants Waff",
+   "en": "8 giant inflatable Waff cushions"
+  },
+  {
+   "fr": "4 masseurs",
+   "en": "4 massage therapists"
+  },
+  {
+   "fr": "Pour 24 personnes en simultané",
+   "en": "For 24 people at a time"
+  },
+  {
+   "fr": "16 poufs gonflables géants Waff",
+   "en": "16 giant inflatable Waff cushions"
+  },
+  {
+   "fr": "8 masseurs",
+   "en": "8 massage therapists"
+  },
+  {
+   "fr": "Nombre de masseurs en fonction du nombre de participants",
+   "en": "The number of massage therapists depends on the number of participants"
+  },
+  {
+   "fr": "1 instructeur de Yoga si l’atelier est retenu",
+   "en": "1 yoga instructor if that option is chosen"
+  },
+  {
+   "fr": "Un espace de 2m² / personne",
+   "en": "2 m² of space per person"
+  }
+ ]
+}

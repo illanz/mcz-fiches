@@ -1,0 +1,50 @@
+{
+ "_doc": "Traduction en de « INITIATION AU QI GONG ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "initiation-au-qi-gong",
+ "segments": [
+  {
+   "fr": "INITIATION AU QI GONG",
+   "en": "INTRODUCTION TO QI GONG"
+  },
+  {
+   "fr": "Rééquilibrez le yin et le yang de vos collaborateurs !",
+   "en": "Bring your teams' yin and yang back into balance!"
+  },
+  {
+   "fr": "Le Qi Gong se compose de mouvements doux accompagnés d’exercices respiratoires. Les mouvements sont effectués dans la concentration, la coordination et la détente.",
+   "en": "Qi Gong combines slow, gentle movements with breathing exercises, performed with concentration, coordination and ease."
+  },
+  {
+   "fr": "Les participants sont accueillis par un coach professionnel pour débuter l’animation.",
+   "en": "A professional coach welcomes the group and opens the session."
+  },
+  {
+   "fr": "Une séance d’échauffement sera proposée afin d’éviter toute blessure durant l’animation.",
+   "en": "A warm-up follows, to keep everyone safe through the session."
+  },
+  {
+   "fr": "Les mouvements de base seront expliqués pour permettre de comprendre le principe du Qi Gong, pour ensuite pratiquer les mouvements propres au Qi Gong de manière approfondie.",
+   "en": "The basic movements are explained so that everyone grasps the principle of Qi Gong, before working through its own movements in more depth."
+  },
+  {
+   "fr": "Notre coach proposera des exercices ludiques à 2, pour se détendre le temps de l’animation.",
+   "en": "The coach then offers playful exercises in pairs, to unwind together."
+  },
+  {
+   "fr": "Le final sera composé de tout l’apprentissage réalisé durant l’animation, en enchainant les mouvements appris durant la séance.",
+   "en": "The session closes by stringing together everything learnt along the way, in one flowing sequence."
+  },
+  {
+   "fr": "moyenne de 45min",
+   "en": "45min on average"
+  },
+  {
+   "fr": "à partir de 11 participants",
+   "en": "from 11 participants"
+  },
+  {
+   "fr": "Un coach Qi Gong professionnel",
+   "en": "1 professional Qi Gong coach"
+  }
+ ]
+}

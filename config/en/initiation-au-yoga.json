@@ -1,0 +1,50 @@
+{
+ "_doc": "Traduction en de « INITIATION AU YOGA ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "initiation-au-yoga",
+ "segments": [
+  {
+   "fr": "INITIATION AU YOGA",
+   "en": "INTRODUCTION TO YOGA"
+  },
+  {
+   "fr": "Faites découvrir le bien-être en entreprise à vos collaborateurs.",
+   "en": "Give your teams a taste of wellbeing at work."
+  },
+  {
+   "fr": "Pour proposer aux participants une expérience complète de bien être, MadCityZen propose une animation dédiée à l’initiation au Yoga.",
+   "en": "For a complete wellbeing experience, MadCityZen offers a session devoted to discovering yoga."
+  },
+  {
+   "fr": "Par groupe, les participants sont accueillis par un coach professionnel dans une salle pour découvrir les bienfaits de cette méthode de relaxation.",
+   "en": "Group by group, a professional coach welcomes participants into a room to discover what this form of relaxation can do for them."
+  },
+  {
+   "fr": "Cette animation se décompose généralement par un accueil des participants, un échauffement complet, des mouvements de base pour comprendre le principe du Ashtanga Yoga et enfin un final avec des exercices ludiques.",
+   "en": "The session usually runs as a welcome, a full warm-up, the basic movements that explain the principle of Ashtanga yoga, and a closing round of playful exercises."
+  },
+  {
+   "fr": "L’Ashtanga yoga est la forme de yoga la plus physique et dynamique. La respiration rythme la séance en permettant de lâcher le mental.",
+   "en": "Ashtanga is the most physical and dynamic form of yoga. The breath sets the rhythm of the session and helps quiet the mind."
+  },
+  {
+   "fr": "La pratique régulière soulage certains symptômes tels que le mal de dos, les problèmes de digestion, elle atténue le stress, reconnecte le corps et l’esprit, raffermit et assouplit le corp.",
+   "en": "Practised regularly it eases complaints such as back pain and digestive trouble, lowers stress, reconnects body and mind, and leaves the body firmer and more supple."
+  },
+  {
+   "fr": "à partir de 45min",
+   "en": "from 45min"
+  },
+  {
+   "fr": "à partir de 6 participants",
+   "en": "from 6 participants"
+  },
+  {
+   "fr": "Capacité de l’animation : 6 participants au minimum",
+   "en": "Capacity: 6 participants minimum"
+  },
+  {
+   "fr": "Un coach Yoga professionnel",
+   "en": "1 professional yoga coach"
+  }
+ ]
+}

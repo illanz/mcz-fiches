@@ -1,0 +1,90 @@
+{
+ "_doc": "Traduction en de « SLEEVE FACE ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "sleeve-face",
+ "segments": [
+  {
+   "fr": "SLEEVE FACE",
+   "en": "SLEEVE FACE"
+  },
+  {
+   "fr": "Fusionnez avec la pochette vinyle de votre choix !",
+   "en": "Become one with the record sleeve of your choice!"
+  },
+  {
+   "fr": "Ludique et participative, l’animation permet à vos convives de partager un moment de convivialité et de nostalgie au cours de vos évènements.",
+   "en": "Playful and hands-on, the activity gives your guests a warm, nostalgic moment to share during the event."
+  },
+  {
+   "fr": "L’animation Sleeve Face est une alternative novatrice au concept célèbre du stand photo. Elle s’inscrit dans tout type d’événement ou de soirée avec ou sans thématique musique.",
+   "en": "Sleeve Face is a fresh take on the familiar photo stand. It suits any kind of event or party, whether or not the theme is music."
+  },
+  {
+   "fr": "Les participants auront le choix entre plusieurs pochettes vinyles des années 60-70-80-90, afin de les utiliser durant leur shooting photo. Des costumes et des accessoires seront également à la disposition des participants.",
+   "en": "Guests choose from a selection of record sleeves from the 60s, 70s, 80s and 90s to pose with. Costumes and props are available too."
+  },
+  {
+   "fr": "Immortalisés par un photographe professionnel, les clichés sont imprimés sur papier photo directement sur place et seront envoyés par transfert de fichier dans les jours qui suivent l’événement",
+   "en": "Shot by a professional photographer, the pictures are printed on photo paper on the spot, and the full set is sent by file transfer in the days after the event"
+  },
+  {
+   "fr": "Diffusion des photos sur un écran en direct",
+   "en": "The photos shown live on a screen"
+  },
+  {
+   "fr": "Bandeau photo personnalisé (1920x196pp au format d’image .png)",
+   "en": "A custom photo banner (1920 × 196 px, .png)"
+  },
+  {
+   "fr": "à partir de 12 participants",
+   "en": "from 12 participants"
+  },
+  {
+   "fr": "12m²",
+   "en": "12 m²"
+  },
+  {
+   "fr": "Matériel de photographie professionnel",
+   "en": "Professional photography equipment"
+  },
+  {
+   "fr": "Appareil photo",
+   "en": "Camera"
+  },
+  {
+   "fr": "Flash",
+   "en": "Flash"
+  },
+  {
+   "fr": "Fond blanc",
+   "en": "White backdrop"
+  },
+  {
+   "fr": "Disques Vinyles variés, accessoires",
+   "en": "An assortment of vinyl records and props"
+  },
+  {
+   "fr": "Imprimante photo",
+   "en": "Photo printer"
+  },
+  {
+   "fr": "Capacité de l’animation : 10-15 groupes / heure",
+   "en": "Capacity: 10 to 15 groups per hour"
+  },
+  {
+   "fr": "1 photographe professionnel",
+   "en": "1 professional photographer"
+  },
+  {
+   "fr": "Espace minimum de 12m²",
+   "en": "A minimum of 12 m² of space"
+  },
+  {
+   "fr": "Prise de courant classique de type PC 16.",
+   "en": "A standard 16 A mains socket."
+  },
+  {
+   "fr": "Chaises",
+   "en": "Chairs"
+  }
+ ]
+}
