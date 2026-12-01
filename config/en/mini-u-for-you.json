@@ -1,0 +1,66 @@
+{
+ "_doc": "Traduction en de « MINI U FOR YOU ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "mini-u-for-you",
+ "segments": [
+  {
+   "fr": "MINI U FOR YOU",
+   "en": "MINI U FOR YOU"
+  },
+  {
+   "fr": "Votre figurine miniature personnalisée imprimée en 3d, depuis chez vous !",
+   "en": "Your own miniature figurine, printed in 3D, from wherever you are!"
+  },
+  {
+   "fr": "Les participants auront pour mission de renseigner une photo de type “identité” sur un site web, ce qui permettra de créer leur propre figurine miniature personnalisée imprimée en 3D.",
+   "en": "Participants upload a passport-style photo to a website, and from it their own 3D printed figurine is made."
+  },
+  {
+   "fr": "La photo renseignée devra respecter des standards très stricts, afin que le rendu final d la figurine soit au plus fidèle.",
+   "en": "The photo has to meet strict requirements, so that the finished figurine is as true to life as possible."
+  },
+  {
+   "fr": "Une fois la photo uploadée sur le site, vous aurez la possibilité de personnaliser votre avatar : costume, coiffure, couleur de cheveux.",
+   "en": "Once the photo is uploaded you can personalise your avatar: outfit, hairstyle and hair colour."
+  },
+  {
+   "fr": "Une fois votre choix fait, vous n’aurez plus qu’à renseigner vos informations personnelles pour recevoir votre figurine au bureau !",
+   "en": "Then all that is left is to enter your details and your figurine arrives at the office."
+  },
+  {
+   "fr": "Personnalisation du socle",
+   "en": "A customised base"
+  },
+  {
+   "fr": "Choix des costumes et des coiffures (ou pré-sélection faite par nos équipes)",
+   "en": "A choice of outfits and hairstyles, or a shortlist drawn up by our team"
+  },
+  {
+   "fr": "15min",
+   "en": "15min"
+  },
+  {
+   "fr": "-",
+   "en": "—"
+  },
+  {
+   "fr": "Site web dédié (pas d’application à télécharger)",
+   "en": "A dedicated website, with no app to download"
+  },
+  {
+   "fr": "Cahier des charges pour le selfie strict à respecter",
+   "en": "Strict guidelines for the selfie, to be followed closely"
+  },
+  {
+   "fr": "Le logo de la société",
+   "en": "Your company logo"
+  },
+  {
+   "fr": "Les informations de livraison",
+   "en": "The delivery details"
+  },
+  {
+   "fr": "La personnalisation choisie pour le socle des figurines",
+   "en": "The customisation chosen for the figurine bases"
+  }
+ ]
+}

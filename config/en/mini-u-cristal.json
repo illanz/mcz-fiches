@@ -1,0 +1,74 @@
+{
+ "_doc": "Traduction en de « MINI U CRISTAL ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "mini-u-cristal",
+ "segments": [
+  {
+   "fr": "MINI U CRISTAL",
+   "en": "MINI U CRYSTAL"
+  },
+  {
+   "fr": "Votre figurine miniature personnalisée en 3D gravé dans un bloc en verre.",
+   "en": "Your own miniature figurine, etched in 3D inside a block of glass."
+  },
+  {
+   "fr": "Les figurines sont ensuite gravées en 3D sur place dans 2 formats différents : (à sélectionner en amont)",
+   "en": "The figurines are then laser-etched in 3D on site, in one of two formats, chosen in advance:"
+  },
+  {
+   "fr": "Bloc en verre : 4*4*6 cm (durée de gravure : 2 min max)",
+   "en": "Glass block: 4 × 4 × 6 cm (etching takes 2 min at most)"
+  },
+  {
+   "fr": "Porte-clé lumineux : 2*3cm (durée de gravure : - de 1 min)",
+   "en": "Light-up keyring: 2 × 3 cm (etching takes under 1 min)"
+  },
+  {
+   "fr": "Les participants repartent avec leur gravure emballée dans une boîte et avec un socle lumineux (uniquement disponible pour le bloc en verre)",
+   "en": "Participants leave with their etching boxed, and with a light-up base — the base comes with the glass block only"
+  },
+  {
+   "fr": "Ajout du socle (+30sec) ou du logo dans la gravure",
+   "en": "A base added (30 seconds more) or your logo etched in"
+  },
+  {
+   "fr": "15-20 pax/heure /scanner",
+   "en": "15-20 pax per hour per scanner"
+  },
+  {
+   "fr": "8m²",
+   "en": "8 m²"
+  },
+  {
+   "fr": "Graveur laser",
+   "en": "Laser etcher"
+  },
+  {
+   "fr": "Dimensions : H = 40cm; L=30cm; P=35cm",
+   "en": "Dimensions: H 40 cm × W 30 cm × D 35 cm"
+  },
+  {
+   "fr": "Temps de montage : minimum 45 min",
+   "en": "Set-up time: 45 minutes minimum"
+  },
+  {
+   "fr": "Capacité de l’animation : 15-20 personnes / heure",
+   "en": "Capacity: 15 to 20 people per hour"
+  },
+  {
+   "fr": "1 animateur technicien + 1 assistant",
+   "en": "1 host and technician, plus 1 assistant"
+  },
+  {
+   "fr": "Espace de 4m x 2m au sol",
+   "en": "A floor space of 4 m × 2 m"
+  },
+  {
+   "fr": "1 Table haute de type mange debout",
+   "en": "1 standing-height table"
+  },
+  {
+   "fr": "1 Table",
+   "en": "1 table"
+  }
+ ]
+}

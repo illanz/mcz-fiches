@@ -1,0 +1,74 @@
+{
+ "_doc": "Traduction en de « MINI U - Figurines 3D ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "mini-u",
+ "segments": [
+  {
+   "fr": "MINI U - Figurines 3D",
+   "en": "MINI U - 3D Figurines"
+  },
+  {
+   "fr": "Votre figurine miniature personnalisée imprimée en 3d",
+   "en": "Your own miniature figurine, printed in 3D"
+  },
+  {
+   "fr": "Les figurines imprimées en 3D sont disponibles en 3 tailles :",
+   "en": "The 3D printed figurines come in three sizes:"
+  },
+  {
+   "fr": "Petite : +/- 5cm",
+   "en": "Small: about 5 cm"
+  },
+  {
+   "fr": "Moyenne : +/- 7cm",
+   "en": "Medium: about 7 cm"
+  },
+  {
+   "fr": "Grande : +/- 9cm",
+   "en": "Large: about 9 cm"
+  },
+  {
+   "fr": "Enfin sous 10 à 15 jours leur figurine imprimée en 3D est envoyée par<br>voie postale sur un point de livraison unique",
+   "en": "Within 10 to 15 days the printed figurines are posted<br>to a single delivery address"
+  },
+  {
+   "fr": "Les figurines sont individuellement emballées dans du papier bulle avec le listing",
+   "en": "Each figurine is wrapped individually in bubble wrap, with the name list"
+  },
+  {
+   "fr": "Création d’un bandeau photo personnalisé",
+   "en": "A custom photo banner"
+  },
+  {
+   "fr": "Impression photo de l’avatar de vos invités au format 10x15 + logo du client",
+   "en": "A 10 × 15 cm print of each guest's avatar, with your logo"
+  },
+  {
+   "fr": "Ajout du logo sur le socle de la figurine imprimée en 3D",
+   "en": "Your logo added to the base of the printed figurine"
+  },
+  {
+   "fr": "Envoi des figurines dans une boîte individuellle et nominative",
+   "en": "Figurines sent in individual boxes, each with its owner's name"
+  },
+  {
+   "fr": "15 pax/heure /scanner",
+   "en": "15 pax per hour per scanner"
+  },
+  {
+   "fr": "2m²",
+   "en": "2 m²"
+  },
+  {
+   "fr": "Capacité de l’animation : 15 personnes / heure / scanner",
+   "en": "Capacity: 15 people per hour per scanner"
+  },
+  {
+   "fr": "1 animateur technicien",
+   "en": "1 host and technician"
+  },
+  {
+   "fr": "Espace de 2m x 2m au sol",
+   "en": "A floor space of 2 m × 2 m"
+  }
+ ]
+}

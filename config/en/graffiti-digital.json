@@ -1,0 +1,134 @@
+{
+ "_doc": "Traduction en de « GRAFFITI DIGITAL ». Remplir le champ \"en\" de chaque passage en gardant les balises HTML du français ; un passage laissé vide est publié en français. Ne pas modifier le champ \"fr\" : il sert à retrouver le passage. Les formules communes à toutes les fiches sont dans _commun.json.",
+ "slug": "graffiti-digital",
+ "segments": [
+  {
+   "fr": "GRAFFITI DIGITAL",
+   "en": "DIGITAL GRAFFITI"
+  },
+  {
+   "fr": "Découvre le graffiti sans vous salir les mains, avec cette version 100% digitale !",
+   "en": "Discover graffiti without getting your hands dirty, in this fully digital version!"
+  },
+  {
+   "fr": "Cette animation est disponible au format <strong>Libre accès</strong> ou <strong>Plénière</strong>.",
+   "en": "The activity comes in two formats: <strong>open access</strong> or <strong>plenary</strong>."
+  },
+  {
+   "fr": "Pour le format <strong>Libre accès</strong>, un stand composé d’un grand écran tendu sur support est posé au sol est installé sur le lieu de votre événement par notre animateur.",
+   "en": "For the <strong>open access</strong> format, our host sets up a stand at your venue: a large screen stretched on a floor-standing frame."
+  },
+  {
+   "fr": "Vos invités prennent en main une bombe de peinture virtuelle, avec l’accompagnement de notre animateur qui donnera les différentes techniques à utiliser durant l’animation.",
+   "en": "Guests pick up a virtual spray can, with our host on hand to teach the techniques as they go."
+  },
+  {
+   "fr": "Sur un écran, ils créent une œuvre numérique à partir d’un visuel fourni par vos soins.",
+   "en": "On screen, they create a digital artwork from an image you provide."
+  },
+  {
+   "fr": "Les œuvres sont imprimées sur place directement, et remises aux invités pour qu’ils gardent un souvenir.",
+   "en": "The artworks are printed on the spot and handed to guests as a keepsake."
+  },
+  {
+   "fr": "Pour le format <strong>Plénière</strong>, un graffeur professionnel est sur la scène de votre événement pour réaliser la prestation.",
+   "en": "For the <strong>plenary</strong> format, a professional graffiti artist performs on your stage."
+  },
+  {
+   "fr": "Notre artiste peint une fresque en direct devant vos invités.",
+   "en": "The artist paints a mural live in front of your audience."
+  },
+  {
+   "fr": "Vous aurez au préalable choisi les mots, chiffres clés, visuels qui viendront illustrer et appuyer les propos des intervenants, et qui seront reproduits digitalement par notre artiste.",
+   "en": "You choose beforehand the words, key figures and images that will illustrate and reinforce what your speakers say, and the artist renders them digitally."
+  },
+  {
+   "fr": "<strong>Graffeur pro</strong> : L’atelier est animé par un graffeur professionnel qui pourra réaliser des créations uniques et personnalisées tout en accompagnant vos invités lors de la manipulation de l’animation.",
+   "en": "<strong>Professional artist</strong>: the workshop is led by a professional graffiti artist, who creates bespoke pieces while guiding your guests through the activity."
+  },
+  {
+   "fr": "<strong>Option Selfie : </strong>un photocall est installé, en se faisant prendre en photo, les invités peuvent retoucher leurs propres photos",
+   "en": "<strong>Selfie option:</strong> a photo wall is set up, and guests can touch up the pictures taken of them"
+  },
+  {
+   "fr": "<strong>Bandeau photo </strong>: ajoutez un bandeau photo sur les photos de vos invités",
+   "en": "<strong>Photo banner</strong>: add a banner to your guests' photos"
+  },
+  {
+   "fr": "<strong>Fond personnalisé</strong> : Faites graffer vos invités sur le visuel de votre choix",
+   "en": "<strong>Custom background</strong>: have your guests paint over the image of your choice"
+  },
+  {
+   "fr": "<strong>Connecting Box</strong> : Envoi des photos / créations par email (connexion internet indispensable)",
+   "en": "<strong>Connecting Box</strong>: photos and artworks sent by email (an internet connection is required)"
+  },
+  {
+   "fr": "Plénière",
+   "en": "Plenary"
+  },
+  {
+   "fr": "À définir",
+   "en": "To be agreed"
+  },
+  {
+   "fr": "20m²",
+   "en": "20 m²"
+  },
+  {
+   "fr": "Dimensions du mur : 2,50m de hauteur x 3,54m de largeur x 2,5m de profondeur",
+   "en": "Wall dimensions: 2.50 m high × 3.54 m wide × 2.5 m deep"
+  },
+  {
+   "fr": "Format image de fonds : format 19/9 - résolution mini full HD (mini 1920x1080 - max 3000x1688) - format d’image .png",
+   "en": "Background image: 19:9, full HD minimum (1920 × 1080 to 3000 × 1688), .png format"
+  },
+  {
+   "fr": "Zone sombre nécessaire pour le vidéoprojecteur",
+   "en": "A dark area is needed for the projector"
+  },
+  {
+   "fr": "Pas de laser ni feu ni ultraviolet à proximité de l’animation",
+   "en": "No lasers, flames or ultraviolet light near the activity"
+  },
+  {
+   "fr": "Hauteur sous plafond : mini 2,50m",
+   "en": "Headroom: 2.50 m minimum"
+  },
+  {
+   "fr": "Bandeau photo : 1920x196pp au format d’image .png",
+   "en": "Photo banner: 1920 × 196 px, .png format"
+  },
+  {
+   "fr": "Temps de montage : minimum 1h30",
+   "en": "Set-up time: 1 hour 30 minimum"
+  },
+  {
+   "fr": "Temps de démontage : minimum 1h00",
+   "en": "Take-down time: 1 hour minimum"
+  },
+  {
+   "fr": "2 à 4 personnes en simultané",
+   "en": "2 to 4 people at a time"
+  },
+  {
+   "fr": "2 à 5 min de passage",
+   "en": "2 to 5 minutes per turn"
+  },
+  {
+   "fr": "1 animateur / graffeur",
+   "en": "1 host and graffiti artist"
+  },
+  {
+   "fr": "Espace minimum de 20m²",
+   "en": "A minimum of 20 m² of space"
+  },
+  {
+   "fr": "Zone sombre si possible pour l’animation, pas de reflet direct du soleil sur l’écran",
+   "en": "A dark area if possible, with no direct sunlight falling on the screen"
+  },
+  {
+   "fr": "Chaise",
+   "en": "A chair"
+  }
+ ]
+}
